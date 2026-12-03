@@ -1,0 +1,22 @@
+{
+ "previas": {
+  "KXNBAGAME-26DEC02MINLAC-MIN": {
+   "p": 0.6089,
+   "ts": "2026-12-03T03:26:18+00:00"
+  },
+  "KXNBAGAME-26DEC02MINLAC-LAC": {
+   "p": 0.3911,
+   "ts": "2026-12-03T03:26:18+00:00"
+  },
+  "KXNBAGAME-26DEC06LACMIN-LAC": {
+   "p": 0.2878,
+   "ts": "2026-12-03T03:26:18+00:00"
+  },
+  "KXNBAGAME-26DEC06LACMIN-MIN": {
+   "p": 0.7122,
+   "ts": "2026-12-03T03:26:18+00:00"
+  }
+ },
+ "abiertas": [],
+ "cerradas": []
+}
