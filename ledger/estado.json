@@ -15,6 +15,48 @@
   "KXNBAGAME-26DEC06LACMIN-MIN": {
    "p": 0.7122,
    "ts": "2026-12-03T03:26:18+00:00"
+  },
+  "KXNBAGAME-26DEC03WASMIA-WAS": {
+   "p": 0.2064,
+   "kalshi": 0.204,
+   "apertura": 0.204,
+   "ts": "2026-12-03T16:42:56+00:00",
+   "casas": 0.2088
+  },
+  "KXNBAGAME-26DEC03WASMIA-MIA": {
+   "p": 0.7936,
+   "kalshi": 0.796,
+   "apertura": 0.796,
+   "ts": "2026-12-03T16:42:56+00:00",
+   "casas": 0.7912
+  },
+  "KXNBAGAME-26DEC03CLECHI-CLE": {
+   "p": 0.5927,
+   "kalshi": 0.592,
+   "apertura": 0.592,
+   "ts": "2026-12-03T16:42:56+00:00",
+   "casas": 0.5934
+  },
+  "KXNBAGAME-26DEC03CLECHI-CHI": {
+   "p": 0.4073,
+   "kalshi": 0.408,
+   "apertura": 0.408,
+   "ts": "2026-12-03T16:42:56+00:00",
+   "casas": 0.4066
+  },
+  "KXNBAGAME-26DEC03UTAPOR-UTA": {
+   "p": 0.224,
+   "kalshi": 0.225,
+   "apertura": 0.225,
+   "ts": "2026-12-03T16:42:56+00:00",
+   "casas": 0.2229
+  },
+  "KXNBAGAME-26DEC03UTAPOR-POR": {
+   "p": 0.776,
+   "kalshi": 0.775,
+   "apertura": 0.775,
+   "ts": "2026-12-03T16:42:56+00:00",
+   "casas": 0.7771
   }
  },
  "abiertas": [],
