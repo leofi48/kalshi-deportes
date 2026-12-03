@@ -116,6 +116,16 @@ def comision(p):
     return 0.07 * p * (1 - p)
 
 
+def sin_stop(entrada, camino, final):
+    """Venta al +12% puesta; si nunca llega, se aguanta hasta el final."""
+    tp = min(round(entrada * (1 + TP) + 0.004, 2), 0.99)
+    fee_in = comision(entrada)
+    for alto, _ in camino:
+        if alto is not None and alto >= tp:
+            return tp - entrada - fee_in, "tp"
+    return final - entrada - fee_in, "final"
+
+
 def simular(entrada, camino, final):
     """camino: lista de (bid_alto, bid_bajo) de las velas después de entrar. Devuelve (pnl_regla, pnl_aguantar, salida)."""
     tp = min(round(entrada * (1 + TP) + 0.004, 2), 0.99)
@@ -166,11 +176,13 @@ def procesar(serie, ev, offsets, intervalo, filas):
                 if not (0.01 <= entrada <= 0.99):
                     continue
                 regla, aguantar, salida = simular(entrada, camino, fin)
+                ss, salida_ss = sin_stop(entrada, camino, fin)
                 filas.append({
                     "serie": serie, "evento": ev["event_ticker"], "ticker": ticker,
                     "min_antes": off, "lado": lado, "entrada": round(entrada, 4),
                     "gano": int(fin >= 0.5), "pnl_regla": round(regla, 4),
                     "pnl_aguantar": round(aguantar, 4), "salida": salida,
+                    "pnl_sin_stop": round(ss, 4), "salida_sin_stop": salida_ss,
                 })
 
 
@@ -200,8 +212,8 @@ def resumen(filas, eventos_por_serie):
         if not claves:
             continue
         lin += [f"## {NOMBRE[serie]} — {eventos_por_serie.get(serie, 0)} eventos", "",
-                "| Antes del cierre | Lado | Precio | Casos | Ganó (real) | Regla +12%/−20% | Aguantar al final | Llegó al +12% |",
-                "|---|---|---|---|---|---|---|---|"]
+                "| Antes del cierre | Lado | Precio | Casos | Ganó (real) | +12% con stop −20% | +12% sin stop | Aguantar al final | Llegó al +12% |",
+                "|---|---|---|---|---|---|---|---|---|"]
         for k in claves:
             rs = g[k]
             n = len(rs)
@@ -209,20 +221,22 @@ def resumen(filas, eventos_por_serie):
                 continue
             ev_n = len({r["evento"] for r in rs})
             pr = sum(r["pnl_regla"] for r in rs) / n
+            ps = sum(r["pnl_sin_stop"] for r in rs) / n
+            sds = math.sqrt(sum((r["pnl_sin_stop"] - ps) ** 2 for r in rs) / max(n - 1, 1))
             ag = sum(r["pnl_aguantar"] for r in rs) / n
             sd = math.sqrt(sum((r["pnl_regla"] - pr) ** 2 for r in rs) / max(n - 1, 1))
             err = sd / math.sqrt(max(ev_n, 1))  # error usando eventos, no mercados
             gano = sum(r["gano"] for r in rs) / n
             imp = sum(r["entrada"] for r in rs) / n
-            tp = sum(r["salida"] == "tp" for r in rs) / n
+            tp = sum(r["salida_sin_stop"] == "tp" for r in rs) / n
             antes = f"{k[1] // 60} h" if k[1] >= 60 and serie in SERIES_DIA else f"{k[1]} min"
             lin.append(f"| {antes} | {k[2]} | {k[3]} | {n} ({ev_n} ev.) | {gano:.0%} vs {imp:.0%} | "
-                       f"{pr * 100:+.2f}¢ | {ag * 100:+.2f}¢ | {tp:.0%} |")
-            if ev_n >= 20:
-                mejores.append((pr / max(err, 1e-9), pr, NOMBRE[serie], antes, k[2], k[3], ev_n))
+                       f"{pr * 100:+.2f}¢ | {ps * 100:+.2f}¢ | {ag * 100:+.2f}¢ | {tp:.0%} |")
+            if ev_n >= 20 and 0.15 <= float(k[3].split("-")[0]) / 100 <= 0.89:
+                mejores.append((ps / max(sds / math.sqrt(ev_n), 1e-9), ps, NOMBRE[serie], antes, k[2], k[3], ev_n))
         lin.append("")
     mejores.sort(reverse=True)
-    lin[6:6] = ["## Las 10 combinaciones más prometedoras (regla +12%/−20%)", "",
+    lin[6:6] = ["## Las 10 combinaciones más prometedoras (venta +12% SIN stop, precios 15-89¢)", "",
                 "| Mercado | Antes | Lado | Precio | Ganancia/contrato | Confianza (t) | Eventos |", "|---|---|---|---|---|---|---|"] + \
                [f"| {m[2]} | {m[3]} | {m[4]} | {m[5]} | {m[1] * 100:+.2f}¢ | {m[0]:.1f} | {m[6]} |" for m in mejores[:10]] + [""]
     return "\n".join(lin) + "\n"
