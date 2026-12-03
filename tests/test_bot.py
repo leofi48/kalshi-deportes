@@ -148,3 +148,21 @@ def test_ciclo_practica_take_profit_y_stop():
 
 def test_objetivo_nunca_pasa_de_99():
     assert cartera.objetivos(0.89)[0] == 0.99
+
+
+def test_fecha_ticker_y_no_emparejar_otra_fecha():
+    from datetime import date
+    assert estrategia.fecha_ticker("KXNBAGAME-26DEC02MINLAC") == date(2026, 12, 2)
+    assert espn.fecha_este("2026-12-03T03:30Z") == date(2026, 12, 2)
+    datos = {"events": [dict(NBA_ESPN["events"][0], date="2026-12-03T03:30Z")]}
+    partidos = espn.partidos_nba(datos)
+    otro_dia = [dict(NBA_KALSHI[0], event_ticker="KXNBAGAME-26DEC06DALLAL")]
+    assert estrategia.emparejar(otro_dia, partidos, "nba") == []
+    assert len(estrategia.emparejar(NBA_KALSHI, partidos, "nba")) == 1
+
+
+def test_previa_24h_si_no_hay_guardada():
+    mercados = [dict(m, previous_price_dollars=v) for m, v in zip(NBA_KALSHI[0]["markets"], ("0.4000", "0.6200"))]
+    emp = estrategia.emparejar([dict(NBA_KALSHI[0], markets=mercados)], espn.partidos_nba(NBA_ESPN), "nba")
+    dal = next(o for o in estrategia.evaluar(emp, "nba", {}) if o["nombre"] == "DAL")
+    assert dal["confianza"] == "media"

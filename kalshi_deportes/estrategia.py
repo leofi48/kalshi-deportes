@@ -1,5 +1,18 @@
 """Empareja los mercados de Kalshi con los partidos de ESPN y busca apuestas con ventaja."""
+import re
+from datetime import date
+
 from . import config, modelos
+
+MESES = {m: i + 1 for i, m in enumerate("JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split())}
+
+
+def fecha_ticker(ticker):
+    """KXNBAGAME-26DEC02MINLAC → date(2026, 12, 2)."""
+    m = re.search(r"-(\d{2})([A-Z]{3})(\d{2})", ticker or "")
+    if not m or m.group(2) not in MESES:
+        return None
+    return date(2000 + int(m.group(1)), MESES[m.group(2)], int(m.group(3)))
 from .kalshi import precio
 
 # abreviaturas de Kalshi que ESPN escribe distinto
@@ -35,7 +48,10 @@ def emparejar(eventos, partidos, deporte):
         mercados = [m for m in ev.get("markets", []) if m.get("status") in (None, "active", "open")]
         if len(mercados) != 2:
             continue
+        f_ev = fecha_ticker(ev.get("event_ticker"))
         for p in partidos:
+            if f_ev and p.get("fecha") and abs((p["fecha"] - f_ev).days) > (0 if deporte == "nba" else 1):
+                continue
             lados = p["equipos"] if deporte == "nba" else p["jugadores"]
             if len(lados) != 2:
                 continue
@@ -72,6 +88,15 @@ def guardar_previas(emparejados, previas, ahora):
         previas[m1["ticker"]] = {"p": round(x1 / s, 4), "ts": ahora}
 
 
+def previa_24h(lados):
+    """Si el bot no vio el partido antes de empezar, usa el precio de Kalshi de hace 24 h (sin comisión)."""
+    x = [precio(m, "previous_price") for m, _ in lados]
+    if not all(x) or sum(x) <= 0:
+        return {}
+    s = sum(x)
+    return {m["ticker"]: {"p": round(v / s, 4), "ts": "24h"} for (m, _), v in zip(lados, x)}
+
+
 def _previa_nba(m, p, idx, previas):
     if m["ticker"] in previas:
         return previas[m["ticker"]]["p"]
@@ -89,6 +114,8 @@ def evaluar(emparejados, deporte, previas):
     for ev, p, lados in emparejados:
         if p["estado"] != "in":
             continue
+        if not all(m["ticker"] in previas for m, _ in lados):
+            previas = {**previa_24h(lados), **previas}
         for m, idx in lados:
             ask = precio(m, "yes_ask")
             if not ask:

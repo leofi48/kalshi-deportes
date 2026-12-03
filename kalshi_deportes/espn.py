@@ -1,4 +1,6 @@
 """Marcadores en vivo desde el scoreboard público de ESPN (sin llave)."""
+from datetime import datetime, timedelta, timezone
+
 import requests
 
 URL = "https://site.api.espn.com/apis/site/v2/sports"
@@ -40,6 +42,7 @@ def partidos_nba(datos=None, fecha=None):
                 favorito = None
         salida.append({
             "id": ev.get("id"),
+            "fecha": fecha_este(comp.get("date") or ev.get("date")),
             "estado": (st.get("type") or {}).get("state", "pre"),
             "periodo": int(st.get("period") or 0),
             "reloj": st.get("displayClock") or "12:00",
@@ -47,6 +50,17 @@ def partidos_nba(datos=None, fecha=None):
             "favorito": favorito,
         })
     return salida
+
+
+def fecha_este(iso):
+    """Fecha del partido en hora del Este de EE.UU. (la que usa Kalshi en sus tickers)."""
+    if not iso:
+        return None
+    try:
+        dt = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return (dt.astimezone(timezone.utc) - timedelta(hours=5)).date()
 
 
 def _apellido(nombre):
@@ -94,6 +108,7 @@ def partidos_tenis(datos_por_tour=None):
                                          ("australian open", "roland garros", "french open", "wimbledon", "us open"))) else 3
                     salida.append({
                         "id": comp.get("id"),
+                        "fecha": fecha_este(comp.get("date") or ev.get("date")),
                         "estado": (st.get("type") or {}).get("state", "pre"),
                         "torneo": torneo,
                         "mejor_de": int(periodos),
