@@ -166,3 +166,77 @@ def test_previa_24h_si_no_hay_guardada():
     emp = estrategia.emparejar([dict(NBA_KALSHI[0], markets=mercados)], espn.partidos_nba(NBA_ESPN), "nba")
     dal = next(o for o in estrategia.evaluar(emp, "nba", {}) if o["nombre"] == "DAL")
     assert dal["confianza"] == "media"
+
+
+# ---------- segunda opinión de las casas + movimiento de la línea ----------
+import copy  # noqa: E402
+
+
+def _nba_pre(odds):
+    d = copy.deepcopy(NBA_ESPN)
+    comp = d["events"][0]["competitions"][0]
+    comp["status"] = {"period": 0, "displayClock": "12:00", "type": {"state": "pre"}}
+    comp["odds"] = odds
+    return d
+
+
+def test_moneyline_formatos():
+    assert espn.moneyline([{"moneyline": {"home": {"close": {"odds": "-150"}}, "away": {"close": {"odds": "+130"}}}}]) == \
+        {"home": -150, "away": 130}
+    assert espn.moneyline([{"homeTeamOdds": {"moneyLine": -200}, "awayTeamOdds": {"moneyLine": 170}}]) == \
+        {"home": -200, "away": 170}
+    assert espn.moneyline([{"details": "LAL -4.5"}]) is None
+    assert espn.moneyline([{"moneyline": {"home": {"close": {"odds": "OFF"}}, "away": {"close": {"odds": "EVEN"}}}}]) is None
+
+
+def test_previa_promedia_kalshi_y_casas():
+    # LAL local -150 / DAL +130 → casas sin comisión LAL ~58%, DAL ~42%; Kalshi: DAL 63%, LAL 37%
+    partidos = espn.partidos_nba(_nba_pre([{"details": "LAL -3.5",
+        "moneyline": {"home": {"close": {"odds": "-150"}}, "away": {"close": {"odds": "+130"}}}}]))
+    emp = estrategia.emparejar(NBA_KALSHI, partidos, "nba")
+    previas = {}
+    estrategia.guardar_previas(emp, previas, "t1")
+    dal = previas["KXNBAGAME-26DEC02DALLAL-DAL"]
+    assert dal["kalshi"] == 0.63 and abs(dal["casas"] - 0.4202) < 0.001
+    assert abs(dal["p"] - (0.63 + dal["casas"]) / 2) < 0.001
+    assert abs(previas["KXNBAGAME-26DEC02DALLAL-LAL"]["p"] + dal["p"] - 1) < 0.001
+
+
+def test_previa_sin_casas_es_solo_kalshi():
+    partidos = espn.partidos_nba(_nba_pre([{"details": "LAL -3.5"}]))
+    emp = estrategia.emparejar(NBA_KALSHI, partidos, "nba")
+    previas = {}
+    estrategia.guardar_previas(emp, previas, "t1")
+    assert previas["KXNBAGAME-26DEC02DALLAL-DAL"]["p"] == 0.63
+    assert "casas" not in previas["KXNBAGAME-26DEC02DALLAL-DAL"]
+
+
+def test_movimiento_de_linea_pide_mas_ventaja():
+    partidos = espn.partidos_nba(_nba_pre([]))
+    emp = estrategia.emparejar(NBA_KALSHI, partidos, "nba")
+    # el bot vio a DAL en 75% al abrir; ahora está en 63% → bajó 12 puntos
+    previas = {"KXNBAGAME-26DEC02DALLAL-DAL": {"p": 0.75, "ts": "t0"},
+               "KXNBAGAME-26DEC02DALLAL-LAL": {"p": 0.25, "ts": "t0"}}
+    estrategia.guardar_previas(emp, previas, "t1")
+    assert previas["KXNBAGAME-26DEC02DALLAL-DAL"]["apertura"] == 0.75
+    assert estrategia.movimiento(previas["KXNBAGAME-26DEC02DALLAL-DAL"]) == -0.12
+    assert estrategia.movimiento(previas["KXNBAGAME-26DEC02DALLAL-LAL"]) == 0.12
+    # la apertura no cambia en vueltas siguientes
+    estrategia.guardar_previas(emp, previas, "t2")
+    assert previas["KXNBAGAME-26DEC02DALLAL-DAL"]["apertura"] == 0.75
+    # ya en vivo: DAL pide 5+3 = 8 puntos, LAL solo 5
+    vivo = estrategia.emparejar(NBA_KALSHI, espn.partidos_nba(NBA_ESPN), "nba")
+    ops = {o["nombre"]: o for o in estrategia.evaluar(vivo, "nba", previas)}
+    assert ops["DAL"]["ventaja_requerida"] == 0.08 and ops["LAL"]["ventaja_requerida"] == 0.05
+    o = dict(ops["DAL"], ventaja=0.06, ask=0.5, confianza="media")
+    assert not estrategia.es_apuesta(o)
+    assert estrategia.es_apuesta(dict(o, ventaja=0.09))
+
+
+def test_sin_previa_usa_casas_antes_que_spread():
+    d = copy.deepcopy(NBA_ESPN)
+    d["events"][0]["competitions"][0]["odds"] = [{"details": "LAL -4.5",
+        "homeTeamOdds": {"moneyLine": -150}, "awayTeamOdds": {"moneyLine": 130}}]
+    p = espn.partidos_nba(d)[0]
+    idx_dal = next(i for i, e in enumerate(p["equipos"]) if e["abrev"] == "DAL")
+    assert abs(estrategia._previa_nba({"ticker": "x"}, p, idx_dal, {}) - 0.4202) < 0.001

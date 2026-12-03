@@ -21,6 +21,12 @@ PRECIO_MINIMO = _f("PRECIO_MINIMO", 0.15)            # no comprar longshots
 MAX_POSICIONES = int(_f("MAX_POSICIONES", 5))        # apuestas abiertas a la vez
 PERDIDA_MAXIMA_DIA = _f("PERDIDA_MAXIMA_DIA", 30)    # si se pierde esto en el día, no compra más
 
+# Segunda opinión: cuánto pesa la cuota de las casas de apuestas (ESPN/DraftKings) frente a Kalshi
+PESO_CASAS = _f("PESO_CASAS", 0.5)                   # 0.5 = promedio mitad y mitad; 0 = solo Kalshi
+# Movimiento de la línea antes del partido
+MOVIMIENTO_FUERTE = _f("MOVIMIENTO_FUERTE", 0.08)    # si el precio bajó 8+ puntos en contra de ese lado...
+VENTAJA_EXTRA = _f("VENTAJA_EXTRA", 0.03)            # ...se pide 3 puntos más de ventaja para comprarlo
+
 DEPORTES = [d.strip() for d in os.environ.get("DEPORTES", "nba,tenis").split(",") if d.strip()]
 
 SERIES = {

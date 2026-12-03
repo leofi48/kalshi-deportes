@@ -8,10 +8,12 @@ Cada 5 minutos el bot:
    - **Antes del partido** guarda el precio de Kalshi sin comisión (es la mejor estimación previa).
    - **Tenis:** modelo de Markov (punto → juego → set → partido) actualizado con el marcador.
    - **NBA:** ventaja en puntos + tiempo que queda + margen esperado antes del partido.
-4. Si el modelo ve **5 puntos o más** de ventaja sobre el precio, y el precio está entre **15¢ y 89¢**, **compra SÍ** por **$10**.
-5. En el mismo momento deja puesta la **venta automática al +12%**.
-6. Si el precio cae **20%**, vende para cortar la pérdida (stop).
-7. Te avisa con un **issue de GitHub** (te llega por correo): "Se comenzo la apuesta…", "Gano $…", "Perdio $…".
+   - **Segunda opinión (NBA):** la probabilidad de antes del partido es el promedio de Kalshi y de la cuota de ganador de las casas de apuestas (DraftKings vía ESPN), las dos sin comisión.
+4. **Movimiento de la línea:** si antes del partido el precio de un lado bajó **8 puntos o más** desde que el bot lo vio por primera vez, para ese lado se piden **8 puntos** de ventaja en vez de 5.
+5. Si el modelo ve **5 puntos o más** de ventaja sobre el precio, y el precio está entre **15¢ y 89¢**, **compra SÍ** por **$10**.
+6. En el mismo momento deja puesta la **venta automática al +12%**.
+7. Si el precio cae **20%**, vende para cortar la pérdida (stop).
+8. Te avisa con un **issue de GitHub** (te llega por correo): "Se comenzo la apuesta…", "Gano $…", "Perdio $…".
 
 Límites: máximo 5 apuestas abiertas, una por partido, y si en el día se pierden $30 no compra más hasta mañana.
 
@@ -38,7 +40,7 @@ Nunca subas la llave privada como archivo al repositorio.
 ## Otras variables (opcionales)
 
 `MONTO_POR_APUESTA` (10) · `DEPORTES` (`nba,tenis`) · `TAKE_PROFIT` (0.12) · `STOP_LOSS` (0.20) ·
-`VENTAJA_MINIMA` (0.05) · `PRECIO_MAXIMO` (0.89) · `MAX_POSICIONES` (5) · `PERDIDA_MAXIMA_DIA` (30)
+`VENTAJA_MINIMA` (0.05) · `PRECIO_MAXIMO` (0.89) · `MAX_POSICIONES` (5) · `PERDIDA_MAXIMA_DIA` (30) · `PESO_CASAS` (0.5) · `MOVIMIENTO_FUERTE` (0.08) · `VENTAJA_EXTRA` (0.03)
 
 ## Resultados
 

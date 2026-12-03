@@ -74,18 +74,56 @@ def medio(m):
     return precio(m, "last_price") or a or b
 
 
+def prob_americana(c):
+    """Cuota americana → probabilidad implícita (con comisión): -150 → 0.60, +130 → 0.435."""
+    return -c / (-c + 100) if c < 0 else 100 / (c + 100)
+
+
+def casas_sin_comision(p, idx0, idx1):
+    """Probabilidad de las casas de apuestas para los dos lados, sin comisión. None si no hay cuota."""
+    eqs = p.get("equipos") or []
+    if len(eqs) != 2:
+        return None
+    c0, c1 = eqs[idx0].get("ml"), eqs[idx1].get("ml")
+    if not c0 or not c1:
+        return None
+    a, b = prob_americana(c0), prob_americana(c1)
+    return a / (a + b), b / (a + b)
+
+
 def guardar_previas(emparejados, previas, ahora):
-    """Antes de empezar el partido, guarda la probabilidad del mercado (sin comisión) de cada lado."""
+    """Antes de empezar el partido, guarda la probabilidad de cada lado (sin comisión).
+
+    - kalshi: precio de Kalshi sin comisión.
+    - casas: cuota de ganador de las casas de apuestas (ESPN/DraftKings) sin comisión, si la hay.
+    - p: la que usa el modelo = promedio de las dos (o solo Kalshi si no hay cuota de casas).
+    - apertura: el primer precio de Kalshi que vio el bot, para medir cuánto se movió la línea.
+    """
     for ev, p, lados in emparejados:
         if p["estado"] != "pre":
             continue
-        m0, m1 = lados[0][0], lados[1][0]
+        (m0, i0), (m1, i1) = lados
         x0, x1 = medio(m0), medio(m1)
         if not x0 or not x1:
             continue
         s = x0 + x1
-        previas[m0["ticker"]] = {"p": round(x0 / s, 4), "ts": ahora}
-        previas[m1["ticker"]] = {"p": round(x1 / s, 4), "ts": ahora}
+        k = (x0 / s, x1 / s)
+        casas = casas_sin_comision(p, i0, i1)
+        for m, kp, cp in zip((m0, m1), k, casas or (None, None)):
+            antes = previas.get(m["ticker"]) or {}
+            apertura = antes.get("apertura", antes.get("kalshi", antes.get("p", kp)))
+            final = kp if cp is None else (1 - config.PESO_CASAS) * kp + config.PESO_CASAS * cp
+            d = {"p": round(final, 4), "kalshi": round(kp, 4), "apertura": round(apertura, 4), "ts": ahora}
+            if cp is not None:
+                d["casas"] = round(cp, 4)
+            previas[m["ticker"]] = d
+
+
+def movimiento(previa):
+    """Cuánto se movió el precio de Kalshi antes del partido (último − primero). 0 si no se sabe."""
+    if not previa or "apertura" not in previa or "kalshi" not in previa:
+        return 0.0
+    return round(previa["kalshi"] - previa["apertura"], 4)
 
 
 def previa_24h(lados):
@@ -100,6 +138,9 @@ def previa_24h(lados):
 def _previa_nba(m, p, idx, previas):
     if m["ticker"] in previas:
         return previas[m["ticker"]]["p"]
+    casas = casas_sin_comision(p, idx, 1 - idx)
+    if casas:
+        return casas[0]
     if p.get("favorito"):
         abrev, pts = p["favorito"]
         eq = p["equipos"][idx]
@@ -146,8 +187,14 @@ def evaluar(emparejados, deporte, previas):
                 prob = modelos.prob_tenis_vivo(previa, j["juegos"], otro["juegos"], p["mejor_de"], saca_a=saca)
                 nombre, rival = j["nombre"], otro["nombre"]
                 marcador = " ".join(f"{a}-{b}" for a, b in zip(j["juegos"], otro["juegos"]))
+            mov = movimiento(previas.get(m["ticker"]))
+            requerida = config.VENTAJA_MINIMA
+            if mov <= -config.MOVIMIENTO_FUERTE:
+                requerida += config.VENTAJA_EXTRA  # el mercado se fue en contra de este lado antes del partido
             salida.append({
                 "deporte": deporte,
+                "movimiento": mov,
+                "ventaja_requerida": round(requerida, 4),
                 "evento": ev.get("event_ticker"),
                 "ticker": m["ticker"],
                 "nombre": nombre,
@@ -162,6 +209,6 @@ def evaluar(emparejados, deporte, previas):
 
 
 def es_apuesta(o):
-    return (o["ventaja"] >= config.VENTAJA_MINIMA
+    return (o["ventaja"] >= o.get("ventaja_requerida", config.VENTAJA_MINIMA)
             and config.PRECIO_MINIMO <= o["ask"] <= config.PRECIO_MAXIMO
             and o["confianza"] != "baja")

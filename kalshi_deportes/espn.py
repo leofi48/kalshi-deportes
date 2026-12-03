@@ -12,6 +12,40 @@ def _get(ruta, params=None):
     return r.json()
 
 
+def _americana(v):
+    """'-150', '+130', 'EVEN', 130 → número; None si no hay cuota."""
+    if v is None or isinstance(v, bool):
+        return None
+    if isinstance(v, (int, float)):
+        return float(v) if abs(v) >= 100 else None
+    s = str(v).strip().upper()
+    if s in ("EVEN", "EV", "PK"):
+        return 100.0
+    try:
+        x = float(s.replace("+", ""))
+    except ValueError:
+        return None
+    return x if abs(x) >= 100 else None
+
+
+def moneyline(odds):
+    """Cuota de ganador de las casas de apuestas (DraftKings vía ESPN): {"home": -150, "away": +130} o None."""
+    for o in odds or []:
+        if not isinstance(o, dict):
+            continue
+        ml = o.get("moneyline") or {}
+        for nivel in ("current", "close", "open"):
+            h = _americana(((ml.get("home") or {}).get(nivel) or {}).get("odds"))
+            a = _americana(((ml.get("away") or {}).get(nivel) or {}).get("odds"))
+            if h and a:
+                return {"home": h, "away": a}
+        h = _americana((o.get("homeTeamOdds") or {}).get("moneyLine"))
+        a = _americana((o.get("awayTeamOdds") or {}).get("moneyLine"))
+        if h and a:
+            return {"home": h, "away": a}
+    return None
+
+
 def partidos_nba(datos=None, fecha=None):
     """Lista de partidos: {id, estado(pre/in/post), periodo, reloj, equipos:[{nombres, puntos, favorito_por}]}."""
     datos = datos if datos is not None else _get("basketball/nba/scoreboard", {"dates": fecha} if fecha else None)
@@ -40,6 +74,10 @@ def partidos_nba(datos=None, fecha=None):
                 favorito = (abrev.strip().upper(), abs(float(num)))
             except ValueError:
                 favorito = None
+        # cuota de ganador de las casas (segunda opinión)
+        ml = moneyline(comp.get("odds"))
+        for eq in equipos:
+            eq["ml"] = (ml or {}).get("home" if eq["local"] else "away")
         salida.append({
             "id": ev.get("id"),
             "fecha": fecha_este(comp.get("date") or ev.get("date")),

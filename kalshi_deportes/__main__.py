@@ -48,7 +48,9 @@ def correr(carpeta):
     for o in oportunidades:
         marca = "APUESTA" if estrategia.es_apuesta(o) else "-"
         print(f"  {marca:8} {o['nombre']} vs {o['rival']} [{o['marcador']}] modelo {o['prob']:.0%} "
-              f"Kalshi {o['ask'] * 100:.0f}¢ ventaja {o['ventaja'] * 100:+.1f} ({o['confianza']})")
+              f"Kalshi {o['ask'] * 100:.0f}¢ ventaja {o['ventaja'] * 100:+.1f} ({o['confianza']})"
+              + (f" · línea {o['movimiento'] * 100:+.0f} → pide {o['ventaja_requerida'] * 100:.0f}"
+                 if o.get("movimiento", 0) <= -config.MOVIMIENTO_FUERTE else ""))
 
     perdida = cartera.ganancia_hoy(estado)
     if perdida <= -config.PERDIDA_MAXIMA_DIA:
