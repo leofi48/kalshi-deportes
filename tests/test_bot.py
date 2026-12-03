@@ -1,0 +1,150 @@
+import os
+
+import pytest
+
+os.environ["MODO"] = "practica"
+
+from kalshi_deportes import cartera, config, espn, estrategia, modelos  # noqa: E402
+
+
+# ---------- modelos ----------
+def test_phi_inversa():
+    for p in (0.1, 0.5, 0.73, 0.95):
+        assert abs(modelos.phi(modelos.phi_inv(p)) - p) < 1e-6
+
+
+def test_nba_inicio_igual_previa():
+    assert abs(modelos.prob_nba(0, 48, 0.65) - 0.65) < 1e-6
+
+
+def test_nba_ventaja_al_final():
+    assert modelos.prob_nba(10, 1, 0.5) > 0.99
+    assert modelos.prob_nba(-10, 1, 0.5) < 0.01
+    assert modelos.prob_nba(5, 0, 0.3) == 1.0
+
+
+def test_minutos_nba():
+    assert modelos.minutos_restantes_nba(1, "12:00") == 48
+    assert modelos.minutos_restantes_nba(3, "4:30") == 16.5
+    assert modelos.minutos_restantes_nba(5, "2:00") == 2
+
+
+def test_juego_tenis():
+    assert abs(modelos.prob_juego(0.5) - 0.5) < 1e-9
+    assert 0.78 < modelos.prob_juego(0.63) < 0.81
+
+
+def test_tenis_parejo():
+    assert abs(modelos.prob_partido(0.63, 0.63) - 0.5) < 1e-9
+    assert abs(modelos.prob_partido(0.63, 0.63, al_mejor_de=5) - 0.5) < 1e-9
+
+
+def test_calibrar_reproduce_previa():
+    for p in (0.3, 0.6, 0.85):
+        pa, pb = modelos.calibrar_tenis(p)
+        assert abs(modelos.prob_partido(pa, pb) - p) < 1e-3
+
+
+def test_estado_tenis():
+    assert modelos.estado_tenis([7, 4], [5, 3]) == (1, 0, 4, 3)
+    assert modelos.estado_tenis([6, 6], [4, 7]) == (1, 1, 0, 0)
+    assert modelos.estado_tenis([6, 3, 2], [7, 6, 1]) == (0, 2, 2, 1)
+
+
+def test_tenis_ejemplo_instagram():
+    # van der Merwe: favorito leve, ganó el 1er set 7-5 y va 4-3 → ~90%+
+    p = modelos.prob_tenis_vivo(0.6, [7, 4], [5, 3])
+    assert 0.85 < p < 0.99
+    # ganó un set y va perdiendo el segundo 0-4 → baja bastante
+    assert modelos.prob_tenis_vivo(0.6, [6, 0], [3, 4]) < p
+
+
+def test_tiebreak_parejo():
+    assert abs(modelos.prob_tiebreak(0.63, 0.63, True) - 0.5) < 1e-9
+
+
+# ---------- ESPN + emparejar ----------
+NBA_ESPN = {"events": [{"id": "1", "competitions": [{
+    "status": {"period": 3, "displayClock": "4:10", "type": {"state": "in"}},
+    "odds": [{"details": "LAL -4.5"}],
+    "competitors": [
+        {"homeAway": "home", "score": "80", "team": {"abbreviation": "LAL", "displayName": "Los Angeles Lakers",
+                                                   "shortDisplayName": "Lakers", "location": "Los Angeles"}},
+        {"homeAway": "away", "score": "88", "team": {"abbreviation": "DAL", "displayName": "Dallas Mavericks",
+                                                   "shortDisplayName": "Mavericks", "location": "Dallas"}},
+    ]}]}]}
+
+NBA_KALSHI = [{"event_ticker": "KXNBAGAME-26DEC02DALLAL", "markets": [
+    {"ticker": "KXNBAGAME-26DEC02DALLAL-DAL", "yes_sub_title": "Dallas", "status": "active",
+     "yes_bid_dollars": "0.6200", "yes_ask_dollars": "0.6400"},
+    {"ticker": "KXNBAGAME-26DEC02DALLAL-LAL", "yes_sub_title": "Los Angeles L", "status": "active",
+     "yes_bid_dollars": "0.3600", "yes_ask_dollars": "0.3800"},
+]}]
+
+
+def test_emparejar_nba_y_evaluar():
+    partidos = espn.partidos_nba(NBA_ESPN)
+    assert partidos[0]["favorito"] == ("LAL", 4.5)
+    emp = estrategia.emparejar(NBA_KALSHI, partidos, "nba")
+    assert len(emp) == 1
+    lados = {m["ticker"][-3:]: idx for m, idx in emp[0][2]}
+    assert partidos[0]["equipos"][lados["DAL"]]["abrev"] == "DAL"
+    ops = estrategia.evaluar(emp, "nba", {})
+    dal = next(o for o in ops if o["nombre"] == "DAL")
+    assert dal["confianza"] == "baja"  # sin precio previo guardado
+    previas = {"KXNBAGAME-26DEC02DALLAL-DAL": {"p": 0.40, "ts": "x"}, "KXNBAGAME-26DEC02DALLAL-LAL": {"p": 0.60, "ts": "x"}}
+    ops = estrategia.evaluar(emp, "nba", previas)
+    dal = next(o for o in ops if o["nombre"] == "DAL")
+    assert dal["confianza"] == "media" and 0.6 < dal["prob"] < 0.9
+
+
+TENIS_ESPN = {"atp": {"events": [{"name": "UTR Pro Series", "groupings": [{"grouping": {"slug": "mens-singles"}, "competitions": [{
+    "id": "9", "status": {"type": {"state": "in"}},
+    "competitors": [
+        {"athlete": {"displayName": "Wihan van der Merwe"}, "linescores": [{"value": 7}, {"value": 4}]},
+        {"athlete": {"displayName": "Frederick McRae"}, "linescores": [{"value": 5}, {"value": 3}]},
+    ]}]}]}]}}
+
+TENIS_KALSHI = [{"event_ticker": "KXATPMATCH-X", "markets": [
+    {"ticker": "KXATPMATCH-X-MCR", "yes_sub_title": "Frederick McRae", "status": "active",
+     "yes_bid_dollars": "0.0800", "yes_ask_dollars": "0.1000"},
+    {"ticker": "KXATPMATCH-X-VDM", "yes_sub_title": "Wihan van der Merwe", "status": "active",
+     "yes_bid_dollars": "0.7800", "yes_ask_dollars": "0.8000"},
+]}]
+
+
+def test_emparejar_tenis_y_apuesta():
+    partidos = espn.partidos_tenis(TENIS_ESPN)
+    emp = estrategia.emparejar(TENIS_KALSHI, partidos, "tenis")
+    assert len(emp) == 1
+    previas = {"KXATPMATCH-X-VDM": {"p": 0.6, "ts": "x"}, "KXATPMATCH-X-MCR": {"p": 0.4, "ts": "x"}}
+    ops = estrategia.evaluar(emp, "tenis", previas)
+    vdm = next(o for o in ops if "Merwe" in o["nombre"])
+    assert vdm["prob"] > 0.85 and estrategia.es_apuesta(vdm)
+
+
+# ---------- cartera en práctica ----------
+def test_ciclo_practica_take_profit_y_stop():
+    estado = {"previas": {}, "abiertas": [], "cerradas": []}
+    avisos = []
+    o = {"deporte": "nba", "evento": "E1", "ticker": "T1", "nombre": "DAL", "rival": "LAL",
+         "marcador": "88-80", "prob": 0.75, "ask": 0.64, "ventaja": 0.11, "confianza": "media"}
+    pos = cartera.abrir(estado, o, None, avisos)
+    assert pos["contratos"] == 15 and pos["objetivo"] == 0.72 and pos["stop"] == 0.51
+    assert cartera.abrir(estado, o, None, avisos) is None  # no dos veces el mismo partido
+    cartera.revisar(estado, {"T1": {"status": "active", "yes_bid_dollars": "0.6800"}}, None, avisos)
+    assert len(estado["abiertas"]) == 1
+    cartera.revisar(estado, {"T1": {"status": "active", "yes_bid_dollars": "0.7300"}}, None, avisos)
+    c = estado["cerradas"][0]
+    assert c["motivo"] == "venta +12%" and c["ganancia"] == pytest.approx(15 * 0.08 - c["comision"], abs=0.01)
+    assert avisos[0]["titulo"].startswith("Se comenzo") and avisos[-1]["titulo"].startswith("Gano")
+
+    o2 = dict(o, evento="E2", ticker="T2")
+    cartera.abrir(estado, o2, None, avisos)
+    cartera.revisar(estado, {"T2": {"status": "active", "yes_bid_dollars": "0.5000"}}, None, avisos)
+    assert estado["cerradas"][-1]["motivo"] == "stop -20%" and estado["cerradas"][-1]["ganancia"] < 0
+    assert avisos[-1]["titulo"].startswith("Perdio")
+
+
+def test_objetivo_nunca_pasa_de_99():
+    assert cartera.objetivos(0.89)[0] == 0.99
