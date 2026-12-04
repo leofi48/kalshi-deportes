@@ -67,15 +67,15 @@
    "ticker": "KXNBAGAME-26DEC03UTAPOR-UTA",
    "nombre": "UTAH",
    "rival": "POR",
-   "marcador_entrada": "40-31, cuarto 2, quedan 4:04",
-   "prob_modelo": 0.6098,
-   "ventaja": 0.2098,
-   "abierta_ts": "2026-12-04T03:57:39+00:00",
-   "comision": 0.41,
-   "contratos": 24,
-   "entrada": 0.4,
-   "objetivo": 0.45,
-   "stop": 0.32
+   "marcador_entrada": "47-42, cuarto 2, quedan 1:35",
+   "prob_modelo": 0.4765,
+   "ventaja": 0.1865,
+   "abierta_ts": "2026-12-04T04:02:39+00:00",
+   "comision": 0.5,
+   "contratos": 34,
+   "entrada": 0.29,
+   "objetivo": 0.33,
+   "stop": 0.23
   }
  ],
  "cerradas": [
@@ -141,6 +141,27 @@
    "cierre_ts": "2026-12-04T03:57:39+00:00",
    "motivo": "stop -20%",
    "ganancia": -3.13
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC03UTAPOR",
+   "ticker": "KXNBAGAME-26DEC03UTAPOR-UTA",
+   "nombre": "UTAH",
+   "rival": "POR",
+   "marcador_entrada": "40-31, cuarto 2, quedan 4:04",
+   "prob_modelo": 0.6098,
+   "ventaja": 0.2098,
+   "abierta_ts": "2026-12-04T03:57:39+00:00",
+   "comision": 0.41,
+   "contratos": 24,
+   "entrada": 0.4,
+   "objetivo": 0.45,
+   "stop": 0.32,
+   "cierre_precio": 0.28,
+   "cierre_ts": "2026-12-04T04:02:39+00:00",
+   "motivo": "stop -20%",
+   "ganancia": -3.63
   }
  ]
 }
