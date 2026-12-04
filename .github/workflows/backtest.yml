@@ -21,4 +21,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add resultados/
-          git commit -q -m "Resultados del backtest SMC" && git push -q
+          git commit -q -m "Resultados del backtest SMC" && (git push -q || (sleep 10 && git pull -q --rebase && git push -q)) || true

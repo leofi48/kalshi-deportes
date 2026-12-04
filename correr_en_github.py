@@ -23,3 +23,11 @@ json.dump(res, open("resultados/resumen.json", "w"), indent=1, ensure_ascii=Fals
 for k, ops in todas.items():
     pd.DataFrame(ops).to_csv(f"resultados/operaciones_{k}.csv", index=False)
 print(json.dumps(res, indent=1, ensure_ascii=False))
+
+# copia de los datos en el registro (para analizarlos fuera de GitHub)
+import base64, gzip
+for nombre in ("nq_5m", "es_5m"):
+    crudo = gzip.compress(open(f"resultados/{nombre}.csv", "rb").read())
+    print(f"===DATOS {nombre}===")
+    print(base64.b64encode(crudo).decode())
+    print(f"===FIN {nombre}===")
