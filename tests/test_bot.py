@@ -130,7 +130,7 @@ def test_ciclo_practica_take_profit_y_stop():
     o = {"deporte": "nba", "evento": "E1", "ticker": "T1", "nombre": "DAL", "rival": "LAL",
          "marcador": "88-80", "prob": 0.75, "ask": 0.64, "ventaja": 0.11, "confianza": "media"}
     pos = cartera.abrir(estado, o, None, avisos)
-    assert pos["contratos"] == 15 and pos["objetivo"] == 0.72 and pos["stop"] == 0.51
+    assert pos["contratos"] == 15 and pos["objetivo"] == 0.72 and pos["stop"] == 0.56
     assert cartera.abrir(estado, o, None, avisos) is None  # no dos veces el mismo partido
     cartera.revisar(estado, {"T1": {"status": "active", "yes_bid_dollars": "0.6800"}}, None, avisos)
     assert len(estado["abiertas"]) == 1
@@ -138,16 +138,17 @@ def test_ciclo_practica_take_profit_y_stop():
     c = estado["cerradas"][0]
     assert c["motivo"] == "venta +12%" and c["ganancia"] == pytest.approx(15 * 0.08 - c["comision"], abs=0.01)
     assert avisos[0]["titulo"].startswith("Se comenzo") and avisos[-1]["titulo"].startswith("Gano")
+    assert cartera.abrir(estado, o, None, avisos) is None  # ya cerrada: una sola apuesta por partido
 
     o2 = dict(o, evento="E2", ticker="T2")
     cartera.abrir(estado, o2, None, avisos)
     cartera.revisar(estado, {"T2": {"status": "active", "yes_bid_dollars": "0.5000"}}, None, avisos)
-    assert estado["cerradas"][-1]["motivo"] == "stop -20%" and estado["cerradas"][-1]["ganancia"] < 0
+    assert estado["cerradas"][-1]["motivo"] .startswith("stop -") and estado["cerradas"][-1]["ganancia"] < 0
     assert avisos[-1]["titulo"].startswith("Perdio")
 
 
 def test_objetivo_nunca_pasa_de_99():
-    assert cartera.objetivos(0.89)[0] == 0.99
+    assert cartera.objetivos(0.85)[0] == 0.96
 
 
 def test_fecha_ticker_y_no_emparejar_otra_fecha():

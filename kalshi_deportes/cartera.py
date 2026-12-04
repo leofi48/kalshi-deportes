@@ -1,4 +1,4 @@
-"""Abre y cierra apuestas: compra, venta automática al +12% y stop al -20%.
+"""Abre y cierra apuestas: compra, venta automática al +12% y stop.
 
 En modo práctica se simula todo con los precios reales de Kalshi.
 En modo demo/real se mandan órdenes de verdad a Kalshi con la llave del usuario.
@@ -59,6 +59,8 @@ def abrir(estado, o, api, avisos):
     """Compra SÍ del lado `o` y deja puesta la venta al +12%."""
     if any(p["evento"] == o["evento"] for p in estado["abiertas"]):
         return None
+    if config.UNA_POR_PARTIDO and any(c["evento"] == o["evento"] for c in estado["cerradas"]):
+        return None  # ya se apostó en este partido: una sola apuesta por partido
     contratos = int(config.MONTO_POR_APUESTA // o["ask"])
     if contratos < 1:
         return None
@@ -93,7 +95,7 @@ def abrir(estado, o, api, avisos):
                    f"Marcador: {o['marcador']}\n"
                    f"Modelo {o['prob']:.0%} vs Kalshi {entrada * 100:.0f}¢ (ventaja {o['ventaja'] * 100:.1f} puntos)\n\n"
                    f"{llenos} contratos a {entrada * 100:.0f}¢ = ${llenos * entrada:.2f}\n"
-                   f"Venta automática (+12%): {objetivo * 100:.0f}¢ · Stop (-20%): {stop * 100:.0f}¢"),
+                   f"Venta automática (+12%): {objetivo * 100:.0f}¢ · Stop (-{config.STOP_LOSS:.0%}): {stop * 100:.0f}¢"),
     })
     return pos
 
@@ -129,7 +131,7 @@ def _resultado(m):
 
 
 def revisar(estado, mercados, api, avisos):
-    """Revisa cada apuesta abierta: venta al +12%, stop al -20% o partido terminado."""
+    """Revisa cada apuesta abierta: venta al +12%, stop o partido terminado."""
     for pos in list(estado["abiertas"]):
         m = mercados.get(pos["ticker"])
         if m is None:
@@ -147,7 +149,7 @@ def revisar(estado, mercados, api, avisos):
             elif bid is not None and bid >= pos["objetivo"]:
                 _cerrar(estado, pos, pos["objetivo"], "venta +12%", 0, avisos)
             elif bid is not None and bid <= pos["stop"]:
-                _cerrar(estado, pos, bid, "stop -20%", comision(pos["contratos"], bid), avisos)
+                _cerrar(estado, pos, bid, f"stop -{config.STOP_LOSS:.0%}", comision(pos["contratos"], bid), avisos)
             continue
 
         # ----- demo / real -----
@@ -178,6 +180,6 @@ def revisar(estado, mercados, api, avisos):
                     print(f"  Stop parcial en {pos['nombre']}: vendí {llenos} de {quedan}")
                     continue
                 precio_prom = (vendidos * pos["objetivo"] + llenos * float(r.get("average_fill_price") or bid)) / pos["contratos"]
-                _cerrar(estado, pos, precio_prom, "stop -20%", comision(llenos, bid), avisos)
+                _cerrar(estado, pos, precio_prom, f"stop -{config.STOP_LOSS:.0%}", comision(llenos, bid), avisos)
             except Exception as e:
                 print(f"  Error al ejecutar el stop de {pos['nombre']}: {e}")
