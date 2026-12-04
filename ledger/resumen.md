@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | POR vs UTAH | 74¢ | 83¢ | 59¢ | 13 |
 
 ## Últimas cerradas
 
