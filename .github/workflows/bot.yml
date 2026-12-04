@@ -54,7 +54,11 @@ jobs:
           import json, os, subprocess
           if os.path.exists("avisos.json"):
               for a in json.load(open("avisos.json")):
-                  subprocess.run(["gh", "issue", "create", "--title", a["titulo"], "--body", a["cuerpo"]], check=False)
+                  cuerpo = a["cuerpo"] + "\n\n@leofi48"  # la mención y la asignación hacen que GitHub mande el correo
+                  r = subprocess.run(["gh", "issue", "create", "--title", a["titulo"], "--body", cuerpo,
+                                      "--assignee", "leofi48"], check=False)
+                  if r.returncode != 0:
+                      subprocess.run(["gh", "issue", "create", "--title", a["titulo"], "--body", cuerpo], check=False)
           EOF
             rm -f avisos.json
             # guardar el registro
