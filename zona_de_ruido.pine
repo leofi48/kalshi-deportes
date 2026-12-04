@@ -1,0 +1,120 @@
+//@version=6
+// Zona de Ruido (Beat the Market) — Zarattini, Aziz y Barbon (2024), adaptada a MNQ / MES.
+// Úsala en gráfico de 5 minutos (también sirve 1, 10, 15 o 30 min).
+// Reglas:
+//  1. Ruido a cada hora del día = promedio de los últimos 14 días de |precio / apertura de las 9:30 NY - 1|.
+//  2. Límite de arriba = máx(apertura de hoy, cierre de ayer) x (1 + ruido). Límite de abajo = mín(...) x (1 - ruido).
+//  3. Solo se revisa cada 30 minutos (cierres de 10:00, 10:30 ... 15:30 hora de Nueva York = 9:00 ... 14:30 Dallas).
+//     Precio arriba del límite de arriba -> COMPRA. Abajo del límite de abajo -> VENTA.
+//  4. Salida (también cada 30 min): comprado y el precio cierra debajo del límite de arriba o del VWAP (el más alto)
+//     -> sale. Vendido: al revés.
+//  5. Todo se cierra a las 16:00 NY (15:00 Dallas).
+strategy("Zona de Ruido (Beat the Market)", overlay = true, process_orders_on_close = true,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.62, slippage = 1,
+     default_qty_type = strategy.fixed, default_qty_value = 1, initial_capital = 10000, max_bars_back = 500)
+
+// ---------- Ajustes ----------
+dias      = input.int(14, "Días para medir el ruido", minval = 5, maxval = 60)
+mult      = input.float(1.0, "Multiplicador de la zona", minval = 0.5, maxval = 3.0, step = 0.1)
+cada      = input.int(30, "Revisar cada (minutos)", options = [15, 30, 60])
+usarVwap  = input.bool(true, "Salir también si cruza el VWAP")
+direccion = input.string("Ambas", "Dirección", options = ["Ambas", "Solo compras", "Solo ventas"])
+desde     = input.time(timestamp("2020-01-01T00:00:00"), "Probar desde")
+mostrar   = input.bool(true, "Dibujar la zona y el VWAP")
+
+TZ = "America/New_York"
+tfMin = timeframe.in_seconds() / 60
+if barstate.isfirst and (not timeframe.isintraday or tfMin > 30)
+    runtime.error("Usa un gráfico de 30 minutos o menos (recomendado: 5 minutos).")
+
+enSesion = not na(time(timeframe.period, "0930-1600", TZ))
+minDia   = hour(time, TZ) * 60 + minute(time, TZ) - 570      // minutos desde las 9:30 (inicio de la vela)
+minCierre = minDia + tfMin                                     // minutos desde las 9:30 al cerrar la vela
+columnas = int(math.ceil(390 / tfMin))
+col      = int(math.floor(minDia / tfMin))
+nuevoDia = enSesion and minDia == 0
+
+// ---------- Memoria de los últimos días ----------
+var matrix<float> mov = matrix.new<float>(dias + 1, columnas, na)
+var int fila = -1
+var int diasVistos = 0
+var float abre = na
+var float cierreAyer = na
+var float ultimoCierre = na
+var float pv = 0.0
+var float vv = 0.0
+
+if nuevoDia
+    fila := (fila + 1) % (dias + 1)
+    matrix.fill(mov, na, fila, fila + 1, 0, columnas)
+    diasVistos += 1
+    abre := open
+    cierreAyer := ultimoCierre
+    pv := 0.0
+    vv := 0.0
+
+float ruido = na
+float arriba = na
+float abajo = na
+float vw = na
+if enSesion and fila >= 0 and col >= 0 and col < columnas
+    matrix.set(mov, fila, col, math.abs(close / abre - 1))
+    pv += hlc3 * volume
+    vv += volume
+    vw := vv > 0 ? pv / vv : close
+    // promedio de los otros días (no el de hoy)
+    float suma = 0.0
+    int n = 0
+    for r = 0 to dias
+        if r != fila
+            v = matrix.get(mov, r, col)
+            if not na(v)
+                suma += v
+                n += 1
+    if n == dias and not na(cierreAyer)
+        ruido := suma / n * mult
+        arriba := math.max(abre, cierreAyer) * (1 + ruido)
+        abajo := math.min(abre, cierreAyer) * (1 - ruido)
+if enSesion
+    ultimoCierre := close
+
+// ---------- Operaciones ----------
+revisar      = enSesion and minCierre % cada == 0
+ultimaVela   = enSesion and minCierre >= 390
+puedeEntrar  = revisar and minCierre >= 30 and minCierre <= 360 and time >= desde and not na(arriba)
+pos = strategy.position_size
+
+if ultimaVela and pos != 0
+    strategy.close_all(comment = "Cierre del día")
+    pos := 0
+else if revisar and pos != 0 and not na(arriba)
+    topeCompra = usarVwap ? math.max(arriba, vw) : arriba
+    topeVenta  = usarVwap ? math.min(abajo, vw) : abajo
+    if pos > 0 and close < topeCompra
+        strategy.close("Compra", comment = "Salida")
+        pos := 0
+    if pos < 0 and close > topeVenta
+        strategy.close("Venta", comment = "Salida")
+        pos := 0
+
+if puedeEntrar and pos == 0
+    if close > arriba and direccion != "Solo ventas"
+        strategy.entry("Compra", strategy.long)
+    else if close < abajo and direccion != "Solo compras"
+        strategy.entry("Venta", strategy.short)
+
+// ---------- Avisos por correo ----------
+// Crea UNA alerta en esta estrategia con la condición "Solo llamadas a la función alert()" y marca "Enviar correo".
+var int cerradasAntes = 0
+if strategy.position_size != 0 and (strategy.position_size[1] == 0 or math.sign(strategy.position_size) != math.sign(strategy.position_size[1]))
+    lado = strategy.position_size > 0 ? "COMPRA" : "VENTA"
+    alert("Se comenzo la operacion: " + lado + " " + syminfo.ticker + " a " + str.tostring(strategy.position_avg_price, format.mintick), alert.freq_once_per_bar_close)
+if strategy.closedtrades > cerradasAntes
+    g = strategy.closedtrades.profit(strategy.closedtrades - 1)
+    alert((g >= 0 ? "Gano $" : "Perdio $") + str.tostring(math.abs(g), "#.##") + " - Zona de Ruido " + syminfo.ticker, alert.freq_once_per_bar_close)
+    cerradasAntes := strategy.closedtrades
+
+// ---------- Dibujo ----------
+plot(mostrar ? arriba : na, "Límite de arriba", color.new(color.green, 0), 2, plot.style_linebr)
+plot(mostrar ? abajo : na, "Límite de abajo", color.new(color.red, 0), 2, plot.style_linebr)
+plot(mostrar ? vw : na, "VWAP", color.new(color.orange, 0), 1, plot.style_linebr)
