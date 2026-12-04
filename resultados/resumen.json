@@ -1,0 +1,37 @@
+{
+ "A_basico_NY": {
+  "operaciones": 0
+ },
+ "B_NY_mas_SMT": {
+  "operaciones": 0
+ },
+ "C_NY_mas_tendencia_1h": {
+  "operaciones": 0
+ },
+ "D_NY_SMT_y_tendencia": {
+  "operaciones": 0
+ },
+ "E_todo_el_dia_9_30_a_15_00": {
+  "operaciones": 3,
+  "dias_con_datos": 60,
+  "ganadas": 2,
+  "aciertos_%": 66.7,
+  "factor_ganancia": 1.83,
+  "total_$": 102.03,
+  "promedio_R": 0.39,
+  "peor_caida_$": -122.24,
+  "riesgo_medio_pts": 55.9,
+  "ventas": 2,
+  "compras": 1,
+  "salidas": {
+   "cierre 15:55": 1,
+   "objetivo": 1,
+   "stop": 1
+  }
+ },
+ "_datos": {
+  "desde": "2026-09-24 00:05:00-04:00",
+  "hasta": "2026-12-03 22:25:00-05:00",
+  "velas": 13556
+ }
+}
