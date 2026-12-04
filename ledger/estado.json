@@ -59,7 +59,25 @@
    "casas": 0.7771
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC03UTAPOR",
+   "ticker": "KXNBAGAME-26DEC03UTAPOR-UTA",
+   "nombre": "UTAH",
+   "rival": "POR",
+   "marcador_entrada": "20-10, cuarto 1, quedan 2:15",
+   "prob_modelo": 0.5547,
+   "ventaja": 0.1447,
+   "abierta_ts": "2026-12-04T03:32:39+00:00",
+   "comision": 0.41,
+   "contratos": 24,
+   "entrada": 0.41,
+   "objetivo": 0.46,
+   "stop": 0.33
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
