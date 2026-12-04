@@ -21,6 +21,8 @@ usarVwap  = input.bool(true, "Salir también si cruza el VWAP")
 direccion = input.string("Ambas", "Dirección", options = ["Ambas", "Solo compras", "Solo ventas"])
 desde     = input.time(timestamp("2020-01-01T00:00:00"), "Probar desde")
 mostrar   = input.bool(true, "Dibujar la zona y el VWAP")
+verPanel  = input.bool(true, "Mostrar panel de revisión")
+evitarBarrida = input.bool(true, "No operar mientras la barrida pueda estar abierta (misma cuenta)")
 
 TZ = "America/New_York"
 tfMin = timeframe.in_seconds() / 60
@@ -79,9 +81,104 @@ if enSesion
     ultimoCierre := close
 
 // ---------- Operaciones ----------
+// ===== Barrida en la sombra =====
+// Copia de la lógica de "Backtest Barrida NY (MNQ 5m)" (valores por defecto) calculada en 5 minutos.
+// Devuelve 1 = barrida con operación abierta, 2 = barrida todavía puede entrar hoy, 0 = libre.
+barridaEstado() =>
+    tzB = "America/New_York"
+    inTok = not na(time(timeframe.period, "2000-0000", tzB))
+    inLon = not na(time(timeframe.period, "0200-0500", tzB))
+    inWin = not na(time(timeframe.period, "0930-1100", tzB))
+    inDay = not na(time(timeframe.period, "0930-1600", tzB))
+    var float tokH = na
+    var float tokL = na
+    var float lonH = na
+    var float lonL = na
+    if inTok and not inTok[1]
+        tokH := high
+        tokL := low
+    else if inTok
+        tokH := math.max(tokH, high)
+        tokL := math.min(tokL, low)
+    if inLon and not inLon[1]
+        lonH := high
+        lonL := low
+    else if inLon
+        lonH := math.max(lonH, high)
+        lonL := math.min(lonL, low)
+    var float upLvl = na
+    var float dnLvl = na
+    var bool sweptUp = false
+    var bool sweptDn = false
+    var float sweepHi = na
+    var float sweepLo = na
+    var bool traded = false
+    var int bpos = 0
+    var float bsl = na
+    var float btp = na
+    if bpos > 0 and (low <= bsl or high >= btp)
+        bpos := 0
+    else if bpos < 0 and (high >= bsl or low <= btp)
+        bpos := 0
+    if bpos != 0 and not inDay
+        bpos := 0
+    if inWin and not inWin[1]
+        o = open
+        upLvl := na
+        dnLvl := na
+        if not na(lonH) and lonH > o
+            upLvl := lonH
+        if not na(tokH) and tokH > o
+            upLvl := na(upLvl) ? tokH : math.min(upLvl, tokH)
+        if not na(lonL) and lonL < o
+            dnLvl := lonL
+        if not na(tokL) and tokL < o
+            dnLvl := na(dnLvl) ? tokL : math.max(dnLvl, tokL)
+        sweptUp := false
+        sweptDn := false
+        sweepHi := na
+        sweepLo := na
+        traded := false
+    buf = 4 * syminfo.mintick
+    lonMid = (lonH + lonL) / 2
+    if inWin and not traded and bpos == 0
+        if not na(upLvl) and high > upLvl
+            sweptUp := true
+            sweepHi := na(sweepHi) ? high : math.max(sweepHi, high)
+        if not na(dnLvl) and low < dnLvl
+            sweptDn := true
+            sweepLo := na(sweepLo) ? low : math.min(sweepLo, low)
+        if sweptUp and close < upLvl
+            e = close
+            sl = sweepHi + buf
+            risk = sl - e
+            t = lonMid
+            if na(t) or t >= e
+                t := e - 2.0 * risk
+            if risk > 0 and risk <= 60
+                bpos := -1
+                bsl := sl
+                btp := t
+                traded := true
+        else if sweptDn and close > dnLvl
+            e = close
+            sl = sweepLo - buf
+            risk = e - sl
+            t = lonMid
+            if na(t) or t <= e
+                t := e + 2.0 * risk
+            if risk > 0 and risk <= 60
+                bpos := 1
+                bsl := sl
+                btp := t
+                traded := true
+    bpos != 0 ? 1 : (inWin and not traded ? 2 : 0)
+
+estadoBarrida = evitarBarrida ? request.security(syminfo.tickerid, "5", barridaEstado(), lookahead = barmerge.lookahead_off) : 0
+
 revisar      = enSesion and minCierre % cada == 0
 ultimaVela   = enSesion and minCierre >= 390
-puedeEntrar  = revisar and minCierre >= 30 and minCierre <= 360 and time >= desde and not na(arriba)
+puedeEntrar  = revisar and minCierre >= 30 and minCierre <= 360 and time >= desde and not na(arriba) and estadoBarrida == 0
 pos = strategy.position_size
 
 if ultimaVela and pos != 0
@@ -118,3 +215,18 @@ if strategy.closedtrades > cerradasAntes
 plot(mostrar ? arriba : na, "Límite de arriba", color.new(color.green, 0), 2, plot.style_linebr)
 plot(mostrar ? abajo : na, "Límite de abajo", color.new(color.red, 0), 2, plot.style_linebr)
 plot(mostrar ? vw : na, "VWAP", color.new(color.orange, 0), 1, plot.style_linebr)
+
+// Panel de revisión
+var int velasConZona = 0
+if not na(arriba)
+    velasConZona += 1
+var table panel = table.new(position.bottom_right, 2, 4, bgcolor = color.new(color.black, 0))
+if barstate.islast and verPanel
+    table.cell(panel, 0, 0, "Días vistos", text_color = color.white)
+    table.cell(panel, 1, 0, str.tostring(diasVistos), text_color = color.white)
+    table.cell(panel, 0, 1, "Velas con zona", text_color = color.white)
+    table.cell(panel, 1, 1, str.tostring(velasConZona), text_color = color.white)
+    table.cell(panel, 0, 2, "Operaciones", text_color = color.white)
+    table.cell(panel, 1, 2, str.tostring(strategy.closedtrades), text_color = color.white)
+    table.cell(panel, 0, 3, "Barrida ahora", text_color = color.white)
+    table.cell(panel, 1, 3, estadoBarrida == 1 ? "abierta" : estadoBarrida == 2 ? "puede entrar" : "libre", text_color = color.white)
