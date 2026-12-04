@@ -48,17 +48,35 @@
    "p": 0.219,
    "kalshi": 0.215,
    "apertura": 0.225,
-   "ts": "2026-12-04T00:22:21+00:00",
+   "ts": "2026-12-04T02:50:15+00:00",
    "casas": 0.2229
   },
   "KXNBAGAME-26DEC03UTAPOR-POR": {
    "p": 0.781,
    "kalshi": 0.785,
    "apertura": 0.775,
-   "ts": "2026-12-04T00:22:21+00:00",
+   "ts": "2026-12-04T02:50:15+00:00",
    "casas": 0.7771
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC03CLECHI",
+   "ticker": "KXNBAGAME-26DEC03CLECHI-CLE",
+   "nombre": "CLE",
+   "rival": "CHI",
+   "marcador_entrada": "85-74, cuarto 3, quedan 48.9",
+   "prob_modelo": 0.9602,
+   "ventaja": 0.0702,
+   "abierta_ts": "2026-12-04T02:50:16+00:00",
+   "comision": 0.08,
+   "contratos": 11,
+   "entrada": 0.89,
+   "objetivo": 0.99,
+   "stop": 0.71
+  }
+ ],
  "cerradas": []
 }

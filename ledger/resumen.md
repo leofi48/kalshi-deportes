@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | CLE vs CHI | 89¢ | 99¢ | 71¢ | 11 |
 
 ## Últimas cerradas
 
