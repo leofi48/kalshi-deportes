@@ -2,7 +2,7 @@ name: backtest-smc
 on:
   push:
     branches: [laboratorio-smc]
-    paths: ["tres_estrategias.py", ".github/workflows/backtest.yml"]
+    paths: ["estudios.py", ".github/workflows/backtest.yml"]
 permissions:
   contents: write
 jobs:
@@ -15,7 +15,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install yfinance pandas numpy
-      - run: python tres_estrategias.py
+      - run: python estudios.py
       - name: Guardar resultados
         run: |
           git config user.name "github-actions[bot]"
