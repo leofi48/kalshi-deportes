@@ -12,12 +12,13 @@ import json
 
 import numpy as np
 import pandas as pd
-import yfinance as yf
+
 
 COSTO = 0.30
 
 
 def bajar():
+    import yfinance as yf
     partes = []
     fin = pd.Timestamp.utcnow().floor("min")
     for k in range(4):   # Yahoo da 1 minuto en pedazos de 7 días, hasta 30 días atrás
