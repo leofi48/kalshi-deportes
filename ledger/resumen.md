@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$7.58** · 6 apuestas cerradas · 3 ganadas · 3 perdidas
+**Total: -$9.85** · 7 apuestas cerradas · 3 ganadas · 4 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| nba | POR vs UTAH | 84¢ | 94¢ | 67¢ | 11 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-04 04:57 UTC | POR vs UTAH | 84¢ → 66¢ | stop -20% | -$2.27 |
 | 2026-12-04 04:47 UTC | POR vs UTAH | 74¢ → 83¢ | venta +12% | +$0.99 |
 | 2026-12-04 04:07 UTC | UTAH vs POR | 29¢ → 21¢ | stop -20% | -$3.62 |
 | 2026-12-04 04:02 UTC | UTAH vs POR | 40¢ → 28¢ | stop -20% | -$3.63 |
