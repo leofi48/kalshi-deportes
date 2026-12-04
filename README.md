@@ -1,6 +1,6 @@
 # Bot de deportes en vivo para Kalshi (NBA y tenis)
 
-Cada 5 minutos el bot:
+Cada 5 minutos el bot (cada corrida de GitHub se queda trabajando ~5 h 40 min y da una vuelta cada 5 minutos):
 
 1. Lee los partidos de la **NBA** y del **tenis (ATP/WTA)** que tienen mercado abierto en Kalshi.
 2. Lee el marcador en vivo (ESPN).
