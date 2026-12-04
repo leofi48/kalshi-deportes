@@ -59,7 +59,8 @@
    "casas": 0.7771
   }
  },
- "abiertas": [
+ "abiertas": [],
+ "cerradas": [
   {
    "modo": "practica",
    "deporte": "nba",
@@ -75,8 +76,11 @@
    "contratos": 11,
    "entrada": 0.89,
    "objetivo": 0.99,
-   "stop": 0.71
+   "stop": 0.71,
+   "cierre_precio": 0.99,
+   "cierre_ts": "2026-12-04T03:14:00+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 1.02
   }
- ],
- "cerradas": []
+ ]
 }

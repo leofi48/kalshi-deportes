@@ -1,13 +1,13 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: +$0.00** · 0 apuestas cerradas · 0 ganadas · 0 perdidas
+**Total: +$1.02** · 1 apuestas cerradas · 1 ganadas · 0 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| nba | CLE vs CHI | 89¢ | 99¢ | 71¢ | 11 |
+Ninguna.
 
 ## Últimas cerradas
 
-Todavía ninguna.
+| Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
+|---|---|---|---|---|
+| 2026-12-04 03:14 UTC | CLE vs CHI | 89¢ → 99¢ | venta +12% | +$1.02 |
