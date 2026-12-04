@@ -11,7 +11,7 @@
 //  5. Todo se cierra a las 16:00 NY (15:00 Dallas).
 strategy("Zona de Ruido (Beat the Market)", overlay = true, process_orders_on_close = true,
      commission_type = strategy.commission.cash_per_contract, commission_value = 0.62, slippage = 1,
-     default_qty_type = strategy.fixed, default_qty_value = 1, initial_capital = 10000, max_bars_back = 500)
+     default_qty_type = strategy.fixed, default_qty_value = 1, initial_capital = 10000, max_bars_back = 500, margin_long = 0, margin_short = 0)
 
 // ---------- Ajustes ----------
 dias      = input.int(14, "Días para medir el ruido", minval = 5, maxval = 60)
