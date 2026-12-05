@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$8.80** · 8 apuestas cerradas · 4 ganadas · 4 perdidas
+**Total: -$11.12** · 9 apuestas cerradas · 4 ganadas · 5 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| nba | PHI vs ATL | 64¢ | 72¢ | 56¢ | 15 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-05 00:28 UTC | PHI vs ATL | 64¢ → 52¢ | stop -12% | -$2.32 |
 | 2026-12-04 05:07 UTC | POR vs UTAH | 69¢ → 78¢ | venta +12% | +$1.05 |
 | 2026-12-04 04:57 UTC | POR vs UTAH | 84¢ → 66¢ | stop -20% | -$2.27 |
 | 2026-12-04 04:47 UTC | POR vs UTAH | 74¢ → 83¢ | venta +12% | +$0.99 |
