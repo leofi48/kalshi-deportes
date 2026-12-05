@@ -87,7 +87,25 @@
    "casas": 0.2646
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC04SASDAL",
+   "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
+   "nombre": "SA",
+   "rival": "DAL",
+   "marcador_entrada": "36-33, cuarto 2, quedan 11:17",
+   "prob_modelo": 0.7919,
+   "ventaja": 0.0619,
+   "abierta_ts": "2026-12-05T03:18:55+00:00",
+   "comision": 0.18,
+   "contratos": 13,
+   "entrada": 0.73,
+   "objetivo": 0.82,
+   "stop": 0.64
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
