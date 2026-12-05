@@ -51,6 +51,8 @@ def ganancia_hoy(estado):
 
 def objetivos(entrada):
     objetivo = min(round(entrada * (1 + config.TAKE_PROFIT) + 0.004, 2), 0.99)
+    if config.STOP_LOSS <= 0:
+        return objetivo, 0.0  # sin stop
     stop = max(round(entrada * (1 - config.STOP_LOSS), 2), 0.01)
     return objetivo, stop
 
@@ -95,7 +97,7 @@ def abrir(estado, o, api, avisos):
                    f"Marcador: {o['marcador']}\n"
                    f"Modelo {o['prob']:.0%} vs Kalshi {entrada * 100:.0f}¢ (ventaja {o['ventaja'] * 100:.1f} puntos)\n\n"
                    f"{llenos} contratos a {entrada * 100:.0f}¢ = ${llenos * entrada:.2f}\n"
-                   f"Venta automática (+12%): {objetivo * 100:.0f}¢ · Stop (-{config.STOP_LOSS:.0%}): {stop * 100:.0f}¢"),
+                   f"Venta automática (+12%): {objetivo * 100:.0f}¢ · " + (f"Stop (-{config.STOP_LOSS:.0%}): {stop * 100:.0f}¢" if stop > 0 else "Sin stop: si no llega al +12%, espera al final del partido")),
     })
     return pos
 
@@ -148,7 +150,7 @@ def revisar(estado, mercados, api, avisos):
                 _cerrar(estado, pos, final, "terminó el partido", 0, avisos)
             elif bid is not None and bid >= pos["objetivo"]:
                 _cerrar(estado, pos, pos["objetivo"], "venta +12%", 0, avisos)
-            elif bid is not None and bid <= pos["stop"]:
+            elif pos.get("stop", 0) > 0 and bid is not None and bid <= pos["stop"]:
                 _cerrar(estado, pos, bid, f"stop -{config.STOP_LOSS:.0%}", comision(pos["contratos"], bid), avisos)
             continue
 
@@ -165,7 +167,7 @@ def revisar(estado, mercados, api, avisos):
         if final is not None:
             _cerrar(estado, pos, final, "terminó el partido", 0, avisos)
             continue
-        if bid is not None and bid <= pos["stop"]:
+        if pos.get("stop", 0) > 0 and bid is not None and bid <= pos["stop"]:
             try:
                 if pos.get("orden_venta"):
                     api.cancelar(pos["orden_venta"])

@@ -12,7 +12,7 @@ Cada 5 minutos el bot (cada corrida de GitHub se queda trabajando ~5 h 40 min y 
 4. **Movimiento de la línea:** si antes del partido el precio de un lado bajó **8 puntos o más** desde que el bot lo vio por primera vez, para ese lado se piden **8 puntos** de ventaja en vez de 5.
 5. Si el modelo ve **5 puntos o más** de ventaja sobre el precio, y el precio está entre **15¢ y 85¢**, **compra SÍ** por **$10**. Solo **una apuesta por partido**: si ya apostó en ese partido, no vuelve a entrar.
 6. En el mismo momento deja puesta la **venta automática al +12%**.
-7. Si el precio cae **12%**, vende para cortar la pérdida (stop).
+7. **Sin stop** (desde el 5 dic): si no llega al +12%, espera al final del partido. Se puede volver a poner con la variable `STOP_LOSS` (ej. 0.12).
 8. Te avisa con un **issue de GitHub** (te llega por correo): "Se comenzo la apuesta…", "Gano $…", "Perdio $…".
 
 Límites: máximo 5 apuestas abiertas, una por partido, y si en el día se pierden $30 no compra más hasta mañana.
@@ -39,7 +39,7 @@ Nunca subas la llave privada como archivo al repositorio.
 
 ## Otras variables (opcionales)
 
-`MONTO_POR_APUESTA` (10) · `DEPORTES` (`nba,tenis`) · `TAKE_PROFIT` (0.12) · `STOP_LOSS` (0.12) ·
+`MONTO_POR_APUESTA` (10) · `DEPORTES` (`nba,tenis`) · `TAKE_PROFIT` (0.12) · `STOP_LOSS` (0 = sin stop) ·
 `VENTAJA_MINIMA` (0.05) · `PRECIO_MAXIMO` (0.85) · `UNA_POR_PARTIDO` (si) · `MAX_POSICIONES` (5) · `PERDIDA_MAXIMA_DIA` (30) · `PESO_CASAS` (0.5) · `MOVIMIENTO_FUERTE` (0.08) · `VENTAJA_EXTRA` (0.03)
 
 ## Resultados
@@ -51,7 +51,7 @@ Nunca subas la llave privada como archivo al repositorio.
 
 - Es un modelo simple: en tenis no sabe el punto exacto ni quién saca (usa el marcador por juegos).
 - GitHub a veces atrasa las corridas varios minutos; en vivo el precio cambia rápido.
-- La venta al +12% queda puesta en Kalshi y se ejecuta sola; el stop -12% solo se revisa cada vez que corre el bot.
+- La venta al +12% queda puesta en Kalshi y se ejecuta sola.
 - Las comisiones de Kalshi ya se restan en los resultados.
 - Pruébalo varias semanas en práctica antes de usar dinero real.
 

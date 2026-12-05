@@ -124,7 +124,8 @@ def test_emparejar_tenis_y_apuesta():
 
 
 # ---------- cartera en práctica ----------
-def test_ciclo_practica_take_profit_y_stop():
+def test_ciclo_practica_take_profit_y_stop(monkeypatch):
+    monkeypatch.setattr(config, "STOP_LOSS", 0.12)
     estado = {"previas": {}, "abiertas": [], "cerradas": []}
     avisos = []
     o = {"deporte": "nba", "evento": "E1", "ticker": "T1", "nombre": "DAL", "rival": "LAL",
@@ -241,3 +242,17 @@ def test_sin_previa_usa_casas_antes_que_spread():
     p = espn.partidos_nba(d)[0]
     idx_dal = next(i for i, e in enumerate(p["equipos"]) if e["abrev"] == "DAL")
     assert abs(estrategia._previa_nba({"ticker": "x"}, p, idx_dal, {}) - 0.4202) < 0.001
+
+
+def test_sin_stop_espera_al_final(monkeypatch):
+    monkeypatch.setattr(config, "STOP_LOSS", 0)
+    estado = {"previas": {}, "abiertas": [], "cerradas": []}
+    avisos = []
+    o = {"deporte": "nba", "evento": "E9", "ticker": "T9", "nombre": "DAL", "rival": "LAL",
+         "marcador": "88-80", "prob": 0.75, "ask": 0.64, "ventaja": 0.11, "confianza": "media"}
+    pos = cartera.abrir(estado, o, None, avisos)
+    assert pos["stop"] == 0 and "Sin stop" in avisos[0]["cuerpo"]
+    cartera.revisar(estado, {"T9": {"status": "active", "yes_bid_dollars": "0.3000"}}, None, avisos)
+    assert len(estado["abiertas"]) == 1  # cae mucho pero no vende
+    cartera.revisar(estado, {"T9": {"status": "finalized", "result": "yes"}}, None, avisos)
+    assert estado["cerradas"][-1]["motivo"] == "terminó el partido" and estado["cerradas"][-1]["ganancia"] > 0
