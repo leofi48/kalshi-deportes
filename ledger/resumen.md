@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | PHI vs ATL | 64¢ | 72¢ | 56¢ | 15 |
 
 ## Últimas cerradas
 
