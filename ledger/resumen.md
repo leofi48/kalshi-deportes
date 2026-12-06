@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | DET vs BOS | 43¢ | 49¢ | 0¢ | 23 |
 
 ## Últimas cerradas
 
