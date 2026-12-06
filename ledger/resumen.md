@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | HOU vs PHX | 81¢ | 91¢ | 0¢ | 12 |
 
 ## Últimas cerradas
 
