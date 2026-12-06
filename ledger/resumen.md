@@ -8,6 +8,7 @@
 |---|---|---|---|---|---|
 | nba | MIL vs UTAH | 56¢ | 63¢ | 0¢ | 17 |
 | nba | CLE vs ORL | 59¢ | 66¢ | 0¢ | 16 |
+| nba | WSH vs NY | 31¢ | 35¢ | 0¢ | 32 |
 
 ## Últimas cerradas
 
