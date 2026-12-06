@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | POR vs MEM | 62¢ | 70¢ | 0¢ | 16 |
 
 ## Últimas cerradas
 

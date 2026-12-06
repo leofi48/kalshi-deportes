@@ -115,7 +115,25 @@
    "casas": 0.6038
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC05MEMPOR",
+   "ticker": "KXNBAGAME-26DEC05MEMPOR-POR",
+   "nombre": "POR",
+   "rival": "MEM",
+   "marcador_entrada": "7-4, cuarto 1, quedan 10:22",
+   "prob_modelo": 0.6776,
+   "ventaja": 0.0576,
+   "abierta_ts": "2026-12-06T03:14:57+00:00",
+   "comision": 0.27,
+   "contratos": 16,
+   "entrada": 0.62,
+   "objetivo": 0.7,
+   "stop": 0.0
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
