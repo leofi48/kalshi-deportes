@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | MIL vs UTAH | 56¢ | 63¢ | 0¢ | 17 |
+| nba | CLE vs ORL | 59¢ | 66¢ | 0¢ | 16 |
 
 ## Últimas cerradas
 
