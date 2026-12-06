@@ -155,45 +155,45 @@
    "casas": 0.7616
   },
   "KXNBAGAME-26DEC06LACMIN-LAC": {
-   "p": 0.3428,
-   "kalshi": 0.3416,
+   "p": 0.3395,
+   "kalshi": 0.335,
    "apertura": 0.24,
-   "ts": "2026-12-06T23:45:55+00:00",
+   "ts": "2026-12-06T23:50:54+00:00",
    "casas": 0.344
   },
   "KXNBAGAME-26DEC06LACMIN-MIN": {
-   "p": 0.6572,
-   "kalshi": 0.6584,
+   "p": 0.6605,
+   "kalshi": 0.665,
    "apertura": 0.76,
-   "ts": "2026-12-06T23:45:55+00:00",
+   "ts": "2026-12-06T23:50:54+00:00",
    "casas": 0.656
   },
   "KXNBAGAME-26DEC06LALOKC-LAL": {
    "p": 0.4788,
    "kalshi": 0.485,
    "apertura": 0.4876,
-   "ts": "2026-12-06T23:45:55+00:00",
+   "ts": "2026-12-06T23:50:54+00:00",
    "casas": 0.4727
   },
   "KXNBAGAME-26DEC06LALOKC-OKC": {
    "p": 0.5212,
    "kalshi": 0.515,
    "apertura": 0.5124,
-   "ts": "2026-12-06T23:45:55+00:00",
+   "ts": "2026-12-06T23:50:54+00:00",
    "casas": 0.5273
   },
   "KXNBAGAME-26DEC06SACDEN-SAC": {
-   "p": 0.1311,
-   "kalshi": 0.125,
+   "p": 0.1289,
+   "kalshi": 0.1206,
    "apertura": 0.125,
-   "ts": "2026-12-06T23:45:55+00:00",
+   "ts": "2026-12-06T23:50:54+00:00",
    "casas": 0.1373
   },
   "KXNBAGAME-26DEC06SACDEN-DEN": {
-   "p": 0.8689,
-   "kalshi": 0.875,
+   "p": 0.8711,
+   "kalshi": 0.8794,
    "apertura": 0.875,
-   "ts": "2026-12-06T23:45:55+00:00",
+   "ts": "2026-12-06T23:50:54+00:00",
    "casas": 0.8627
   }
  },
@@ -230,23 +230,6 @@
    "contratos": 16,
    "entrada": 0.59,
    "objetivo": 0.66,
-   "stop": 0.0
-  },
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC06WASNYK",
-   "ticker": "KXNBAGAME-26DEC06WASNYK-WAS",
-   "nombre": "WSH",
-   "rival": "NY",
-   "marcador_entrada": "15-10, cuarto 1, quedan 6:14",
-   "prob_modelo": 0.3893,
-   "ventaja": 0.0793,
-   "abierta_ts": "2026-12-06T23:25:55+00:00",
-   "comision": 0.48,
-   "contratos": 32,
-   "entrada": 0.31,
-   "objetivo": 0.35,
    "stop": 0.0
   }
  ],
@@ -523,6 +506,27 @@
    "cierre_ts": "2026-12-06T21:20:40+00:00",
    "motivo": "venta +12%",
    "ganancia": 1.07
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC06WASNYK",
+   "ticker": "KXNBAGAME-26DEC06WASNYK-WAS",
+   "nombre": "WSH",
+   "rival": "NY",
+   "marcador_entrada": "15-10, cuarto 1, quedan 6:14",
+   "prob_modelo": 0.3893,
+   "ventaja": 0.0793,
+   "abierta_ts": "2026-12-06T23:25:55+00:00",
+   "comision": 0.48,
+   "contratos": 32,
+   "entrada": 0.31,
+   "objetivo": 0.35,
+   "stop": 0.0,
+   "cierre_precio": 0.35,
+   "cierre_ts": "2026-12-06T23:50:55+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 0.8
   }
  ]
 }
