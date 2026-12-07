@@ -1,12 +1,11 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$17.47** · 14 apuestas cerradas · 8 ganadas · 6 perdidas
+**Total: -$27.29** · 15 apuestas cerradas · 8 ganadas · 7 perdidas
 
 ## Abiertas
 
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
-| nba | MIL vs UTAH | 56¢ | 63¢ | 0¢ | 17 |
 | nba | CLE vs ORL | 59¢ | 66¢ | 0¢ | 16 |
 | nba | LAL vs OKC | 55¢ | 62¢ | 0¢ | 18 |
 | nba | MIN vs LAC | 75¢ | 84¢ | 0¢ | 13 |
@@ -15,6 +14,7 @@
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-07 00:30 UTC | MIL vs UTAH | 56¢ → 0¢ | terminó el partido | -$9.82 |
 | 2026-12-06 23:50 UTC | WSH vs NY | 31¢ → 35¢ | venta +12% | +$0.80 |
 | 2026-12-06 21:20 UTC | HOU vs PHX | 81¢ → 91¢ | venta +12% | +$1.07 |
 | 2026-12-06 05:24 UTC | POR vs MEM | 62¢ → 0¢ | terminó el partido | -$10.19 |

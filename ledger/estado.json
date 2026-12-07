@@ -158,35 +158,18 @@
    "p": 0.1261,
    "kalshi": 0.115,
    "apertura": 0.125,
-   "ts": "2026-12-07T00:25:55+00:00",
+   "ts": "2026-12-07T00:30:54+00:00",
    "casas": 0.1373
   },
   "KXNBAGAME-26DEC06SACDEN-DEN": {
    "p": 0.8739,
    "kalshi": 0.885,
    "apertura": 0.875,
-   "ts": "2026-12-07T00:25:55+00:00",
+   "ts": "2026-12-07T00:30:54+00:00",
    "casas": 0.8627
   }
  },
  "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC06MILUTA",
-   "ticker": "KXNBAGAME-26DEC06MILUTA-MIL",
-   "nombre": "MIL",
-   "rival": "UTAH",
-   "marcador_entrada": "27-21, cuarto 1, quedan 3:04",
-   "prob_modelo": 0.6507,
-   "ventaja": 0.0907,
-   "abierta_ts": "2026-12-06T22:30:55+00:00",
-   "comision": 0.3,
-   "contratos": 17,
-   "entrada": 0.56,
-   "objetivo": 0.63,
-   "stop": 0.0
-  },
   {
    "modo": "practica",
    "deporte": "nba",
@@ -533,6 +516,27 @@
    "cierre_ts": "2026-12-06T23:50:55+00:00",
    "motivo": "venta +12%",
    "ganancia": 0.8
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC06MILUTA",
+   "ticker": "KXNBAGAME-26DEC06MILUTA-MIL",
+   "nombre": "MIL",
+   "rival": "UTAH",
+   "marcador_entrada": "27-21, cuarto 1, quedan 3:04",
+   "prob_modelo": 0.6507,
+   "ventaja": 0.0907,
+   "abierta_ts": "2026-12-06T22:30:55+00:00",
+   "comision": 0.3,
+   "contratos": 17,
+   "entrada": 0.56,
+   "objetivo": 0.63,
+   "stop": 0.0,
+   "cierre_precio": 0.0,
+   "cierre_ts": "2026-12-07T00:30:55+00:00",
+   "motivo": "terminó el partido",
+   "ganancia": -9.82
   }
  ]
 }
