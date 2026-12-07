@@ -14,7 +14,7 @@ MODO = os.environ.get("MODO", "practica").strip().lower()
 
 MONTO_POR_APUESTA = _f("MONTO_POR_APUESTA", 10)      # dólares
 TAKE_PROFIT = _f("TAKE_PROFIT", 0.12)                # vender al +12%
-STOP_LOSS = _f("STOP_LOSS", 0)                       # 0 = sin stop (vende al +12% o espera al final)
+STOP_LOSS = _f("STOP_LOSS", 0.12)                    # vende si pierde 12% (0 = sin stop: espera al final del partido)
 VENTAJA_MINIMA = _f("VENTAJA_MINIMA", 0.05)          # modelo - precio >= 5 puntos
 PRECIO_MAXIMO = _f("PRECIO_MAXIMO", 0.85)            # más caro: comisión alta y poco espacio para ganar
 PRECIO_MINIMO = _f("PRECIO_MINIMO", 0.15)            # no comprar longshots
