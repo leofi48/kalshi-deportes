@@ -186,14 +186,14 @@
    "p": 0.1286,
    "kalshi": 0.12,
    "apertura": 0.125,
-   "ts": "2026-12-07T00:15:54+00:00",
+   "ts": "2026-12-07T00:20:54+00:00",
    "casas": 0.1373
   },
   "KXNBAGAME-26DEC06SACDEN-DEN": {
    "p": 0.8714,
    "kalshi": 0.88,
    "apertura": 0.875,
-   "ts": "2026-12-07T00:15:54+00:00",
+   "ts": "2026-12-07T00:20:54+00:00",
    "casas": 0.8627
   }
  },
@@ -247,6 +247,23 @@
    "contratos": 18,
    "entrada": 0.55,
    "objetivo": 0.62,
+   "stop": 0.0
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC06LACMIN",
+   "ticker": "KXNBAGAME-26DEC06LACMIN-MIN",
+   "nombre": "MIN",
+   "rival": "LAC",
+   "marcador_entrada": "12-4, cuarto 1, quedan 7:38",
+   "prob_modelo": 0.8483,
+   "ventaja": 0.0983,
+   "abierta_ts": "2026-12-07T00:20:55+00:00",
+   "comision": 0.18,
+   "contratos": 13,
+   "entrada": 0.75,
+   "objetivo": 0.84,
    "stop": 0.0
   }
  ],
