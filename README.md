@@ -13,6 +13,7 @@ Cada 5 minutos el bot (cada corrida de GitHub se queda trabajando ~5 h 40 min y 
 5. Si el modelo ve **5 puntos o más** de ventaja sobre el precio, y el precio está entre **15¢ y 85¢**, **compra SÍ** por **$10**. Solo **una apuesta por partido**: si ya apostó en ese partido, no vuelve a entrar.
 6. En el mismo momento deja puesta la **venta automática al +12%**.
 7. **Stop de -12%** (vuelve a ponerse el 6 dic, porque sin stop cada pérdida costaba ~$10 y cada ganancia ~$1): si el precio cae 12%, vende. Se puede quitar con la variable `STOP_LOSS` = 0.
+7b. **Recorrido del precio** (desde el 6 dic): de cada apuesta guarda en `ledger/estado.json` el precio de venta cada vez que cambia (`recorrido`, `bid_minimo`, `bid_maximo`), para poder simular otros stops con datos completos.
 8. Te avisa con un **issue de GitHub** (te llega por correo): "Se comenzo la apuesta…", "Gano $…", "Perdio $…".
 
 Límites: máximo 5 apuestas abiertas, una por partido, y si en el día se pierden $30 no compra más hasta mañana.

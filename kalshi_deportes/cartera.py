@@ -132,6 +132,19 @@ def _resultado(m):
     return None
 
 
+def _registrar_precio(pos, bid):
+    """Guarda el recorrido del precio de venta (bid) de cada apuesta, para simular otros stops después."""
+    if bid is None:
+        return
+    rec = pos.setdefault("recorrido", [])
+    if not rec or rec[-1][1] != bid:  # solo cuando el precio cambia
+        rec.append([ahora_iso(), bid])
+        if len(rec) > 600:
+            del rec[1:len(rec) - 599]  # deja la primera lectura y las últimas
+    pos["bid_minimo"] = min(bid, pos.get("bid_minimo", bid))
+    pos["bid_maximo"] = max(bid, pos.get("bid_maximo", bid))
+
+
 def revisar(estado, mercados, api, avisos):
     """Revisa cada apuesta abierta: venta al +12%, stop o partido terminado."""
     for pos in list(estado["abiertas"]):
@@ -144,6 +157,7 @@ def revisar(estado, mercados, api, avisos):
                 continue
         final = _resultado(m)
         bid = precio(m, "yes_bid")
+        _registrar_precio(pos, bid)
 
         if pos["modo"] == "practica":
             if final is not None:

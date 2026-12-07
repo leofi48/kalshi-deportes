@@ -256,3 +256,13 @@ def test_sin_stop_espera_al_final(monkeypatch):
     assert len(estado["abiertas"]) == 1  # cae mucho pero no vende
     cartera.revisar(estado, {"T9": {"status": "finalized", "result": "yes"}}, None, avisos)
     assert estado["cerradas"][-1]["motivo"] == "terminó el partido" and estado["cerradas"][-1]["ganancia"] > 0
+
+
+def test_registra_recorrido_del_precio():
+    pos = {}
+    cartera._registrar_precio(pos, 0.55)
+    cartera._registrar_precio(pos, 0.55)  # mismo precio: no se repite
+    cartera._registrar_precio(pos, 0.48)
+    cartera._registrar_precio(pos, None)  # sin precio: no hace nada
+    assert [r[1] for r in pos["recorrido"]] == [0.55, 0.48]
+    assert pos["bid_minimo"] == 0.48 and pos["bid_maximo"] == 0.55
