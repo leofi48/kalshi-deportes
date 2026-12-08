@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$37.51** · 19 apuestas cerradas · 10 ganadas · 9 perdidas
+**Total: -$41.74** · 20 apuestas cerradas · 10 ganadas · 10 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| nba | CHA vs TOR | 45¢ | 51¢ | 40¢ | 22 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-08 01:07 UTC | CHA vs TOR | 45¢ → 29¢ | stop -12% | -$4.23 |
 | 2026-12-08 00:32 UTC | MIA vs IND | 53¢ → 43¢ | stop -12% | -$2.43 |
 | 2026-12-07 02:10 UTC | LAL vs OKC | 55¢ → 62¢ | venta +12% | +$0.94 |
 | 2026-12-07 01:35 UTC | CLE vs ORL | 59¢ → 0¢ | terminó el partido | -$9.72 |
