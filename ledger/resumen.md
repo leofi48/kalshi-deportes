@@ -1,17 +1,18 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$41.74** · 20 apuestas cerradas · 10 ganadas · 10 perdidas
+**Total: -$40.73** · 21 apuestas cerradas · 11 ganadas · 10 perdidas
 
 ## Abiertas
 
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
-| nba | BKN vs CHI | 60¢ | 68¢ | 53¢ | 16 |
+| nba | GS vs NO | 67¢ | 75¢ | 59¢ | 14 |
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-08 01:37 UTC | BKN vs CHI | 60¢ → 68¢ | venta +12% | +$1.01 |
 | 2026-12-08 01:07 UTC | CHA vs TOR | 45¢ → 29¢ | stop -12% | -$4.23 |
 | 2026-12-08 00:32 UTC | MIA vs IND | 53¢ → 43¢ | stop -12% | -$2.43 |
 | 2026-12-07 02:10 UTC | LAL vs OKC | 55¢ → 62¢ | venta +12% | +$0.94 |
