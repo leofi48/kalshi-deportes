@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | BKN vs CHI | 60¢ | 68¢ | 53¢ | 16 |
 
 ## Últimas cerradas
 
