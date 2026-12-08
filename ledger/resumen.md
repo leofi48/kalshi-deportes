@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | MIA vs IND | 53¢ | 60¢ | 47¢ | 18 |
 
 ## Últimas cerradas
 
