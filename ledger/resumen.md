@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | CHA vs TOR | 45¢ | 51¢ | 40¢ | 22 |
 
 ## Últimas cerradas
 
