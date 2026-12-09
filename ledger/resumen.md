@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$46.08** · 27 apuestas cerradas · 15 ganadas · 12 perdidas
+**Total: -$48.59** · 28 apuestas cerradas · 15 ganadas · 13 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| tenis | Joel Josef Schwaerzler vs Martin Landaluce | 20¢ | 23¢ | 18¢ | 49 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-09 20:59 UTC | Joel Josef Schwaerzler vs Martin Landaluce | 20¢ → 17¢ | stop -12% | -$2.51 |
 | 2026-12-09 19:14 UTC | Darwin Blanch vs Federico Cina | 29¢ → 33¢ | venta +12% | +$0.86 |
 | 2026-12-09 16:09 UTC | Rei Sakamoto vs Jan Kumstat | 38¢ → 28¢ | stop -12% | -$3.40 |
 | 2026-12-09 13:49 UTC | Moise Kouame vs Pierluigi Basile | 56¢ → 25¢ | stop -12% | -$5.80 |
