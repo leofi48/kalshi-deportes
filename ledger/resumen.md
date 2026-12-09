@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| tenis | Rei Sakamoto vs Jan Kumstat | 38¢ | 43¢ | 33¢ | 26 |
 
 ## Últimas cerradas
 
