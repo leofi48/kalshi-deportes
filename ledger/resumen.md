@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| tenis | Joel Josef Schwaerzler vs Martin Landaluce | 20¢ | 23¢ | 18¢ | 49 |
 
 ## Últimas cerradas
 
