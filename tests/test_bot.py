@@ -266,3 +266,11 @@ def test_registra_recorrido_del_precio():
     cartera._registrar_precio(pos, None)  # sin precio: no hace nada
     assert [r[1] for r in pos["recorrido"]] == [0.55, 0.48]
     assert pos["bid_minimo"] == 0.48 and pos["bid_maximo"] == 0.55
+
+
+def test_tope_de_ventaja():
+    o = {"ventaja": 0.08, "ask": 0.5, "confianza": "media"}
+    assert estrategia.es_apuesta(o)
+    assert estrategia.es_apuesta(dict(o, ventaja=0.10))
+    assert not estrategia.es_apuesta(dict(o, ventaja=0.15))      # desacuerdo demasiado grande
+    assert not estrategia.es_apuesta(dict(o, ventaja=0.04))

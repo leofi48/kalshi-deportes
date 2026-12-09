@@ -16,6 +16,9 @@ MONTO_POR_APUESTA = _f("MONTO_POR_APUESTA", 10)      # dólares
 TAKE_PROFIT = _f("TAKE_PROFIT", 0.12)                # vender al +12%
 STOP_LOSS = _f("STOP_LOSS", 0.12)                    # vende si pierde 12% (0 = sin stop: espera al final del partido)
 VENTAJA_MINIMA = _f("VENTAJA_MINIMA", 0.05)          # modelo - precio >= 5 puntos
+# Tope (9 dic 2026): con 28 apuestas, las de 10+ puntos de "ventaja" perdieron más (2-6, -$20):
+# un desacuerdo tan grande suele ser información que el modelo no ve (lesión, racha). 0 = sin tope.
+VENTAJA_MAXIMA = _f("VENTAJA_MAXIMA", 0.10)          # no comprar si modelo - precio > 10 puntos
 PRECIO_MAXIMO = _f("PRECIO_MAXIMO", 0.85)            # más caro: comisión alta y poco espacio para ganar
 PRECIO_MINIMO = _f("PRECIO_MINIMO", 0.15)            # no comprar longshots
 MAX_POSICIONES = int(_f("MAX_POSICIONES", 5))        # apuestas abiertas a la vez

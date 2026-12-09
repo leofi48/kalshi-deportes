@@ -210,5 +210,6 @@ def evaluar(emparejados, deporte, previas):
 
 def es_apuesta(o):
     return (o["ventaja"] >= o.get("ventaja_requerida", config.VENTAJA_MINIMA)
+            and (config.VENTAJA_MAXIMA <= 0 or o["ventaja"] <= config.VENTAJA_MAXIMA)
             and config.PRECIO_MINIMO <= o["ask"] <= config.PRECIO_MAXIMO
             and o["confianza"] != "baja")
