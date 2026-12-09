@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$43.54** · 25 apuestas cerradas · 14 ganadas · 11 perdidas
+**Total: -$46.94** · 26 apuestas cerradas · 14 ganadas · 12 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| tenis | Rei Sakamoto vs Jan Kumstat | 38¢ | 43¢ | 33¢ | 26 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-09 16:09 UTC | Rei Sakamoto vs Jan Kumstat | 38¢ → 28¢ | stop -12% | -$3.40 |
 | 2026-12-09 13:49 UTC | Moise Kouame vs Pierluigi Basile | 56¢ → 25¢ | stop -12% | -$5.80 |
 | 2026-12-09 04:28 UTC | SA vs MEM | 85¢ → 96¢ | venta +12% | +$1.11 |
 | 2026-12-09 00:58 UTC | BOS vs ATL | 72¢ → 81¢ | venta +12% | +$0.98 |
