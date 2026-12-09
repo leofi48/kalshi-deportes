@@ -169,148 +169,148 @@
    "casas": 0.4279
   },
   "KXATPMATCH-26DEC09KOUBAS-KOU": {
-   "p": 0.7789,
-   "kalshi": 0.7789,
+   "p": 0.7766,
+   "kalshi": 0.7766,
    "apertura": 0.5,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC09KOUBAS-BAS": {
-   "p": 0.2211,
-   "kalshi": 0.2211,
+   "p": 0.2234,
+   "kalshi": 0.2234,
    "apertura": 0.5,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC09SAKKUM-SAK": {
    "p": 0.6281,
    "kalshi": 0.6281,
    "apertura": 0.5,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC09SAKKUM-KUM": {
    "p": 0.3719,
    "kalshi": 0.3719,
    "apertura": 0.5,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC09CINBLA-CIN": {
    "p": 0.4951,
    "kalshi": 0.4951,
    "apertura": 0.5,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC09CINBLA-BLA": {
    "p": 0.5049,
    "kalshi": 0.5049,
    "apertura": 0.5,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC09LANSCH-LAN": {
    "p": 0.6364,
    "kalshi": 0.6364,
    "apertura": 0.5,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC09LANSCH-SCH": {
    "p": 0.3636,
    "kalshi": 0.3636,
    "apertura": 0.5,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10BLASCH-BLA": {
-   "p": 0.5714,
-   "kalshi": 0.5714,
+   "p": 0.5736,
+   "kalshi": 0.5736,
    "apertura": 0.4979,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10BLASCH-SCH": {
-   "p": 0.4286,
-   "kalshi": 0.4286,
+   "p": 0.4264,
+   "kalshi": 0.4264,
    "apertura": 0.5021,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10CINSCH-CIN": {
-   "p": 0.6071,
-   "kalshi": 0.6071,
+   "p": 0.6091,
+   "kalshi": 0.6091,
    "apertura": 0.5043,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10CINSCH-SCH": {
-   "p": 0.3929,
-   "kalshi": 0.3929,
+   "p": 0.3909,
+   "kalshi": 0.3909,
    "apertura": 0.4957,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10KOUKUM-KOU": {
-   "p": 0.602,
-   "kalshi": 0.602,
+   "p": 0.603,
+   "kalshi": 0.603,
    "apertura": 0.5128,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10KOUKUM-KUM": {
-   "p": 0.398,
-   "kalshi": 0.398,
+   "p": 0.397,
+   "kalshi": 0.397,
    "apertura": 0.4872,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10KOUSAK-KOU": {
    "p": 0.6293,
    "kalshi": 0.6293,
    "apertura": 0.5,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10KOUSAK-SAK": {
    "p": 0.3707,
    "kalshi": 0.3707,
    "apertura": 0.5,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10KUMBAS-KUM": {
    "p": 0.6582,
    "kalshi": 0.6582,
    "apertura": 0.5043,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10KUMBAS-BAS": {
    "p": 0.3418,
    "kalshi": 0.3418,
    "apertura": 0.4957,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10LANBLA-LAN": {
    "p": 0.5522,
    "kalshi": 0.5522,
    "apertura": 0.4979,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10LANBLA-BLA": {
    "p": 0.4478,
    "kalshi": 0.4478,
    "apertura": 0.5021,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10LANCIN-LAN": {
-   "p": 0.5556,
-   "kalshi": 0.5556,
+   "p": 0.5505,
+   "kalshi": 0.5505,
    "apertura": 0.5042,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10LANCIN-CIN": {
-   "p": 0.4444,
-   "kalshi": 0.4444,
+   "p": 0.4495,
+   "kalshi": 0.4495,
    "apertura": 0.4958,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10SAKBAS-SAK": {
-   "p": 0.6904,
-   "kalshi": 0.6904,
+   "p": 0.6869,
+   "kalshi": 0.6869,
    "apertura": 0.5042,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXATPMATCH-26DEC10SAKBAS-BAS": {
-   "p": 0.3096,
-   "kalshi": 0.3096,
+   "p": 0.3131,
+   "kalshi": 0.3131,
    "apertura": 0.4958,
-   "ts": "2026-12-09T03:03:29+00:00"
+   "ts": "2026-12-09T03:08:29+00:00"
   },
   "KXNBAGAME-26DEC08BOSATL-BOS": {
    "p": 0.6453,
@@ -341,7 +341,25 @@
    "casas": 0.2332
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC08SASMEM",
+   "ticker": "KXNBAGAME-26DEC08SASMEM-SAS",
+   "nombre": "SA",
+   "rival": "MEM",
+   "marcador_entrada": "20-10, cuarto 1, quedan 3:31",
+   "prob_modelo": 0.9318,
+   "ventaja": 0.0818,
+   "abierta_ts": "2026-12-09T03:08:30+00:00",
+   "comision": 0.1,
+   "contratos": 11,
+   "entrada": 0.85,
+   "objetivo": 0.96,
+   "stop": 0.75
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
