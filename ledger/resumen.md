@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | BOS vs ATL | 72¢ | 81¢ | 63¢ | 13 |
 
 ## Últimas cerradas
 
