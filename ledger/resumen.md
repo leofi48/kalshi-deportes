@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| tenis | Moise Kouame vs Jan Kumstat | 23¢ | 26¢ | 20¢ | 43 |
 
 ## Últimas cerradas
 
