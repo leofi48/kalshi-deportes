@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$47.64** · 29 apuestas cerradas · 16 ganadas · 13 perdidas
+**Total: -$54.86** · 30 apuestas cerradas · 16 ganadas · 14 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| tenis | Moise Kouame vs Jan Kumstat | 23¢ | 26¢ | 20¢ | 43 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-10 15:00 UTC | Moise Kouame vs Jan Kumstat | 23¢ → 8¢ | stop -12% | -$7.22 |
 | 2026-12-10 13:35 UTC | Rei Sakamoto vs Pierluigi Basile | 64¢ → 72¢ | venta +12% | +$0.95 |
 | 2026-12-09 20:59 UTC | Joel Josef Schwaerzler vs Martin Landaluce | 20¢ → 17¢ | stop -12% | -$2.51 |
 | 2026-12-09 19:14 UTC | Darwin Blanch vs Federico Cina | 29¢ → 33¢ | venta +12% | +$0.86 |

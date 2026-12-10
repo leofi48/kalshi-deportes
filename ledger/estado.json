@@ -105,28 +105,28 @@
    "ts": "2026-12-09T20:39:58+00:00"
   },
   "KXATPMATCH-26DEC10BLASCH-BLA": {
-   "p": 0.665,
-   "kalshi": 0.665,
+   "p": 0.6616,
+   "kalshi": 0.6616,
    "apertura": 0.4979,
-   "ts": "2026-12-10T14:55:50+00:00"
+   "ts": "2026-12-10T15:00:49+00:00"
   },
   "KXATPMATCH-26DEC10BLASCH-SCH": {
-   "p": 0.335,
-   "kalshi": 0.335,
+   "p": 0.3384,
+   "kalshi": 0.3384,
    "apertura": 0.5021,
-   "ts": "2026-12-10T14:55:50+00:00"
+   "ts": "2026-12-10T15:00:49+00:00"
   },
   "KXATPMATCH-26DEC10CINSCH-CIN": {
    "p": 0.6382,
    "kalshi": 0.6382,
    "apertura": 0.5043,
-   "ts": "2026-12-10T14:55:50+00:00"
+   "ts": "2026-12-10T15:00:49+00:00"
   },
   "KXATPMATCH-26DEC10CINSCH-SCH": {
    "p": 0.3618,
    "kalshi": 0.3618,
    "apertura": 0.4957,
-   "ts": "2026-12-10T14:55:50+00:00"
+   "ts": "2026-12-10T15:00:49+00:00"
   },
   "KXATPMATCH-26DEC10KOUKUM-KOU": {
    "p": 0.4505,
@@ -141,52 +141,52 @@
    "ts": "2026-12-10T14:30:49+00:00"
   },
   "KXATPMATCH-26DEC10KOUSAK-KOU": {
-   "p": 0.4845,
-   "kalshi": 0.4845,
+   "p": 0.4819,
+   "kalshi": 0.4819,
    "apertura": 0.5,
-   "ts": "2026-12-10T14:55:50+00:00"
+   "ts": "2026-12-10T15:00:49+00:00"
   },
   "KXATPMATCH-26DEC10KOUSAK-SAK": {
-   "p": 0.5155,
-   "kalshi": 0.5155,
+   "p": 0.5181,
+   "kalshi": 0.5181,
    "apertura": 0.5,
-   "ts": "2026-12-10T14:55:50+00:00"
+   "ts": "2026-12-10T15:00:49+00:00"
   },
   "KXATPMATCH-26DEC10KUMBAS-KUM": {
    "p": 0.7474,
    "kalshi": 0.7474,
    "apertura": 0.5043,
-   "ts": "2026-12-10T14:55:50+00:00"
+   "ts": "2026-12-10T15:00:49+00:00"
   },
   "KXATPMATCH-26DEC10KUMBAS-BAS": {
    "p": 0.2526,
    "kalshi": 0.2526,
    "apertura": 0.4957,
-   "ts": "2026-12-10T14:55:50+00:00"
+   "ts": "2026-12-10T15:00:49+00:00"
   },
   "KXATPMATCH-26DEC10LANBLA-LAN": {
    "p": 0.6332,
    "kalshi": 0.6332,
    "apertura": 0.4979,
-   "ts": "2026-12-10T14:55:50+00:00"
+   "ts": "2026-12-10T15:00:49+00:00"
   },
   "KXATPMATCH-26DEC10LANBLA-BLA": {
    "p": 0.3668,
    "kalshi": 0.3668,
    "apertura": 0.5021,
-   "ts": "2026-12-10T14:55:50+00:00"
+   "ts": "2026-12-10T15:00:49+00:00"
   },
   "KXATPMATCH-26DEC10LANCIN-LAN": {
    "p": 0.6,
    "kalshi": 0.6,
    "apertura": 0.5042,
-   "ts": "2026-12-10T14:55:50+00:00"
+   "ts": "2026-12-10T15:00:49+00:00"
   },
   "KXATPMATCH-26DEC10LANCIN-CIN": {
    "p": 0.4,
    "kalshi": 0.4,
    "apertura": 0.4958,
-   "ts": "2026-12-10T14:55:50+00:00"
+   "ts": "2026-12-10T15:00:49+00:00"
   },
   "KXATPMATCH-26DEC10SAKBAS-SAK": {
    "p": 0.702,
@@ -232,216 +232,186 @@
    "p": 0.2605,
    "kalshi": 0.255,
    "apertura": 0.2488,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.2661
   },
   "KXNBAGAME-26DEC10CHIORL-ORL": {
    "p": 0.7395,
    "kalshi": 0.745,
    "apertura": 0.7512,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.7339
   },
   "KXNBAGAME-26DEC10DETPHI-DET": {
    "p": 0.3679,
    "kalshi": 0.365,
    "apertura": 0.3881,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.3708
   },
   "KXNBAGAME-26DEC10DETPHI-PHI": {
    "p": 0.6321,
    "kalshi": 0.635,
    "apertura": 0.6119,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.6292
   },
   "KXNBAGAME-26DEC10INDWAS-IND": {
    "p": 0.6358,
    "kalshi": 0.635,
    "apertura": 0.6281,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.6365
   },
   "KXNBAGAME-26DEC10INDWAS-WAS": {
    "p": 0.3642,
    "kalshi": 0.365,
    "apertura": 0.3719,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.3635
   },
   "KXNBAGAME-26DEC10NYKCHA-NYK": {
    "p": 0.6362,
    "kalshi": 0.635,
    "apertura": 0.67,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.6374
   },
   "KXNBAGAME-26DEC10NYKCHA-CHA": {
    "p": 0.3638,
    "kalshi": 0.365,
    "apertura": 0.33,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.3626
   },
   "KXNBAGAME-26DEC10CLEMIA-CLE": {
    "p": 0.4707,
    "kalshi": 0.475,
    "apertura": 0.408,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.4663
   },
   "KXNBAGAME-26DEC10CLEMIA-MIA": {
    "p": 0.5293,
    "kalshi": 0.525,
    "apertura": 0.592,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.5337
   },
   "KXNBAGAME-26DEC10NOPBKN-NOP": {
    "p": 0.4978,
    "kalshi": 0.5,
    "apertura": 0.5,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.4956
   },
   "KXNBAGAME-26DEC10NOPBKN-BKN": {
    "p": 0.5022,
    "kalshi": 0.5,
    "apertura": 0.5,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.5044
   },
   "KXNBAGAME-26DEC10PORDAL-POR": {
    "p": 0.4765,
    "kalshi": 0.475,
    "apertura": 0.5423,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.478
   },
   "KXNBAGAME-26DEC10PORDAL-DAL": {
    "p": 0.5235,
    "kalshi": 0.525,
    "apertura": 0.4577,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.522
   },
   "KXNBAGAME-26DEC10TORMIL-TOR": {
    "p": 0.7069,
    "kalshi": 0.715,
    "apertura": 0.71,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.6989
   },
   "KXNBAGAME-26DEC10TORMIL-MIL": {
    "p": 0.2931,
    "kalshi": 0.285,
    "apertura": 0.29,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.3011
   },
   "KXNBAGAME-26DEC10OKCPHX-OKC": {
    "p": 0.5939,
    "kalshi": 0.595,
    "apertura": 0.5909,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.5928
   },
   "KXNBAGAME-26DEC10OKCPHX-PHX": {
    "p": 0.4061,
    "kalshi": 0.405,
    "apertura": 0.4091,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.4072
   },
   "KXNBAGAME-26DEC10DENGSW-DEN": {
    "p": 0.4997,
    "kalshi": 0.495,
    "apertura": 0.4901,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.5044
   },
   "KXNBAGAME-26DEC10DENGSW-GSW": {
    "p": 0.5003,
    "kalshi": 0.505,
    "apertura": 0.5099,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.4956
   },
   "KXNBAGAME-26DEC10MINSAC-MIN": {
-   "p": 0.7743,
-   "kalshi": 0.7772,
+   "p": 0.7762,
+   "kalshi": 0.7811,
    "apertura": 0.8069,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.7713
   },
   "KXNBAGAME-26DEC10MINSAC-SAC": {
-   "p": 0.2257,
-   "kalshi": 0.2228,
+   "p": 0.2238,
+   "kalshi": 0.2189,
    "apertura": 0.1931,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.2287
   },
   "KXNBAGAME-26DEC10UTALAL-UTA": {
    "p": 0.3151,
    "kalshi": 0.315,
    "apertura": 0.1891,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.3151
   },
   "KXNBAGAME-26DEC10UTALAL-LAL": {
    "p": 0.6849,
    "kalshi": 0.685,
    "apertura": 0.8109,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.6849
   },
   "KXNBAGAME-26DEC10HOULAC-HOU": {
    "p": 0.7778,
    "kalshi": 0.785,
    "apertura": 0.785,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.7707
   },
   "KXNBAGAME-26DEC10HOULAC-LAC": {
    "p": 0.2222,
    "kalshi": 0.215,
    "apertura": 0.215,
-   "ts": "2026-12-10T14:55:50+00:00",
+   "ts": "2026-12-10T15:00:49+00:00",
    "casas": 0.2293
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "tenis",
-   "evento": "KXATPMATCH-26DEC10KOUKUM",
-   "ticker": "KXATPMATCH-26DEC10KOUKUM-KOU",
-   "nombre": "Moise Kouame",
-   "rival": "Jan Kumstat",
-   "marcador_entrada": "0-3",
-   "prob_modelo": 0.3088,
-   "ventaja": 0.0788,
-   "abierta_ts": "2026-12-10T14:45:50+00:00",
-   "comision": 0.54,
-   "contratos": 43,
-   "entrada": 0.23,
-   "objetivo": 0.26,
-   "stop": 0.2,
-   "recorrido": [
-    [
-     "2026-12-10T14:50:50+00:00",
-     0.23
-    ],
-    [
-     "2026-12-10T14:55:50+00:00",
-     0.21
-    ]
-   ],
-   "bid_minimo": 0.21,
-   "bid_maximo": 0.23
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -1303,6 +1273,43 @@
    "cierre_ts": "2026-12-10T13:35:50+00:00",
    "motivo": "venta +12%",
    "ganancia": 0.95
+  },
+  {
+   "modo": "practica",
+   "deporte": "tenis",
+   "evento": "KXATPMATCH-26DEC10KOUKUM",
+   "ticker": "KXATPMATCH-26DEC10KOUKUM-KOU",
+   "nombre": "Moise Kouame",
+   "rival": "Jan Kumstat",
+   "marcador_entrada": "0-3",
+   "prob_modelo": 0.3088,
+   "ventaja": 0.0788,
+   "abierta_ts": "2026-12-10T14:45:50+00:00",
+   "comision": 0.54,
+   "contratos": 43,
+   "entrada": 0.23,
+   "objetivo": 0.26,
+   "stop": 0.2,
+   "recorrido": [
+    [
+     "2026-12-10T14:50:50+00:00",
+     0.23
+    ],
+    [
+     "2026-12-10T14:55:50+00:00",
+     0.21
+    ],
+    [
+     "2026-12-10T15:00:50+00:00",
+     0.08
+    ]
+   ],
+   "bid_minimo": 0.08,
+   "bid_maximo": 0.23,
+   "cierre_precio": 0.08,
+   "cierre_ts": "2026-12-10T15:00:50+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -7.22
   }
  ]
 }
