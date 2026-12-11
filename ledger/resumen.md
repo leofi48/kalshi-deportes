@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| tenis | Joel Josef Schwaerzler vs Darwin Blanch | 19¢ | 22¢ | 17¢ | 52 |
 
 ## Últimas cerradas
 
