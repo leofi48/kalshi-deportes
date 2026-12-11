@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$75.73** · 41 apuestas cerradas · 18 ganadas · 23 perdidas
+**Total: -$77.95** · 42 apuestas cerradas · 18 ganadas · 24 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| tenis | Moise Kouame vs Rei Sakamoto | 25¢ | 28¢ | 22¢ | 40 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-11 14:57 UTC | Moise Kouame vs Rei Sakamoto | 25¢ → 22¢ | stop -12% | -$2.22 |
 | 2026-12-11 04:11 UTC | LAL vs UTAH | 82¢ → 71¢ | stop -12% | -$1.63 |
 | 2026-12-11 04:06 UTC | SAC vs MIN | 32¢ → 22¢ | stop -12% | -$3.96 |
 | 2026-12-11 03:51 UTC | GS vs DEN | 58¢ → 44¢ | stop -12% | -$2.97 |
@@ -41,4 +40,3 @@
 | 2026-12-07 00:30 UTC | MIL vs UTAH | 56¢ → 0¢ | terminó el partido | -$9.82 |
 | 2026-12-06 23:50 UTC | WSH vs NY | 31¢ → 35¢ | venta +12% | +$0.80 |
 | 2026-12-06 21:20 UTC | HOU vs PHX | 81¢ → 91¢ | venta +12% | +$1.07 |
-| 2026-12-06 05:24 UTC | POR vs MEM | 62¢ → 0¢ | terminó el partido | -$10.19 |

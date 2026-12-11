@@ -52,13 +52,13 @@
    "p": 0.615,
    "kalshi": 0.615,
    "apertura": 0.4979,
-   "ts": "2026-12-11T14:52:27+00:00"
+   "ts": "2026-12-11T14:57:27+00:00"
   },
   "KXATPMATCH-26DEC10BLASCH-SCH": {
    "p": 0.385,
    "kalshi": 0.385,
    "apertura": 0.5021,
-   "ts": "2026-12-11T14:52:27+00:00"
+   "ts": "2026-12-11T14:57:27+00:00"
   },
   "KXATPMATCH-26DEC10CINSCH-CIN": {
    "p": 0.665,
@@ -124,13 +124,13 @@
    "p": 0.695,
    "kalshi": 0.695,
    "apertura": 0.5042,
-   "ts": "2026-12-11T14:52:27+00:00"
+   "ts": "2026-12-11T14:57:27+00:00"
   },
   "KXATPMATCH-26DEC10LANCIN-CIN": {
    "p": 0.305,
    "kalshi": 0.305,
    "apertura": 0.4958,
-   "ts": "2026-12-11T14:52:27+00:00"
+   "ts": "2026-12-11T14:57:27+00:00"
   },
   "KXATPMATCH-26DEC10SAKBAS-SAK": {
    "p": 0.702,
@@ -355,25 +355,7 @@
    "casas": 0.2293
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "tenis",
-   "evento": "KXATPMATCH-26DEC10KOUSAK",
-   "ticker": "KXATPMATCH-26DEC10KOUSAK-KOU",
-   "nombre": "Moise Kouame",
-   "rival": "Rei Sakamoto",
-   "marcador_entrada": "3-4 1-2",
-   "prob_modelo": 0.3314,
-   "ventaja": 0.0814,
-   "abierta_ts": "2026-12-11T14:52:28+00:00",
-   "comision": 0.53,
-   "contratos": 40,
-   "entrada": 0.25,
-   "objetivo": 0.28,
-   "stop": 0.22
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -1663,6 +1645,35 @@
    "cierre_ts": "2026-12-11T04:11:57+00:00",
    "motivo": "stop -12%",
    "ganancia": -1.63
+  },
+  {
+   "modo": "practica",
+   "deporte": "tenis",
+   "evento": "KXATPMATCH-26DEC10KOUSAK",
+   "ticker": "KXATPMATCH-26DEC10KOUSAK-KOU",
+   "nombre": "Moise Kouame",
+   "rival": "Rei Sakamoto",
+   "marcador_entrada": "3-4 1-2",
+   "prob_modelo": 0.3314,
+   "ventaja": 0.0814,
+   "abierta_ts": "2026-12-11T14:52:28+00:00",
+   "comision": 0.53,
+   "contratos": 40,
+   "entrada": 0.25,
+   "objetivo": 0.28,
+   "stop": 0.22,
+   "recorrido": [
+    [
+     "2026-12-11T14:57:28+00:00",
+     0.22
+    ]
+   ],
+   "bid_minimo": 0.22,
+   "bid_maximo": 0.22,
+   "cierre_precio": 0.22,
+   "cierre_ts": "2026-12-11T14:57:28+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -2.22
   }
  ]
 }
