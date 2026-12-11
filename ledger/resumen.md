@@ -4,7 +4,11 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | NY vs CHA | 74¢ | 83¢ | 65¢ | 13 |
+| nba | DET vs PHI | 43¢ | 49¢ | 38¢ | 23 |
+| nba | WSH vs IND | 42¢ | 47¢ | 37¢ | 23 |
 
 ## Últimas cerradas
 
