@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | MIA vs CLE | 61¢ | 69¢ | 54¢ | 16 |
 
 ## Últimas cerradas
 
