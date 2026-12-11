@@ -1,18 +1,18 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$58.36** · 31 apuestas cerradas · 16 ganadas · 15 perdidas
+**Total: -$60.58** · 32 apuestas cerradas · 16 ganadas · 16 perdidas
 
 ## Abiertas
 
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
-| nba | NY vs CHA | 74¢ | 83¢ | 65¢ | 13 |
 | nba | DET vs PHI | 43¢ | 49¢ | 38¢ | 23 |
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-11 00:26 UTC | NY vs CHA | 74¢ → 60¢ | stop -12% | -$2.22 |
 | 2026-12-11 00:21 UTC | WSH vs IND | 42¢ → 30¢ | stop -12% | -$3.50 |
 | 2026-12-10 15:00 UTC | Moise Kouame vs Jan Kumstat | 23¢ → 8¢ | stop -12% | -$7.22 |
 | 2026-12-10 13:35 UTC | Rei Sakamoto vs Pierluigi Basile | 64¢ → 72¢ | venta +12% | +$0.95 |
@@ -42,4 +42,3 @@
 | 2026-12-04 04:07 UTC | UTAH vs POR | 29¢ → 21¢ | stop -20% | -$3.62 |
 | 2026-12-04 04:02 UTC | UTAH vs POR | 40¢ → 28¢ | stop -20% | -$3.63 |
 | 2026-12-04 03:57 UTC | UTAH vs POR | 52¢ → 39¢ | stop -20% | -$3.13 |
-| 2026-12-04 03:42 UTC | UTAH vs POR | 41¢ → 46¢ | venta +12% | +$0.79 |
