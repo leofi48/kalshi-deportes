@@ -52,13 +52,13 @@
    "p": 0.62,
    "kalshi": 0.62,
    "apertura": 0.4979,
-   "ts": "2026-12-11T03:56:56+00:00"
+   "ts": "2026-12-11T04:01:56+00:00"
   },
   "KXATPMATCH-26DEC10BLASCH-SCH": {
    "p": 0.38,
    "kalshi": 0.38,
    "apertura": 0.5021,
-   "ts": "2026-12-11T03:56:56+00:00"
+   "ts": "2026-12-11T04:01:56+00:00"
   },
   "KXATPMATCH-26DEC10CINSCH-CIN": {
    "p": 0.665,
@@ -88,25 +88,25 @@
    "p": 0.4724,
    "kalshi": 0.4724,
    "apertura": 0.5,
-   "ts": "2026-12-11T03:56:56+00:00"
+   "ts": "2026-12-11T04:01:56+00:00"
   },
   "KXATPMATCH-26DEC10KOUSAK-SAK": {
    "p": 0.5276,
    "kalshi": 0.5276,
    "apertura": 0.5,
-   "ts": "2026-12-11T03:56:56+00:00"
+   "ts": "2026-12-11T04:01:56+00:00"
   },
   "KXATPMATCH-26DEC10KUMBAS-KUM": {
    "p": 0.8308,
    "kalshi": 0.8308,
    "apertura": 0.5043,
-   "ts": "2026-12-11T03:56:56+00:00"
+   "ts": "2026-12-11T04:01:56+00:00"
   },
   "KXATPMATCH-26DEC10KUMBAS-BAS": {
    "p": 0.1692,
    "kalshi": 0.1692,
    "apertura": 0.4957,
-   "ts": "2026-12-11T03:56:56+00:00"
+   "ts": "2026-12-11T04:01:56+00:00"
   },
   "KXATPMATCH-26DEC10LANBLA-LAN": {
    "p": 0.655,
@@ -124,13 +124,13 @@
    "p": 0.675,
    "kalshi": 0.675,
    "apertura": 0.5042,
-   "ts": "2026-12-11T03:56:56+00:00"
+   "ts": "2026-12-11T04:01:56+00:00"
   },
   "KXATPMATCH-26DEC10LANCIN-CIN": {
    "p": 0.325,
    "kalshi": 0.325,
    "apertura": 0.4958,
-   "ts": "2026-12-11T03:56:56+00:00"
+   "ts": "2026-12-11T04:01:56+00:00"
   },
   "KXATPMATCH-26DEC10SAKBAS-SAK": {
    "p": 0.702,
@@ -371,7 +371,32 @@
    "contratos": 12,
    "entrada": 0.82,
    "objetivo": 0.92,
-   "stop": 0.72
+   "stop": 0.72,
+   "recorrido": [
+    [
+     "2026-12-11T04:01:57+00:00",
+     0.85
+    ]
+   ],
+   "bid_minimo": 0.85,
+   "bid_maximo": 0.85
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC10MINSAC",
+   "ticker": "KXNBAGAME-26DEC10MINSAC-SAC",
+   "nombre": "SAC",
+   "rival": "MIN",
+   "marcador_entrada": "49-46, cuarto 2, quedan 1:52",
+   "prob_modelo": 0.3872,
+   "ventaja": 0.0672,
+   "abierta_ts": "2026-12-11T04:01:57+00:00",
+   "comision": 0.48,
+   "contratos": 31,
+   "entrada": 0.32,
+   "objetivo": 0.36,
+   "stop": 0.28
   }
  ],
  "cerradas": [

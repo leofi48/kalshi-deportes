@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | LAL vs UTAH | 82¢ | 92¢ | 72¢ | 12 |
+| nba | SAC vs MIN | 32¢ | 36¢ | 28¢ | 31 |
 
 ## Últimas cerradas
 
