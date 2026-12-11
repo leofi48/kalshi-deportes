@@ -52,13 +52,13 @@
    "p": 0.62,
    "kalshi": 0.62,
    "apertura": 0.4979,
-   "ts": "2026-12-11T03:46:57+00:00"
+   "ts": "2026-12-11T03:51:56+00:00"
   },
   "KXATPMATCH-26DEC10BLASCH-SCH": {
    "p": 0.38,
    "kalshi": 0.38,
    "apertura": 0.5021,
-   "ts": "2026-12-11T03:46:57+00:00"
+   "ts": "2026-12-11T03:51:56+00:00"
   },
   "KXATPMATCH-26DEC10CINSCH-CIN": {
    "p": 0.665,
@@ -85,28 +85,28 @@
    "ts": "2026-12-10T14:30:49+00:00"
   },
   "KXATPMATCH-26DEC10KOUSAK-KOU": {
-   "p": 0.475,
-   "kalshi": 0.475,
+   "p": 0.4673,
+   "kalshi": 0.4673,
    "apertura": 0.5,
-   "ts": "2026-12-11T03:46:57+00:00"
+   "ts": "2026-12-11T03:51:56+00:00"
   },
   "KXATPMATCH-26DEC10KOUSAK-SAK": {
-   "p": 0.525,
-   "kalshi": 0.525,
+   "p": 0.5327,
+   "kalshi": 0.5327,
    "apertura": 0.5,
-   "ts": "2026-12-11T03:46:57+00:00"
+   "ts": "2026-12-11T03:51:56+00:00"
   },
   "KXATPMATCH-26DEC10KUMBAS-KUM": {
    "p": 0.8308,
    "kalshi": 0.8308,
    "apertura": 0.5043,
-   "ts": "2026-12-11T03:46:57+00:00"
+   "ts": "2026-12-11T03:51:56+00:00"
   },
   "KXATPMATCH-26DEC10KUMBAS-BAS": {
    "p": 0.1692,
    "kalshi": 0.1692,
    "apertura": 0.4957,
-   "ts": "2026-12-11T03:46:57+00:00"
+   "ts": "2026-12-11T03:51:56+00:00"
   },
   "KXATPMATCH-26DEC10LANBLA-LAN": {
    "p": 0.655,
@@ -124,13 +124,13 @@
    "p": 0.675,
    "kalshi": 0.675,
    "apertura": 0.5042,
-   "ts": "2026-12-11T03:46:57+00:00"
+   "ts": "2026-12-11T03:51:56+00:00"
   },
   "KXATPMATCH-26DEC10LANCIN-CIN": {
    "p": 0.325,
    "kalshi": 0.325,
    "apertura": 0.4958,
-   "ts": "2026-12-11T03:46:57+00:00"
+   "ts": "2026-12-11T03:51:56+00:00"
   },
   "KXATPMATCH-26DEC10SAKBAS-SAK": {
    "p": 0.702,
@@ -355,49 +355,7 @@
    "casas": 0.2293
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC10DENGSW",
-   "ticker": "KXNBAGAME-26DEC10DENGSW-GSW",
-   "nombre": "GS",
-   "rival": "DEN",
-   "marcador_entrada": "17-11, cuarto 1, quedan 6:33",
-   "prob_modelo": 0.6437,
-   "ventaja": 0.0637,
-   "abierta_ts": "2026-12-11T03:21:57+00:00",
-   "comision": 0.29,
-   "contratos": 17,
-   "entrada": 0.58,
-   "objetivo": 0.65,
-   "stop": 0.51,
-   "recorrido": [
-    [
-     "2026-12-11T03:26:57+00:00",
-     0.56
-    ],
-    [
-     "2026-12-11T03:31:57+00:00",
-     0.63
-    ],
-    [
-     "2026-12-11T03:36:57+00:00",
-     0.59
-    ],
-    [
-     "2026-12-11T03:41:57+00:00",
-     0.64
-    ],
-    [
-     "2026-12-11T03:46:57+00:00",
-     0.57
-    ]
-   ],
-   "bid_minimo": 0.56,
-   "bid_maximo": 0.64
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -1572,6 +1530,55 @@
    "cierre_ts": "2026-12-11T03:16:57+00:00",
    "motivo": "stop -12%",
    "ganancia": -1.71
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC10DENGSW",
+   "ticker": "KXNBAGAME-26DEC10DENGSW-GSW",
+   "nombre": "GS",
+   "rival": "DEN",
+   "marcador_entrada": "17-11, cuarto 1, quedan 6:33",
+   "prob_modelo": 0.6437,
+   "ventaja": 0.0637,
+   "abierta_ts": "2026-12-11T03:21:57+00:00",
+   "comision": 0.29,
+   "contratos": 17,
+   "entrada": 0.58,
+   "objetivo": 0.65,
+   "stop": 0.51,
+   "recorrido": [
+    [
+     "2026-12-11T03:26:57+00:00",
+     0.56
+    ],
+    [
+     "2026-12-11T03:31:57+00:00",
+     0.63
+    ],
+    [
+     "2026-12-11T03:36:57+00:00",
+     0.59
+    ],
+    [
+     "2026-12-11T03:41:57+00:00",
+     0.64
+    ],
+    [
+     "2026-12-11T03:46:57+00:00",
+     0.57
+    ],
+    [
+     "2026-12-11T03:51:57+00:00",
+     0.44
+    ]
+   ],
+   "bid_minimo": 0.44,
+   "bid_maximo": 0.64,
+   "cierre_precio": 0.44,
+   "cierre_ts": "2026-12-11T03:51:57+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -2.97
   }
  ]
 }
