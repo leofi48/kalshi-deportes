@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | DET vs PHI | 43¢ | 49¢ | 38¢ | 23 |
+| nba | CHI vs ORL | 37¢ | 42¢ | 33¢ | 27 |
 
 ## Últimas cerradas
 
