@@ -1,18 +1,17 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$60.58** · 32 apuestas cerradas · 16 ganadas · 16 perdidas
+**Total: -$61.82** · 34 apuestas cerradas · 17 ganadas · 17 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| nba | DET vs PHI | 43¢ | 49¢ | 38¢ | 23 |
-| nba | CHI vs ORL | 37¢ | 42¢ | 33¢ | 27 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-11 00:36 UTC | CHI vs ORL | 37¢ → 32¢ | stop -12% | -$2.22 |
+| 2026-12-11 00:36 UTC | DET vs PHI | 43¢ → 49¢ | venta +12% | +$0.98 |
 | 2026-12-11 00:26 UTC | NY vs CHA | 74¢ → 60¢ | stop -12% | -$2.22 |
 | 2026-12-11 00:21 UTC | WSH vs IND | 42¢ → 30¢ | stop -12% | -$3.50 |
 | 2026-12-10 15:00 UTC | Moise Kouame vs Jan Kumstat | 23¢ → 8¢ | stop -12% | -$7.22 |
@@ -41,5 +40,3 @@
 | 2026-12-04 04:57 UTC | POR vs UTAH | 84¢ → 66¢ | stop -20% | -$2.27 |
 | 2026-12-04 04:47 UTC | POR vs UTAH | 74¢ → 83¢ | venta +12% | +$0.99 |
 | 2026-12-04 04:07 UTC | UTAH vs POR | 29¢ → 21¢ | stop -20% | -$3.62 |
-| 2026-12-04 04:02 UTC | UTAH vs POR | 40¢ → 28¢ | stop -20% | -$3.63 |
-| 2026-12-04 03:57 UTC | UTAH vs POR | 52¢ → 39¢ | stop -20% | -$3.13 |
