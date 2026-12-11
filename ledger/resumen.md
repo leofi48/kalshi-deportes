@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | LAL vs UTAH | 82¢ | 92¢ | 72¢ | 12 |
 
 ## Últimas cerradas
 
