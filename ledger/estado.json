@@ -52,13 +52,13 @@
    "p": 0.605,
    "kalshi": 0.605,
    "apertura": 0.4979,
-   "ts": "2026-12-11T19:12:29+00:00"
+   "ts": "2026-12-11T19:17:28+00:00"
   },
   "KXATPMATCH-26DEC10BLASCH-SCH": {
    "p": 0.395,
    "kalshi": 0.395,
    "apertura": 0.5021,
-   "ts": "2026-12-11T19:12:29+00:00"
+   "ts": "2026-12-11T19:17:28+00:00"
   },
   "KXATPMATCH-26DEC10CINSCH-CIN": {
    "p": 0.665,
@@ -358,44 +358,18 @@
    "p": 0.5532,
    "kalshi": 0.555,
    "apertura": 0.5373,
-   "ts": "2026-12-11T19:12:29+00:00",
+   "ts": "2026-12-11T19:17:28+00:00",
    "casas": 0.5514
   },
   "KXNBAGAME-26DEC11SASBOS-BOS": {
    "p": 0.4468,
    "kalshi": 0.445,
    "apertura": 0.4627,
-   "ts": "2026-12-11T19:12:29+00:00",
+   "ts": "2026-12-11T19:17:28+00:00",
    "casas": 0.4486
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "tenis",
-   "evento": "KXATPMATCH-26DEC10LANCIN",
-   "ticker": "KXATPMATCH-26DEC10LANCIN-LAN",
-   "nombre": "Martin Landaluce",
-   "rival": "Federico Cina",
-   "marcador_entrada": "3-3",
-   "prob_modelo": 0.7838,
-   "ventaja": 0.0538,
-   "abierta_ts": "2026-12-11T19:07:30+00:00",
-   "comision": 0.18,
-   "contratos": 13,
-   "entrada": 0.73,
-   "objetivo": 0.82,
-   "stop": 0.64,
-   "recorrido": [
-    [
-     "2026-12-11T19:12:29+00:00",
-     0.73
-    ]
-   ],
-   "bid_minimo": 0.73,
-   "bid_maximo": 0.73
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -1714,6 +1688,39 @@
    "cierre_ts": "2026-12-11T14:57:28+00:00",
    "motivo": "stop -12%",
    "ganancia": -2.22
+  },
+  {
+   "modo": "practica",
+   "deporte": "tenis",
+   "evento": "KXATPMATCH-26DEC10LANCIN",
+   "ticker": "KXATPMATCH-26DEC10LANCIN-LAN",
+   "nombre": "Martin Landaluce",
+   "rival": "Federico Cina",
+   "marcador_entrada": "3-3",
+   "prob_modelo": 0.7838,
+   "ventaja": 0.0538,
+   "abierta_ts": "2026-12-11T19:07:30+00:00",
+   "comision": 0.18,
+   "contratos": 13,
+   "entrada": 0.73,
+   "objetivo": 0.82,
+   "stop": 0.64,
+   "recorrido": [
+    [
+     "2026-12-11T19:12:29+00:00",
+     0.73
+    ],
+    [
+     "2026-12-11T19:17:29+00:00",
+     0.86
+    ]
+   ],
+   "bid_minimo": 0.73,
+   "bid_maximo": 0.86,
+   "cierre_precio": 0.82,
+   "cierre_ts": "2026-12-11T19:17:29+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 0.99
   }
  ]
 }
