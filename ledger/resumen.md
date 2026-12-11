@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| tenis | Moise Kouame vs Rei Sakamoto | 25¢ | 28¢ | 22¢ | 40 |
 
 ## Últimas cerradas
 
