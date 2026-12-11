@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| tenis | Martin Landaluce vs Federico Cina | 73¢ | 82¢ | 64¢ | 13 |
 
 ## Últimas cerradas
 
