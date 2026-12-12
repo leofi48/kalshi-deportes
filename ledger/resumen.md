@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| tenis | Rei Sakamoto vs Martin Landaluce | 18¢ | 21¢ | 16¢ | 55 |
 
 ## Últimas cerradas
 
