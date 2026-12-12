@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| tenis | Jan Kumstat vs Darwin Blanch | 57¢ | 64¢ | 50¢ | 17 |
 
 ## Últimas cerradas
 
