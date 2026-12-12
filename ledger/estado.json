@@ -144,20 +144,6 @@
    "apertura": 0.4958,
    "ts": "2026-12-10T13:10:49+00:00"
   },
-  "KXNBAGAME-26DEC08SASMEM-SAS": {
-   "p": 0.7709,
-   "kalshi": 0.775,
-   "apertura": 0.755,
-   "ts": "2026-12-09T02:43:29+00:00",
-   "casas": 0.7668
-  },
-  "KXNBAGAME-26DEC08SASMEM-MEM": {
-   "p": 0.2291,
-   "kalshi": 0.225,
-   "apertura": 0.245,
-   "ts": "2026-12-09T02:43:29+00:00",
-   "casas": 0.2332
-  },
   "KXNBAGAME-26DEC10CHIORL-CHI": {
    "p": 0.2523,
    "kalshi": 0.2525,
