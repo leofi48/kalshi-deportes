@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$85.31** · 46 apuestas cerradas · 20 ganadas · 26 perdidas
+**Total: -$90.45** · 47 apuestas cerradas · 20 ganadas · 27 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| tenis | Jan Kumstat vs Darwin Blanch | 57¢ | 64¢ | 50¢ | 17 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-12 21:13 UTC | Jan Kumstat vs Darwin Blanch | 57¢ → 30¢ | stop -12% | -$5.14 |
 | 2026-12-12 18:23 UTC | Rei Sakamoto vs Martin Landaluce | 18¢ → 13¢ | stop -12% | -$3.76 |
 | 2026-12-12 01:48 UTC | BOS vs SA | 52¢ → 59¢ | venta +12% | +$0.99 |
 | 2026-12-11 20:42 UTC | Joel Josef Schwaerzler vs Darwin Blanch | 19¢ → 10¢ | stop -12% | -$5.58 |
@@ -41,4 +40,3 @@
 | 2026-12-08 01:07 UTC | CHA vs TOR | 45¢ → 29¢ | stop -12% | -$4.23 |
 | 2026-12-08 00:32 UTC | MIA vs IND | 53¢ → 43¢ | stop -12% | -$2.43 |
 | 2026-12-07 02:10 UTC | LAL vs OKC | 55¢ → 62¢ | venta +12% | +$0.94 |
-| 2026-12-07 01:35 UTC | CLE vs ORL | 59¢ → 0¢ | terminó el partido | -$9.72 |
