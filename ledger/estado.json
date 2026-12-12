@@ -332,146 +332,128 @@
    "p": 0.7638,
    "kalshi": 0.7638,
    "apertura": 0.5025,
-   "ts": "2026-12-12T18:18:57+00:00"
+   "ts": "2026-12-12T18:23:57+00:00"
   },
   "KXATPMATCH-26DEC12KUMBLA-BLA": {
    "p": 0.2362,
    "kalshi": 0.2362,
    "apertura": 0.4975,
-   "ts": "2026-12-12T18:18:57+00:00"
+   "ts": "2026-12-12T18:23:57+00:00"
   },
   "KXNBAGAME-26DEC12MILMEM-MIL": {
    "p": 0.2416,
    "kalshi": 0.235,
    "apertura": 0.2438,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.2482
   },
   "KXNBAGAME-26DEC12MILMEM-MEM": {
    "p": 0.7584,
    "kalshi": 0.765,
    "apertura": 0.7562,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.7518
   },
   "KXNBAGAME-26DEC12CHAWAS-CHA": {
-   "p": 0.5033,
-   "kalshi": 0.5,
+   "p": 0.507,
+   "kalshi": 0.5075,
    "apertura": 0.4975,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.5066
   },
   "KXNBAGAME-26DEC12CHAWAS-WAS": {
-   "p": 0.4967,
-   "kalshi": 0.5,
+   "p": 0.493,
+   "kalshi": 0.4925,
    "apertura": 0.5025,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.4934
   },
   "KXNBAGAME-26DEC12ORLPHI-ORL": {
    "p": 0.4408,
    "kalshi": 0.445,
    "apertura": 0.435,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.4365
   },
   "KXNBAGAME-26DEC12ORLPHI-PHI": {
    "p": 0.5592,
    "kalshi": 0.555,
    "apertura": 0.565,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.5635
   },
   "KXNBAGAME-26DEC12GSWCLE-GSW": {
    "p": 0.4358,
    "kalshi": 0.435,
    "apertura": 0.435,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.4365
   },
   "KXNBAGAME-26DEC12GSWCLE-CLE": {
    "p": 0.5642,
    "kalshi": 0.565,
    "apertura": 0.565,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.5635
   },
   "KXNBAGAME-26DEC12NYKMIA-NYK": {
    "p": 0.4493,
    "kalshi": 0.45,
    "apertura": 0.455,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.4486
   },
   "KXNBAGAME-26DEC12NYKMIA-MIA": {
    "p": 0.5507,
    "kalshi": 0.55,
    "apertura": 0.545,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.5514
   },
   "KXNBAGAME-26DEC12MINPHX-MIN": {
    "p": 0.5311,
    "kalshi": 0.5297,
    "apertura": 0.5373,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.5325
   },
   "KXNBAGAME-26DEC12MINPHX-PHX": {
    "p": 0.4689,
    "kalshi": 0.4703,
    "apertura": 0.4627,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.4675
   },
   "KXNBAGAME-26DEC12DENUTA-DEN": {
-   "p": 0.6669,
-   "kalshi": 0.665,
+   "p": 0.6677,
+   "kalshi": 0.6667,
    "apertura": 0.665,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.6687
   },
   "KXNBAGAME-26DEC12DENUTA-UTA": {
-   "p": 0.3331,
-   "kalshi": 0.335,
+   "p": 0.3323,
+   "kalshi": 0.3333,
    "apertura": 0.335,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.3313
   },
   "KXNBAGAME-26DEC12ATLPOR-ATL": {
    "p": 0.4824,
    "kalshi": 0.4824,
    "apertura": 0.4802,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.4824
   },
   "KXNBAGAME-26DEC12ATLPOR-POR": {
    "p": 0.5176,
    "kalshi": 0.5176,
    "apertura": 0.5198,
-   "ts": "2026-12-12T18:18:57+00:00",
+   "ts": "2026-12-12T18:23:57+00:00",
    "casas": 0.5176
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "tenis",
-   "evento": "KXATPMATCH-26DEC12LANSAK",
-   "ticker": "KXATPMATCH-26DEC12LANSAK-SAK",
-   "nombre": "Rei Sakamoto",
-   "rival": "Martin Landaluce",
-   "marcador_entrada": "0-1",
-   "prob_modelo": 0.2627,
-   "ventaja": 0.0827,
-   "abierta_ts": "2026-12-12T18:18:58+00:00",
-   "comision": 0.57,
-   "contratos": 55,
-   "entrada": 0.18,
-   "objetivo": 0.21,
-   "stop": 0.16
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -1889,6 +1871,35 @@
    "cierre_ts": "2026-12-12T01:48:13+00:00",
    "motivo": "venta +12%",
    "ganancia": 0.99
+  },
+  {
+   "modo": "practica",
+   "deporte": "tenis",
+   "evento": "KXATPMATCH-26DEC12LANSAK",
+   "ticker": "KXATPMATCH-26DEC12LANSAK-SAK",
+   "nombre": "Rei Sakamoto",
+   "rival": "Martin Landaluce",
+   "marcador_entrada": "0-1",
+   "prob_modelo": 0.2627,
+   "ventaja": 0.0827,
+   "abierta_ts": "2026-12-12T18:18:58+00:00",
+   "comision": 0.57,
+   "contratos": 55,
+   "entrada": 0.18,
+   "objetivo": 0.21,
+   "stop": 0.16,
+   "recorrido": [
+    [
+     "2026-12-12T18:23:58+00:00",
+     0.13
+    ]
+   ],
+   "bid_minimo": 0.13,
+   "bid_maximo": 0.13,
+   "cierre_precio": 0.13,
+   "cierre_ts": "2026-12-12T18:23:58+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -3.76
   }
  ]
 }
