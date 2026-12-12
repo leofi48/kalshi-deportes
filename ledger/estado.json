@@ -355,7 +355,25 @@
    "casas": 0.417
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC11SASBOS",
+   "ticker": "KXNBAGAME-26DEC11SASBOS-BOS",
+   "nombre": "BOS",
+   "rival": "SA",
+   "marcador_entrada": "24-19, cuarto 1, quedan 1:54",
+   "prob_modelo": 0.5903,
+   "ventaja": 0.0703,
+   "abierta_ts": "2026-12-12T01:33:13+00:00",
+   "comision": 0.34,
+   "contratos": 19,
+   "entrada": 0.52,
+   "objetivo": 0.59,
+   "stop": 0.46
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",

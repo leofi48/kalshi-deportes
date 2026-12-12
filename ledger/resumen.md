@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | BOS vs SA | 52¢ | 59¢ | 46¢ | 19 |
 
 ## Últimas cerradas
 
