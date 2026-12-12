@@ -355,37 +355,7 @@
    "casas": 0.417
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC11SASBOS",
-   "ticker": "KXNBAGAME-26DEC11SASBOS-BOS",
-   "nombre": "BOS",
-   "rival": "SA",
-   "marcador_entrada": "24-19, cuarto 1, quedan 1:54",
-   "prob_modelo": 0.5903,
-   "ventaja": 0.0703,
-   "abierta_ts": "2026-12-12T01:33:13+00:00",
-   "comision": 0.34,
-   "contratos": 19,
-   "entrada": 0.52,
-   "objetivo": 0.59,
-   "stop": 0.46,
-   "recorrido": [
-    [
-     "2026-12-12T01:38:13+00:00",
-     0.52
-    ],
-    [
-     "2026-12-12T01:43:13+00:00",
-     0.58
-    ]
-   ],
-   "bid_minimo": 0.52,
-   "bid_maximo": 0.58
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -1766,6 +1736,43 @@
    "cierre_ts": "2026-12-11T20:42:55+00:00",
    "motivo": "stop -12%",
    "ganancia": -5.58
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC11SASBOS",
+   "ticker": "KXNBAGAME-26DEC11SASBOS-BOS",
+   "nombre": "BOS",
+   "rival": "SA",
+   "marcador_entrada": "24-19, cuarto 1, quedan 1:54",
+   "prob_modelo": 0.5903,
+   "ventaja": 0.0703,
+   "abierta_ts": "2026-12-12T01:33:13+00:00",
+   "comision": 0.34,
+   "contratos": 19,
+   "entrada": 0.52,
+   "objetivo": 0.59,
+   "stop": 0.46,
+   "recorrido": [
+    [
+     "2026-12-12T01:38:13+00:00",
+     0.52
+    ],
+    [
+     "2026-12-12T01:43:13+00:00",
+     0.58
+    ],
+    [
+     "2026-12-12T01:48:13+00:00",
+     0.64
+    ]
+   ],
+   "bid_minimo": 0.52,
+   "bid_maximo": 0.64,
+   "cierre_precio": 0.59,
+   "cierre_ts": "2026-12-12T01:48:13+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 0.99
   }
  ]
 }

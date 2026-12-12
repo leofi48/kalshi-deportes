@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$82.54** · 44 apuestas cerradas · 19 ganadas · 25 perdidas
+**Total: -$81.55** · 45 apuestas cerradas · 20 ganadas · 25 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| nba | BOS vs SA | 52¢ | 59¢ | 46¢ | 19 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-12 01:48 UTC | BOS vs SA | 52¢ → 59¢ | venta +12% | +$0.99 |
 | 2026-12-11 20:42 UTC | Joel Josef Schwaerzler vs Darwin Blanch | 19¢ → 10¢ | stop -12% | -$5.58 |
 | 2026-12-11 19:17 UTC | Martin Landaluce vs Federico Cina | 73¢ → 82¢ | venta +12% | +$0.99 |
 | 2026-12-11 14:57 UTC | Moise Kouame vs Rei Sakamoto | 25¢ → 22¢ | stop -12% | -$2.22 |
@@ -41,4 +40,3 @@
 | 2026-12-07 02:10 UTC | LAL vs OKC | 55¢ → 62¢ | venta +12% | +$0.94 |
 | 2026-12-07 01:35 UTC | CLE vs ORL | 59¢ → 0¢ | terminó el partido | -$9.72 |
 | 2026-12-07 01:05 UTC | MIN vs LAC | 75¢ → 84¢ | venta +12% | +$0.99 |
-| 2026-12-07 00:30 UTC | MIL vs UTAH | 56¢ → 0¢ | terminó el partido | -$9.82 |
