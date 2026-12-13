@@ -390,58 +390,76 @@
    "p": 0.5077,
    "kalshi": 0.5099,
    "apertura": 0.5373,
-   "ts": "2026-12-13T01:54:12+00:00",
+   "ts": "2026-12-13T01:59:11+00:00",
    "casas": 0.5055
   },
   "KXNBAGAME-26DEC12MINPHX-PHX": {
    "p": 0.4923,
    "kalshi": 0.4901,
    "apertura": 0.4627,
-   "ts": "2026-12-13T01:54:12+00:00",
+   "ts": "2026-12-13T01:59:11+00:00",
    "casas": 0.4945
   },
   "KXNBAGAME-26DEC12DENUTA-DEN": {
    "p": 0.6611,
    "kalshi": 0.665,
    "apertura": 0.665,
-   "ts": "2026-12-13T01:54:12+00:00",
+   "ts": "2026-12-13T01:59:11+00:00",
    "casas": 0.6571
   },
   "KXNBAGAME-26DEC12DENUTA-UTA": {
    "p": 0.3389,
    "kalshi": 0.335,
    "apertura": 0.335,
-   "ts": "2026-12-13T01:54:12+00:00",
+   "ts": "2026-12-13T01:59:11+00:00",
    "casas": 0.3429
   },
   "KXNBAGAME-26DEC12ATLPOR-ATL": {
    "p": 0.4812,
    "kalshi": 0.48,
    "apertura": 0.4802,
-   "ts": "2026-12-13T01:54:12+00:00",
+   "ts": "2026-12-13T01:59:11+00:00",
    "casas": 0.4824
   },
   "KXNBAGAME-26DEC12ATLPOR-POR": {
    "p": 0.5188,
    "kalshi": 0.52,
    "apertura": 0.5198,
-   "ts": "2026-12-13T01:54:12+00:00",
+   "ts": "2026-12-13T01:59:11+00:00",
    "casas": 0.5176
   },
   "KXATPMATCH-26DEC13LANBLA-LAN": {
    "p": 0.7673,
    "kalshi": 0.7673,
    "apertura": 0.5,
-   "ts": "2026-12-13T01:54:12+00:00"
+   "ts": "2026-12-13T01:59:11+00:00"
   },
   "KXATPMATCH-26DEC13LANBLA-BLA": {
    "p": 0.2327,
    "kalshi": 0.2327,
    "apertura": 0.5,
-   "ts": "2026-12-13T01:54:12+00:00"
+   "ts": "2026-12-13T01:59:11+00:00"
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC12NYKMIA",
+   "ticker": "KXNBAGAME-26DEC12NYKMIA-MIA",
+   "nombre": "MIA",
+   "rival": "NY",
+   "marcador_entrada": "17-12, cuarto 1, quedan 4:12",
+   "prob_modelo": 0.6726,
+   "ventaja": 0.0726,
+   "abierta_ts": "2026-12-13T01:59:12+00:00",
+   "comision": 0.27,
+   "contratos": 16,
+   "entrada": 0.6,
+   "objetivo": 0.68,
+   "stop": 0.53
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
