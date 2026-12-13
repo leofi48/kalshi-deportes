@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$95.20** · 55 apuestas cerradas · 26 ganadas · 29 perdidas
+**Total: -$97.20** · 56 apuestas cerradas · 26 ganadas · 30 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| nba | DET vs IND | 59¢ | 66¢ | 52¢ | 16 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-13 22:20 UTC | DET vs IND | 59¢ → 50¢ | stop -12% | -$2.00 |
 | 2026-12-13 21:25 UTC | OKC vs TOR | 68¢ → 77¢ | venta +12% | +$1.04 |
 | 2026-12-13 20:30 UTC | BKN vs BOS | 36¢ → 41¢ | venta +12% | +$0.91 |
 | 2026-12-13 17:30 UTC | Darwin Blanch vs Martin Landaluce | 16¢ → 3¢ | stop -12% | -$8.78 |
@@ -41,4 +40,3 @@
 | 2026-12-10 13:35 UTC | Rei Sakamoto vs Pierluigi Basile | 64¢ → 72¢ | venta +12% | +$0.95 |
 | 2026-12-09 20:59 UTC | Joel Josef Schwaerzler vs Martin Landaluce | 20¢ → 17¢ | stop -12% | -$2.51 |
 | 2026-12-09 19:14 UTC | Darwin Blanch vs Federico Cina | 29¢ → 33¢ | venta +12% | +$0.86 |
-| 2026-12-09 16:09 UTC | Rei Sakamoto vs Jan Kumstat | 38¢ → 28¢ | stop -12% | -$3.40 |
