@@ -432,13 +432,13 @@
    "p": 0.7673,
    "kalshi": 0.7673,
    "apertura": 0.5,
-   "ts": "2026-12-13T03:19:12+00:00"
+   "ts": "2026-12-13T03:24:12+00:00"
   },
   "KXATPMATCH-26DEC13LANBLA-BLA": {
    "p": 0.2327,
    "kalshi": 0.2327,
    "apertura": 0.5,
-   "ts": "2026-12-13T03:19:12+00:00"
+   "ts": "2026-12-13T03:24:12+00:00"
   }
  },
  "abiertas": [
@@ -486,35 +486,14 @@
     [
      "2026-12-13T03:19:12+00:00",
      0.77
+    ],
+    [
+     "2026-12-13T03:24:12+00:00",
+     0.76
     ]
    ],
    "bid_minimo": 0.69,
    "bid_maximo": 0.81
-  },
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC12ATLPOR",
-   "ticker": "KXNBAGAME-26DEC12ATLPOR-POR",
-   "nombre": "POR",
-   "rival": "ATL",
-   "marcador_entrada": "10-2, cuarto 1, quedan 9:33",
-   "prob_modelo": 0.7485,
-   "ventaja": 0.0885,
-   "abierta_ts": "2026-12-13T03:14:12+00:00",
-   "comision": 0.24,
-   "contratos": 15,
-   "entrada": 0.66,
-   "objetivo": 0.74,
-   "stop": 0.58,
-   "recorrido": [
-    [
-     "2026-12-13T03:19:12+00:00",
-     0.7
-    ]
-   ],
-   "bid_minimo": 0.7,
-   "bid_maximo": 0.7
   }
  ],
  "cerradas": [
@@ -2095,6 +2074,39 @@
    "cierre_ts": "2026-12-13T02:04:12+00:00",
    "motivo": "venta +12%",
    "ganancia": 1.01
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC12ATLPOR",
+   "ticker": "KXNBAGAME-26DEC12ATLPOR-POR",
+   "nombre": "POR",
+   "rival": "ATL",
+   "marcador_entrada": "10-2, cuarto 1, quedan 9:33",
+   "prob_modelo": 0.7485,
+   "ventaja": 0.0885,
+   "abierta_ts": "2026-12-13T03:14:12+00:00",
+   "comision": 0.24,
+   "contratos": 15,
+   "entrada": 0.66,
+   "objetivo": 0.74,
+   "stop": 0.58,
+   "recorrido": [
+    [
+     "2026-12-13T03:19:12+00:00",
+     0.7
+    ],
+    [
+     "2026-12-13T03:24:12+00:00",
+     0.74
+    ]
+   ],
+   "bid_minimo": 0.7,
+   "bid_maximo": 0.74,
+   "cierre_precio": 0.74,
+   "cierre_ts": "2026-12-13T03:24:12+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 0.96
   }
  ]
 }
