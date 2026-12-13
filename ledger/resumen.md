@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| tenis | Darwin Blanch vs Martin Landaluce | 16¢ | 18¢ | 14¢ | 62 |
 
 ## Últimas cerradas
 
