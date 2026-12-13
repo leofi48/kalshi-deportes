@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | BKN vs BOS | 36¢ | 41¢ | 32¢ | 27 |
 
 ## Últimas cerradas
 
