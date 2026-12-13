@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | DEN vs UTAH | 74¢ | 83¢ | 65¢ | 13 |
+| nba | POR vs ATL | 66¢ | 74¢ | 58¢ | 15 |
 
 ## Últimas cerradas
 

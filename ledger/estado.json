@@ -432,13 +432,13 @@
    "p": 0.7673,
    "kalshi": 0.7673,
    "apertura": 0.5,
-   "ts": "2026-12-13T03:09:11+00:00"
+   "ts": "2026-12-13T03:14:12+00:00"
   },
   "KXATPMATCH-26DEC13LANBLA-BLA": {
    "p": 0.2327,
    "kalshi": 0.2327,
    "apertura": 0.5,
-   "ts": "2026-12-13T03:09:11+00:00"
+   "ts": "2026-12-13T03:14:12+00:00"
   }
  },
  "abiertas": [
@@ -478,10 +478,31 @@
     [
      "2026-12-13T03:09:12+00:00",
      0.69
+    ],
+    [
+     "2026-12-13T03:14:12+00:00",
+     0.72
     ]
    ],
    "bid_minimo": 0.69,
    "bid_maximo": 0.81
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC12ATLPOR",
+   "ticker": "KXNBAGAME-26DEC12ATLPOR-POR",
+   "nombre": "POR",
+   "rival": "ATL",
+   "marcador_entrada": "10-2, cuarto 1, quedan 9:33",
+   "prob_modelo": 0.7485,
+   "ventaja": 0.0885,
+   "abierta_ts": "2026-12-13T03:14:12+00:00",
+   "comision": 0.24,
+   "contratos": 15,
+   "entrada": 0.66,
+   "objetivo": 0.74,
+   "stop": 0.58
   }
  ],
  "cerradas": [
