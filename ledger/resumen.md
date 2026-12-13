@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | WSH vs CHA | 59¢ | 66¢ | 52¢ | 16 |
 
 ## Últimas cerradas
 
