@@ -424,86 +424,60 @@
    "p": 0.5191,
    "kalshi": 0.525,
    "apertura": 0.475,
-   "ts": "2026-12-13T21:20:09+00:00",
+   "ts": "2026-12-13T21:25:09+00:00",
    "casas": 0.5132
   },
   "KXNBAGAME-26DEC13DETIND-IND": {
    "p": 0.4809,
    "kalshi": 0.475,
    "apertura": 0.525,
-   "ts": "2026-12-13T21:20:09+00:00",
+   "ts": "2026-12-13T21:25:09+00:00",
    "casas": 0.4868
   },
   "KXNBAGAME-26DEC13HOUCHI-HOU": {
    "p": 0.7769,
    "kalshi": 0.7772,
    "apertura": 0.785,
-   "ts": "2026-12-13T21:20:09+00:00",
+   "ts": "2026-12-13T21:25:09+00:00",
    "casas": 0.7765
   },
   "KXNBAGAME-26DEC13HOUCHI-CHI": {
    "p": 0.2231,
    "kalshi": 0.2228,
    "apertura": 0.215,
-   "ts": "2026-12-13T21:20:09+00:00",
+   "ts": "2026-12-13T21:25:09+00:00",
    "casas": 0.2235
   },
   "KXNBAGAME-26DEC13LACSAS-LAC": {
-   "p": 0.2889,
-   "kalshi": 0.285,
+   "p": 0.2904,
+   "kalshi": 0.2879,
    "apertura": 0.29,
-   "ts": "2026-12-13T21:20:09+00:00",
+   "ts": "2026-12-13T21:25:09+00:00",
    "casas": 0.2929
   },
   "KXNBAGAME-26DEC13LACSAS-SAS": {
-   "p": 0.7111,
-   "kalshi": 0.715,
+   "p": 0.7096,
+   "kalshi": 0.7121,
    "apertura": 0.71,
-   "ts": "2026-12-13T21:20:09+00:00",
+   "ts": "2026-12-13T21:25:09+00:00",
    "casas": 0.7071
   },
   "KXNBAGAME-26DEC13NOPSAC-NOP": {
    "p": 0.6205,
    "kalshi": 0.625,
    "apertura": 0.615,
-   "ts": "2026-12-13T21:20:09+00:00",
+   "ts": "2026-12-13T21:25:09+00:00",
    "casas": 0.616
   },
   "KXNBAGAME-26DEC13NOPSAC-SAC": {
    "p": 0.3795,
    "kalshi": 0.375,
    "apertura": 0.385,
-   "ts": "2026-12-13T21:20:09+00:00",
+   "ts": "2026-12-13T21:25:09+00:00",
    "casas": 0.384
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC13TOROKC",
-   "ticker": "KXNBAGAME-26DEC13TOROKC-OKC",
-   "nombre": "OKC",
-   "rival": "TOR",
-   "marcador_entrada": "35-30, cuarto 2, quedan 9:03",
-   "prob_modelo": 0.7403,
-   "ventaja": 0.0603,
-   "abierta_ts": "2026-12-13T21:15:10+00:00",
-   "comision": 0.22,
-   "contratos": 14,
-   "entrada": 0.68,
-   "objetivo": 0.77,
-   "stop": 0.6,
-   "recorrido": [
-    [
-     "2026-12-13T21:20:10+00:00",
-     0.68
-    ]
-   ],
-   "bid_minimo": 0.68,
-   "bid_maximo": 0.68
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -2238,6 +2212,39 @@
    "cierre_ts": "2026-12-13T20:30:10+00:00",
    "motivo": "venta +12%",
    "ganancia": 0.91
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC13TOROKC",
+   "ticker": "KXNBAGAME-26DEC13TOROKC-OKC",
+   "nombre": "OKC",
+   "rival": "TOR",
+   "marcador_entrada": "35-30, cuarto 2, quedan 9:03",
+   "prob_modelo": 0.7403,
+   "ventaja": 0.0603,
+   "abierta_ts": "2026-12-13T21:15:10+00:00",
+   "comision": 0.22,
+   "contratos": 14,
+   "entrada": 0.68,
+   "objetivo": 0.77,
+   "stop": 0.6,
+   "recorrido": [
+    [
+     "2026-12-13T21:20:10+00:00",
+     0.68
+    ],
+    [
+     "2026-12-13T21:25:10+00:00",
+     0.81
+    ]
+   ],
+   "bid_minimo": 0.68,
+   "bid_maximo": 0.81,
+   "cierre_precio": 0.77,
+   "cierre_ts": "2026-12-13T21:25:10+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 1.04
   }
  ]
 }
