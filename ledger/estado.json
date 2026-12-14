@@ -351,7 +351,25 @@
    "casas": 0.3695
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC13NOPSAC",
+   "ticker": "KXNBAGAME-26DEC13NOPSAC-NOP",
+   "nombre": "NO",
+   "rival": "SAC",
+   "marcador_entrada": "42-31, cuarto 2, quedan 7:04",
+   "prob_modelo": 0.9026,
+   "ventaja": 0.0826,
+   "abierta_ts": "2026-12-14T02:50:25+00:00",
+   "comision": 0.13,
+   "contratos": 12,
+   "entrada": 0.82,
+   "objetivo": 0.92,
+   "stop": 0.72
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
