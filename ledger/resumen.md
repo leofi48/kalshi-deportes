@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | CHI vs HOU | 31¢ | 35¢ | 27¢ | 32 |
+| nba | LAC vs SA | 28¢ | 32¢ | 25¢ | 35 |
 
 ## Últimas cerradas
 
