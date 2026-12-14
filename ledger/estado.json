@@ -407,47 +407,21 @@
    "casas": 0.7765
   },
   "KXNBAGAME-26DEC13NOPSAC-NOP": {
-   "p": 0.6292,
+   "p": 0.6328,
    "kalshi": 0.635,
    "apertura": 0.615,
-   "ts": "2026-12-14T00:20:25+00:00",
-   "casas": 0.6234
+   "ts": "2026-12-14T00:25:24+00:00",
+   "casas": 0.6305
   },
   "KXNBAGAME-26DEC13NOPSAC-SAC": {
-   "p": 0.3708,
+   "p": 0.3672,
    "kalshi": 0.365,
    "apertura": 0.385,
-   "ts": "2026-12-14T00:20:25+00:00",
-   "casas": 0.3766
+   "ts": "2026-12-14T00:25:24+00:00",
+   "casas": 0.3695
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC13LACSAS",
-   "ticker": "KXNBAGAME-26DEC13LACSAS-LAC",
-   "nombre": "LAC",
-   "rival": "SA",
-   "marcador_entrada": "5-0, cuarto 1, quedan 10:22",
-   "prob_modelo": 0.3502,
-   "ventaja": 0.0702,
-   "abierta_ts": "2026-12-14T00:15:24+00:00",
-   "comision": 0.5,
-   "contratos": 35,
-   "entrada": 0.28,
-   "objetivo": 0.32,
-   "stop": 0.25,
-   "recorrido": [
-    [
-     "2026-12-14T00:20:25+00:00",
-     0.29
-    ]
-   ],
-   "bid_minimo": 0.29,
-   "bid_maximo": 0.29
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -2277,6 +2251,39 @@
    "cierre_ts": "2026-12-14T00:20:25+00:00",
    "motivo": "venta +12%",
    "ganancia": 0.8
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC13LACSAS",
+   "ticker": "KXNBAGAME-26DEC13LACSAS-LAC",
+   "nombre": "LAC",
+   "rival": "SA",
+   "marcador_entrada": "5-0, cuarto 1, quedan 10:22",
+   "prob_modelo": 0.3502,
+   "ventaja": 0.0702,
+   "abierta_ts": "2026-12-14T00:15:24+00:00",
+   "comision": 0.5,
+   "contratos": 35,
+   "entrada": 0.28,
+   "objetivo": 0.32,
+   "stop": 0.25,
+   "recorrido": [
+    [
+     "2026-12-14T00:20:25+00:00",
+     0.29
+    ],
+    [
+     "2026-12-14T00:25:27+00:00",
+     0.42
+    ]
+   ],
+   "bid_minimo": 0.29,
+   "bid_maximo": 0.42,
+   "cierre_precio": 0.32,
+   "cierre_ts": "2026-12-14T00:25:27+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 0.9
   }
  ]
 }
