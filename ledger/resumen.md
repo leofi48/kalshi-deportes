@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | CHI vs HOU | 31¢ | 35¢ | 27¢ | 32 |
 
 ## Últimas cerradas
 
