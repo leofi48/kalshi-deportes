@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$95.50** · 58 apuestas cerradas · 28 ganadas · 30 perdidas
+**Total: -$94.43** · 59 apuestas cerradas · 29 ganadas · 30 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| nba | NO vs SAC | 82¢ | 92¢ | 72¢ | 12 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-14 03:56 UTC | NO vs SAC | 82¢ → 92¢ | venta +12% | +$1.07 |
 | 2026-12-14 00:25 UTC | LAC vs SA | 28¢ → 32¢ | venta +12% | +$0.90 |
 | 2026-12-14 00:20 UTC | CHI vs HOU | 31¢ → 35¢ | venta +12% | +$0.80 |
 | 2026-12-13 22:20 UTC | DET vs IND | 59¢ → 50¢ | stop -12% | -$2.00 |
@@ -41,4 +40,3 @@
 | 2026-12-11 00:26 UTC | NY vs CHA | 74¢ → 60¢ | stop -12% | -$2.22 |
 | 2026-12-11 00:21 UTC | WSH vs IND | 42¢ → 30¢ | stop -12% | -$3.50 |
 | 2026-12-10 15:00 UTC | Moise Kouame vs Jan Kumstat | 23¢ → 8¢ | stop -12% | -$7.22 |
-| 2026-12-10 13:35 UTC | Rei Sakamoto vs Pierluigi Basile | 64¢ → 72¢ | venta +12% | +$0.95 |
