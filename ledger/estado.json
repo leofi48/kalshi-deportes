@@ -376,55 +376,18 @@
    "p": 0.2776,
    "kalshi": 0.2677,
    "apertura": 0.2921,
-   "ts": "2026-12-15T02:16:57+00:00",
+   "ts": "2026-12-15T02:21:57+00:00",
    "casas": 0.2874
   },
   "KXNBAGAME-26DEC14NOPLAL-LAL": {
    "p": 0.7224,
    "kalshi": 0.7323,
    "apertura": 0.7079,
-   "ts": "2026-12-15T02:16:57+00:00",
+   "ts": "2026-12-15T02:21:57+00:00",
    "casas": 0.7126
   }
  },
  "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC14NYKHOU",
-   "ticker": "KXNBAGAME-26DEC14NYKHOU-NYK",
-   "nombre": "NY",
-   "rival": "HOU",
-   "marcador_entrada": "16-11, cuarto 1, quedan 3:54",
-   "prob_modelo": 0.6495,
-   "ventaja": 0.0695,
-   "abierta_ts": "2026-12-15T01:56:45+00:00",
-   "comision": 0.29,
-   "contratos": 17,
-   "entrada": 0.58,
-   "objetivo": 0.65,
-   "stop": 0.51,
-   "recorrido": [
-    [
-     "2026-12-15T02:01:45+00:00",
-     0.56
-    ],
-    [
-     "2026-12-15T02:06:58+00:00",
-     0.6
-    ],
-    [
-     "2026-12-15T02:11:59+00:00",
-     0.52
-    ],
-    [
-     "2026-12-15T02:16:58+00:00",
-     0.63
-    ]
-   ],
-   "bid_minimo": 0.52,
-   "bid_maximo": 0.63
-  },
   {
    "modo": "practica",
    "deporte": "nba",
@@ -440,7 +403,15 @@
    "contratos": 16,
    "entrada": 0.59,
    "objetivo": 0.66,
-   "stop": 0.52
+   "stop": 0.52,
+   "recorrido": [
+    [
+     "2026-12-15T02:21:58+00:00",
+     0.55
+    ]
+   ],
+   "bid_minimo": 0.55,
+   "bid_maximo": 0.55
   },
   {
    "modo": "practica",
@@ -457,7 +428,15 @@
    "contratos": 14,
    "entrada": 0.69,
    "objetivo": 0.78,
-   "stop": 0.61
+   "stop": 0.61,
+   "recorrido": [
+    [
+     "2026-12-15T02:21:58+00:00",
+     0.72
+    ]
+   ],
+   "bid_minimo": 0.72,
+   "bid_maximo": 0.72
   }
  ],
  "cerradas": [
@@ -2654,6 +2633,51 @@
    "cierre_ts": "2026-12-15T01:46:45+00:00",
    "motivo": "stop -12%",
    "ganancia": -2.7
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC14NYKHOU",
+   "ticker": "KXNBAGAME-26DEC14NYKHOU-NYK",
+   "nombre": "NY",
+   "rival": "HOU",
+   "marcador_entrada": "16-11, cuarto 1, quedan 3:54",
+   "prob_modelo": 0.6495,
+   "ventaja": 0.0695,
+   "abierta_ts": "2026-12-15T01:56:45+00:00",
+   "comision": 0.29,
+   "contratos": 17,
+   "entrada": 0.58,
+   "objetivo": 0.65,
+   "stop": 0.51,
+   "recorrido": [
+    [
+     "2026-12-15T02:01:45+00:00",
+     0.56
+    ],
+    [
+     "2026-12-15T02:06:58+00:00",
+     0.6
+    ],
+    [
+     "2026-12-15T02:11:59+00:00",
+     0.52
+    ],
+    [
+     "2026-12-15T02:16:58+00:00",
+     0.63
+    ],
+    [
+     "2026-12-15T02:21:58+00:00",
+     0.65
+    ]
+   ],
+   "bid_minimo": 0.52,
+   "bid_maximo": 0.65,
+   "cierre_precio": 0.65,
+   "cierre_ts": "2026-12-15T02:21:58+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 0.9
   }
  ]
 }
