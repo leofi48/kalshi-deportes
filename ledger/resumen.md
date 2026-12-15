@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | TOR vs CHA | 56¢ | 63¢ | 49¢ | 17 |
+| nba | DET vs BKN | 81¢ | 91¢ | 71¢ | 12 |
 
 ## Últimas cerradas
 
