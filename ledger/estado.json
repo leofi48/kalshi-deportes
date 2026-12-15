@@ -387,7 +387,25 @@
    "casas": 0.7214
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC14NOPLAL",
+   "ticker": "KXNBAGAME-26DEC14NOPLAL-LAL",
+   "nombre": "LAL",
+   "rival": "NO",
+   "marcador_entrada": "14-6, cuarto 1, quedan 8:49",
+   "prob_modelo": 0.8793,
+   "ventaja": 0.0693,
+   "abierta_ts": "2026-12-15T03:16:57+00:00",
+   "comision": 0.13,
+   "contratos": 12,
+   "entrada": 0.81,
+   "objetivo": 0.91,
+   "stop": 0.71
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",

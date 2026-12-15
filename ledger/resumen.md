@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | LAL vs NO | 81¢ | 91¢ | 71¢ | 12 |
 
 ## Últimas cerradas
 
