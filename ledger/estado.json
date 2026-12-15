@@ -373,92 +373,21 @@
    "casas": 0.3556
   },
   "KXNBAGAME-26DEC14NOPLAL-NOP": {
-   "p": 0.2731,
-   "kalshi": 0.2677,
+   "p": 0.2718,
+   "kalshi": 0.265,
    "apertura": 0.2921,
-   "ts": "2026-12-15T02:36:57+00:00",
+   "ts": "2026-12-15T02:41:57+00:00",
    "casas": 0.2786
   },
   "KXNBAGAME-26DEC14NOPLAL-LAL": {
-   "p": 0.7269,
-   "kalshi": 0.7323,
+   "p": 0.7282,
+   "kalshi": 0.735,
    "apertura": 0.7079,
-   "ts": "2026-12-15T02:36:57+00:00",
+   "ts": "2026-12-15T02:41:57+00:00",
    "casas": 0.7214
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC14ATLPHX",
-   "ticker": "KXNBAGAME-26DEC14ATLPHX-PHX",
-   "nombre": "PHX",
-   "rival": "ATL",
-   "marcador_entrada": "13-8, cuarto 1, quedan 7:56",
-   "prob_modelo": 0.6621,
-   "ventaja": 0.0721,
-   "abierta_ts": "2026-12-15T02:16:58+00:00",
-   "comision": 0.28,
-   "contratos": 16,
-   "entrada": 0.59,
-   "objetivo": 0.66,
-   "stop": 0.52,
-   "recorrido": [
-    [
-     "2026-12-15T02:21:58+00:00",
-     0.55
-    ],
-    [
-     "2026-12-15T02:26:59+00:00",
-     0.61
-    ],
-    [
-     "2026-12-15T02:31:58+00:00",
-     0.62
-    ],
-    [
-     "2026-12-15T02:36:58+00:00",
-     0.53
-    ]
-   ],
-   "bid_minimo": 0.53,
-   "bid_maximo": 0.62
-  },
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC14MINUTA",
-   "ticker": "KXNBAGAME-26DEC14MINUTA-MIN",
-   "nombre": "MIN",
-   "rival": "UTAH",
-   "marcador_entrada": "9-5, cuarto 1, quedan 8:23",
-   "prob_modelo": 0.7511,
-   "ventaja": 0.0611,
-   "abierta_ts": "2026-12-15T02:16:58+00:00",
-   "comision": 0.21,
-   "contratos": 14,
-   "entrada": 0.69,
-   "objetivo": 0.78,
-   "stop": 0.61,
-   "recorrido": [
-    [
-     "2026-12-15T02:21:58+00:00",
-     0.72
-    ],
-    [
-     "2026-12-15T02:31:58+00:00",
-     0.74
-    ],
-    [
-     "2026-12-15T02:36:58+00:00",
-     0.77
-    ]
-   ],
-   "bid_minimo": 0.72,
-   "bid_maximo": 0.77
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -2698,6 +2627,92 @@
    "cierre_ts": "2026-12-15T02:21:58+00:00",
    "motivo": "venta +12%",
    "ganancia": 0.9
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC14ATLPHX",
+   "ticker": "KXNBAGAME-26DEC14ATLPHX-PHX",
+   "nombre": "PHX",
+   "rival": "ATL",
+   "marcador_entrada": "13-8, cuarto 1, quedan 7:56",
+   "prob_modelo": 0.6621,
+   "ventaja": 0.0721,
+   "abierta_ts": "2026-12-15T02:16:58+00:00",
+   "comision": 0.28,
+   "contratos": 16,
+   "entrada": 0.59,
+   "objetivo": 0.66,
+   "stop": 0.52,
+   "recorrido": [
+    [
+     "2026-12-15T02:21:58+00:00",
+     0.55
+    ],
+    [
+     "2026-12-15T02:26:59+00:00",
+     0.61
+    ],
+    [
+     "2026-12-15T02:31:58+00:00",
+     0.62
+    ],
+    [
+     "2026-12-15T02:36:58+00:00",
+     0.53
+    ],
+    [
+     "2026-12-15T02:41:58+00:00",
+     0.46
+    ]
+   ],
+   "bid_minimo": 0.46,
+   "bid_maximo": 0.62,
+   "cierre_precio": 0.46,
+   "cierre_ts": "2026-12-15T02:41:58+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -2.64
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC14MINUTA",
+   "ticker": "KXNBAGAME-26DEC14MINUTA-MIN",
+   "nombre": "MIN",
+   "rival": "UTAH",
+   "marcador_entrada": "9-5, cuarto 1, quedan 8:23",
+   "prob_modelo": 0.7511,
+   "ventaja": 0.0611,
+   "abierta_ts": "2026-12-15T02:16:58+00:00",
+   "comision": 0.21,
+   "contratos": 14,
+   "entrada": 0.69,
+   "objetivo": 0.78,
+   "stop": 0.61,
+   "recorrido": [
+    [
+     "2026-12-15T02:21:58+00:00",
+     0.72
+    ],
+    [
+     "2026-12-15T02:31:58+00:00",
+     0.74
+    ],
+    [
+     "2026-12-15T02:36:58+00:00",
+     0.77
+    ],
+    [
+     "2026-12-15T02:41:58+00:00",
+     0.82
+    ]
+   ],
+   "bid_minimo": 0.72,
+   "bid_maximo": 0.82,
+   "cierre_precio": 0.78,
+   "cierre_ts": "2026-12-15T02:41:58+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 1.05
   }
  ]
 }

@@ -1,18 +1,17 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$104.10** · 67 apuestas cerradas · 32 ganadas · 35 perdidas
+**Total: -$105.69** · 69 apuestas cerradas · 33 ganadas · 36 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| nba | PHX vs ATL | 59¢ | 66¢ | 52¢ | 16 |
-| nba | MIN vs UTAH | 69¢ | 78¢ | 61¢ | 14 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-15 02:41 UTC | MIN vs UTAH | 69¢ → 78¢ | venta +12% | +$1.05 |
+| 2026-12-15 02:41 UTC | PHX vs ATL | 59¢ → 46¢ | stop -12% | -$2.64 |
 | 2026-12-15 02:21 UTC | NY vs HOU | 58¢ → 65¢ | venta +12% | +$0.90 |
 | 2026-12-15 01:46 UTC | CHI vs MIA | 40¢ → 32¢ | stop -12% | -$2.70 |
 | 2026-12-15 01:31 UTC | BOS vs WSH | 85¢ → 96¢ | venta +12% | +$1.11 |
@@ -41,5 +40,3 @@
 | 2026-12-11 14:57 UTC | Moise Kouame vs Rei Sakamoto | 25¢ → 22¢ | stop -12% | -$2.22 |
 | 2026-12-11 04:11 UTC | LAL vs UTAH | 82¢ → 71¢ | stop -12% | -$1.63 |
 | 2026-12-11 04:06 UTC | SAC vs MIN | 32¢ → 22¢ | stop -12% | -$3.96 |
-| 2026-12-11 03:51 UTC | GS vs DEN | 58¢ → 44¢ | stop -12% | -$2.97 |
-| 2026-12-11 03:16 UTC | OKC vs PHX | 70¢ → 61¢ | stop -12% | -$1.71 |
