@@ -403,7 +403,15 @@
    "contratos": 12,
    "entrada": 0.81,
    "objetivo": 0.91,
-   "stop": 0.71
+   "stop": 0.71,
+   "recorrido": [
+    [
+     "2026-12-15T03:21:58+00:00",
+     0.75
+    ]
+   ],
+   "bid_minimo": 0.75,
+   "bid_maximo": 0.75
   }
  ],
  "cerradas": [
