@@ -348,46 +348,64 @@
    "p": 0.487,
    "kalshi": 0.485,
    "apertura": 0.4802,
-   "ts": "2026-12-15T01:51:45+00:00",
+   "ts": "2026-12-15T01:56:44+00:00",
    "casas": 0.489
   },
   "KXNBAGAME-26DEC14ATLPHX-PHX": {
    "p": 0.513,
    "kalshi": 0.515,
    "apertura": 0.5198,
-   "ts": "2026-12-15T01:51:45+00:00",
+   "ts": "2026-12-15T01:56:44+00:00",
    "casas": 0.511
   },
   "KXNBAGAME-26DEC14MINUTA-MIN": {
    "p": 0.6497,
    "kalshi": 0.655,
    "apertura": 0.6418,
-   "ts": "2026-12-15T01:51:45+00:00",
+   "ts": "2026-12-15T01:56:44+00:00",
    "casas": 0.6444
   },
   "KXNBAGAME-26DEC14MINUTA-UTA": {
    "p": 0.3503,
    "kalshi": 0.345,
    "apertura": 0.3582,
-   "ts": "2026-12-15T01:51:45+00:00",
+   "ts": "2026-12-15T01:56:44+00:00",
    "casas": 0.3556
   },
   "KXNBAGAME-26DEC14NOPLAL-NOP": {
    "p": 0.2776,
    "kalshi": 0.2677,
    "apertura": 0.2921,
-   "ts": "2026-12-15T01:51:45+00:00",
+   "ts": "2026-12-15T01:56:44+00:00",
    "casas": 0.2874
   },
   "KXNBAGAME-26DEC14NOPLAL-LAL": {
    "p": 0.7224,
    "kalshi": 0.7323,
    "apertura": 0.7079,
-   "ts": "2026-12-15T01:51:45+00:00",
+   "ts": "2026-12-15T01:56:44+00:00",
    "casas": 0.7126
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC14NYKHOU",
+   "ticker": "KXNBAGAME-26DEC14NYKHOU-NYK",
+   "nombre": "NY",
+   "rival": "HOU",
+   "marcador_entrada": "16-11, cuarto 1, quedan 3:54",
+   "prob_modelo": 0.6495,
+   "ventaja": 0.0695,
+   "abierta_ts": "2026-12-15T01:56:45+00:00",
+   "comision": 0.29,
+   "contratos": 17,
+   "entrada": 0.58,
+   "objetivo": 0.65,
+   "stop": 0.51
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
