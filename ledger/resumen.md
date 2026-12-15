@@ -8,6 +8,7 @@
 |---|---|---|---|---|---|
 | nba | DET vs BKN | 81¢ | 91¢ | 71¢ | 12 |
 | nba | BOS vs WSH | 85¢ | 96¢ | 75¢ | 11 |
+| nba | MIL vs DAL | 29¢ | 33¢ | 26¢ | 34 |
 
 ## Últimas cerradas
 
