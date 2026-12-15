@@ -7,6 +7,8 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | NY vs HOU | 58¢ | 65¢ | 51¢ | 17 |
+| nba | PHX vs ATL | 59¢ | 66¢ | 52¢ | 16 |
+| nba | MIN vs UTAH | 69¢ | 78¢ | 61¢ | 14 |
 
 ## Últimas cerradas
 
