@@ -331,59 +331,59 @@
    "casas": 0.7232
   },
   "KXNBAGAME-26DEC14NYKHOU-NYK": {
-   "p": 0.4866,
-   "kalshi": 0.4876,
+   "p": 0.4879,
+   "kalshi": 0.4901,
    "apertura": 0.395,
-   "ts": "2026-12-15T01:21:44+00:00",
+   "ts": "2026-12-15T01:26:45+00:00",
    "casas": 0.4856
   },
   "KXNBAGAME-26DEC14NYKHOU-HOU": {
-   "p": 0.5134,
-   "kalshi": 0.5124,
+   "p": 0.5121,
+   "kalshi": 0.5099,
    "apertura": 0.605,
-   "ts": "2026-12-15T01:21:44+00:00",
+   "ts": "2026-12-15T01:26:45+00:00",
    "casas": 0.5144
   },
   "KXNBAGAME-26DEC14ATLPHX-ATL": {
    "p": 0.481,
    "kalshi": 0.485,
    "apertura": 0.4802,
-   "ts": "2026-12-15T01:21:44+00:00",
+   "ts": "2026-12-15T01:26:45+00:00",
    "casas": 0.477
   },
   "KXNBAGAME-26DEC14ATLPHX-PHX": {
    "p": 0.519,
    "kalshi": 0.515,
    "apertura": 0.5198,
-   "ts": "2026-12-15T01:21:44+00:00",
+   "ts": "2026-12-15T01:26:45+00:00",
    "casas": 0.523
   },
   "KXNBAGAME-26DEC14MINUTA-MIN": {
-   "p": 0.6609,
-   "kalshi": 0.665,
+   "p": 0.6576,
+   "kalshi": 0.6584,
    "apertura": 0.6418,
-   "ts": "2026-12-15T01:21:44+00:00",
+   "ts": "2026-12-15T01:26:45+00:00",
    "casas": 0.6568
   },
   "KXNBAGAME-26DEC14MINUTA-UTA": {
-   "p": 0.3391,
-   "kalshi": 0.335,
+   "p": 0.3424,
+   "kalshi": 0.3416,
    "apertura": 0.3582,
-   "ts": "2026-12-15T01:21:44+00:00",
+   "ts": "2026-12-15T01:26:45+00:00",
    "casas": 0.3432
   },
   "KXNBAGAME-26DEC14NOPLAL-NOP": {
    "p": 0.2776,
    "kalshi": 0.2677,
    "apertura": 0.2921,
-   "ts": "2026-12-15T01:21:44+00:00",
+   "ts": "2026-12-15T01:26:45+00:00",
    "casas": 0.2874
   },
   "KXNBAGAME-26DEC14NOPLAL-LAL": {
    "p": 0.7224,
    "kalshi": 0.7323,
    "apertura": 0.7079,
-   "ts": "2026-12-15T01:21:44+00:00",
+   "ts": "2026-12-15T01:26:45+00:00",
    "casas": 0.7126
   }
  },
@@ -420,64 +420,14 @@
     [
      "2026-12-15T01:21:44+00:00",
      0.87
+    ],
+    [
+     "2026-12-15T01:26:45+00:00",
+     0.92
     ]
    ],
    "bid_minimo": 0.87,
    "bid_maximo": 0.92
-  },
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC14MILDAL",
-   "ticker": "KXNBAGAME-26DEC14MILDAL-MIL",
-   "nombre": "MIL",
-   "rival": "DAL",
-   "marcador_entrada": "5-2, cuarto 1, quedan 11:00",
-   "prob_modelo": 0.3467,
-   "ventaja": 0.0567,
-   "abierta_ts": "2026-12-15T01:11:44+00:00",
-   "comision": 0.5,
-   "contratos": 34,
-   "entrada": 0.29,
-   "objetivo": 0.33,
-   "stop": 0.26,
-   "recorrido": [
-    [
-     "2026-12-15T01:16:45+00:00",
-     0.31
-    ],
-    [
-     "2026-12-15T01:21:44+00:00",
-     0.3
-    ]
-   ],
-   "bid_minimo": 0.3,
-   "bid_maximo": 0.31
-  },
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC14GSWMEM",
-   "ticker": "KXNBAGAME-26DEC14GSWMEM-MEM",
-   "nombre": "MEM",
-   "rival": "GS",
-   "marcador_entrada": "13-7, cuarto 1, quedan 8:31",
-   "prob_modelo": 0.6797,
-   "ventaja": 0.0797,
-   "abierta_ts": "2026-12-15T01:16:45+00:00",
-   "comision": 0.27,
-   "contratos": 16,
-   "entrada": 0.6,
-   "objetivo": 0.68,
-   "stop": 0.53,
-   "recorrido": [
-    [
-     "2026-12-15T01:21:44+00:00",
-     0.62
-    ]
-   ],
-   "bid_minimo": 0.62,
-   "bid_maximo": 0.62
   }
  ],
  "cerradas": [
@@ -2522,6 +2472,76 @@
    "cierre_ts": "2026-12-15T01:21:44+00:00",
    "motivo": "stop -12%",
    "ganancia": -1.63
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC14MILDAL",
+   "ticker": "KXNBAGAME-26DEC14MILDAL-MIL",
+   "nombre": "MIL",
+   "rival": "DAL",
+   "marcador_entrada": "5-2, cuarto 1, quedan 11:00",
+   "prob_modelo": 0.3467,
+   "ventaja": 0.0567,
+   "abierta_ts": "2026-12-15T01:11:44+00:00",
+   "comision": 0.5,
+   "contratos": 34,
+   "entrada": 0.29,
+   "objetivo": 0.33,
+   "stop": 0.26,
+   "recorrido": [
+    [
+     "2026-12-15T01:16:45+00:00",
+     0.31
+    ],
+    [
+     "2026-12-15T01:21:44+00:00",
+     0.3
+    ],
+    [
+     "2026-12-15T01:26:45+00:00",
+     0.37
+    ]
+   ],
+   "bid_minimo": 0.3,
+   "bid_maximo": 0.37,
+   "cierre_precio": 0.33,
+   "cierre_ts": "2026-12-15T01:26:45+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 0.86
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC14GSWMEM",
+   "ticker": "KXNBAGAME-26DEC14GSWMEM-MEM",
+   "nombre": "MEM",
+   "rival": "GS",
+   "marcador_entrada": "13-7, cuarto 1, quedan 8:31",
+   "prob_modelo": 0.6797,
+   "ventaja": 0.0797,
+   "abierta_ts": "2026-12-15T01:16:45+00:00",
+   "comision": 0.27,
+   "contratos": 16,
+   "entrada": 0.6,
+   "objetivo": 0.68,
+   "stop": 0.53,
+   "recorrido": [
+    [
+     "2026-12-15T01:21:44+00:00",
+     0.62
+    ],
+    [
+     "2026-12-15T01:26:45+00:00",
+     0.45
+    ]
+   ],
+   "bid_minimo": 0.45,
+   "bid_maximo": 0.62,
+   "cierre_precio": 0.45,
+   "cierre_ts": "2026-12-15T01:26:45+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -2.95
   }
  ]
 }
