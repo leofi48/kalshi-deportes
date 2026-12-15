@@ -1,19 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC11SASBOS-SAS": {
-   "p": 0.584,
-   "kalshi": 0.585,
-   "apertura": 0.5373,
-   "ts": "2026-12-12T01:12:55+00:00",
-   "casas": 0.583
-  },
-  "KXNBAGAME-26DEC11SASBOS-BOS": {
-   "p": 0.416,
-   "kalshi": 0.415,
-   "apertura": 0.4627,
-   "ts": "2026-12-12T01:12:55+00:00",
-   "casas": 0.417
-  },
   "KXATPMATCH-26DEC12LANSAK-LAN": {
    "p": 0.72,
    "kalshi": 0.72,
@@ -345,59 +331,59 @@
    "casas": 0.7232
   },
   "KXNBAGAME-26DEC14NYKHOU-NYK": {
-   "p": 0.4891,
+   "p": 0.489,
    "kalshi": 0.4925,
    "apertura": 0.395,
-   "ts": "2026-12-15T01:11:44+00:00",
+   "ts": "2026-12-15T01:16:44+00:00",
    "casas": 0.4856
   },
   "KXNBAGAME-26DEC14NYKHOU-HOU": {
-   "p": 0.5109,
+   "p": 0.511,
    "kalshi": 0.5075,
    "apertura": 0.605,
-   "ts": "2026-12-15T01:11:44+00:00",
+   "ts": "2026-12-15T01:16:44+00:00",
    "casas": 0.5144
   },
   "KXNBAGAME-26DEC14ATLPHX-ATL": {
    "p": 0.481,
    "kalshi": 0.485,
    "apertura": 0.4802,
-   "ts": "2026-12-15T01:11:44+00:00",
+   "ts": "2026-12-15T01:16:44+00:00",
    "casas": 0.477
   },
   "KXNBAGAME-26DEC14ATLPHX-PHX": {
    "p": 0.519,
    "kalshi": 0.515,
    "apertura": 0.5198,
-   "ts": "2026-12-15T01:11:44+00:00",
+   "ts": "2026-12-15T01:16:44+00:00",
    "casas": 0.523
   },
   "KXNBAGAME-26DEC14MINUTA-MIN": {
-   "p": 0.6696,
-   "kalshi": 0.675,
+   "p": 0.6617,
+   "kalshi": 0.6667,
    "apertura": 0.6418,
-   "ts": "2026-12-15T01:11:44+00:00",
-   "casas": 0.6641
+   "ts": "2026-12-15T01:16:44+00:00",
+   "casas": 0.6568
   },
   "KXNBAGAME-26DEC14MINUTA-UTA": {
-   "p": 0.3304,
-   "kalshi": 0.325,
+   "p": 0.3383,
+   "kalshi": 0.3333,
    "apertura": 0.3582,
-   "ts": "2026-12-15T01:11:44+00:00",
-   "casas": 0.3359
+   "ts": "2026-12-15T01:16:44+00:00",
+   "casas": 0.3432
   },
   "KXNBAGAME-26DEC14NOPLAL-NOP": {
    "p": 0.2776,
    "kalshi": 0.2677,
    "apertura": 0.2921,
-   "ts": "2026-12-15T01:11:44+00:00",
+   "ts": "2026-12-15T01:16:44+00:00",
    "casas": 0.2874
   },
   "KXNBAGAME-26DEC14NOPLAL-LAL": {
    "p": 0.7224,
    "kalshi": 0.7323,
    "apertura": 0.7079,
-   "ts": "2026-12-15T01:11:44+00:00",
+   "ts": "2026-12-15T01:16:44+00:00",
    "casas": 0.7126
   }
  },
@@ -438,6 +424,10 @@
     [
      "2026-12-15T01:11:44+00:00",
      0.72
+    ],
+    [
+     "2026-12-15T01:16:45+00:00",
+     0.73
     ]
    ],
    "bid_minimo": 0.72,
@@ -467,10 +457,14 @@
     [
      "2026-12-15T01:06:45+00:00",
      0.91
+    ],
+    [
+     "2026-12-15T01:16:45+00:00",
+     0.92
     ]
    ],
    "bid_minimo": 0.87,
-   "bid_maximo": 0.91
+   "bid_maximo": 0.92
   },
   {
    "modo": "practica",
@@ -487,7 +481,32 @@
    "contratos": 34,
    "entrada": 0.29,
    "objetivo": 0.33,
-   "stop": 0.26
+   "stop": 0.26,
+   "recorrido": [
+    [
+     "2026-12-15T01:16:45+00:00",
+     0.31
+    ]
+   ],
+   "bid_minimo": 0.31,
+   "bid_maximo": 0.31
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC14GSWMEM",
+   "ticker": "KXNBAGAME-26DEC14GSWMEM-MEM",
+   "nombre": "MEM",
+   "rival": "GS",
+   "marcador_entrada": "13-7, cuarto 1, quedan 8:31",
+   "prob_modelo": 0.6797,
+   "ventaja": 0.0797,
+   "abierta_ts": "2026-12-15T01:16:45+00:00",
+   "comision": 0.27,
+   "contratos": 16,
+   "entrada": 0.6,
+   "objetivo": 0.68,
+   "stop": 0.53
   }
  ],
  "cerradas": [
