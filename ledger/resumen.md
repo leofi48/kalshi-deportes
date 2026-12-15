@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$105.69** · 69 apuestas cerradas · 33 ganadas · 36 perdidas
+**Total: -$107.81** · 70 apuestas cerradas · 33 ganadas · 37 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| nba | LAL vs NO | 81¢ | 91¢ | 71¢ | 12 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-15 03:31 UTC | LAL vs NO | 81¢ → 66¢ | stop -12% | -$2.12 |
 | 2026-12-15 02:41 UTC | MIN vs UTAH | 69¢ → 78¢ | venta +12% | +$1.05 |
 | 2026-12-15 02:41 UTC | PHX vs ATL | 59¢ → 46¢ | stop -12% | -$2.64 |
 | 2026-12-15 02:21 UTC | NY vs HOU | 58¢ → 65¢ | venta +12% | +$0.90 |
@@ -41,4 +40,3 @@
 | 2026-12-11 19:17 UTC | Martin Landaluce vs Federico Cina | 73¢ → 82¢ | venta +12% | +$0.99 |
 | 2026-12-11 14:57 UTC | Moise Kouame vs Rei Sakamoto | 25¢ → 22¢ | stop -12% | -$2.22 |
 | 2026-12-11 04:11 UTC | LAL vs UTAH | 82¢ → 71¢ | stop -12% | -$1.63 |
-| 2026-12-11 04:06 UTC | SAC vs MIN | 32¢ → 22¢ | stop -12% | -$3.96 |
