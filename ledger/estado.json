@@ -348,72 +348,46 @@
    "p": 0.481,
    "kalshi": 0.485,
    "apertura": 0.4802,
-   "ts": "2026-12-15T01:41:44+00:00",
+   "ts": "2026-12-15T01:46:44+00:00",
    "casas": 0.477
   },
   "KXNBAGAME-26DEC14ATLPHX-PHX": {
    "p": 0.519,
    "kalshi": 0.515,
    "apertura": 0.5198,
-   "ts": "2026-12-15T01:41:44+00:00",
+   "ts": "2026-12-15T01:46:44+00:00",
    "casas": 0.523
   },
   "KXNBAGAME-26DEC14MINUTA-MIN": {
-   "p": 0.6548,
+   "p": 0.6497,
    "kalshi": 0.655,
    "apertura": 0.6418,
-   "ts": "2026-12-15T01:41:44+00:00",
-   "casas": 0.6545
+   "ts": "2026-12-15T01:46:44+00:00",
+   "casas": 0.6444
   },
   "KXNBAGAME-26DEC14MINUTA-UTA": {
-   "p": 0.3452,
+   "p": 0.3503,
    "kalshi": 0.345,
    "apertura": 0.3582,
-   "ts": "2026-12-15T01:41:44+00:00",
-   "casas": 0.3455
+   "ts": "2026-12-15T01:46:44+00:00",
+   "casas": 0.3556
   },
   "KXNBAGAME-26DEC14NOPLAL-NOP": {
    "p": 0.2776,
    "kalshi": 0.2677,
    "apertura": 0.2921,
-   "ts": "2026-12-15T01:41:44+00:00",
+   "ts": "2026-12-15T01:46:44+00:00",
    "casas": 0.2874
   },
   "KXNBAGAME-26DEC14NOPLAL-LAL": {
    "p": 0.7224,
    "kalshi": 0.7323,
    "apertura": 0.7079,
-   "ts": "2026-12-15T01:41:44+00:00",
+   "ts": "2026-12-15T01:46:44+00:00",
    "casas": 0.7126
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC14MIACHI",
-   "ticker": "KXNBAGAME-26DEC14MIACHI-CHI",
-   "nombre": "CHI",
-   "rival": "MIA",
-   "marcador_entrada": "26-19, cuarto 1, quedan 3:05",
-   "prob_modelo": 0.487,
-   "ventaja": 0.087,
-   "abierta_ts": "2026-12-15T01:31:45+00:00",
-   "comision": 0.41,
-   "contratos": 24,
-   "entrada": 0.4,
-   "objetivo": 0.45,
-   "stop": 0.35,
-   "recorrido": [
-    [
-     "2026-12-15T01:36:45+00:00",
-     0.4
-    ]
-   ],
-   "bid_minimo": 0.4,
-   "bid_maximo": 0.4
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -2575,6 +2549,39 @@
    "cierre_ts": "2026-12-15T01:31:45+00:00",
    "motivo": "venta +12%",
    "ganancia": 1.11
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC14MIACHI",
+   "ticker": "KXNBAGAME-26DEC14MIACHI-CHI",
+   "nombre": "CHI",
+   "rival": "MIA",
+   "marcador_entrada": "26-19, cuarto 1, quedan 3:05",
+   "prob_modelo": 0.487,
+   "ventaja": 0.087,
+   "abierta_ts": "2026-12-15T01:31:45+00:00",
+   "comision": 0.41,
+   "contratos": 24,
+   "entrada": 0.4,
+   "objetivo": 0.45,
+   "stop": 0.35,
+   "recorrido": [
+    [
+     "2026-12-15T01:36:45+00:00",
+     0.4
+    ],
+    [
+     "2026-12-15T01:46:45+00:00",
+     0.32
+    ]
+   ],
+   "bid_minimo": 0.32,
+   "bid_maximo": 0.4,
+   "cierre_precio": 0.32,
+   "cierre_ts": "2026-12-15T01:46:45+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -2.7
   }
  ]
 }
