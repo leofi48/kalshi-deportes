@@ -1,19 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC12ATLPOR-ATL": {
-   "p": 0.4749,
-   "kalshi": 0.475,
-   "apertura": 0.4802,
-   "ts": "2026-12-13T03:09:11+00:00",
-   "casas": 0.4748
-  },
-  "KXNBAGAME-26DEC12ATLPOR-POR": {
-   "p": 0.5251,
-   "kalshi": 0.525,
-   "apertura": 0.5198,
-   "ts": "2026-12-13T03:09:11+00:00",
-   "casas": 0.5252
-  },
   "KXATPMATCH-26DEC13LANBLA-LAN": {
    "p": 0.755,
    "kalshi": 0.755,
@@ -282,14 +268,14 @@
    "p": 0.5592,
    "kalshi": 0.555,
    "apertura": 0.545,
-   "ts": "2026-12-16T03:08:02+00:00",
+   "ts": "2026-12-16T03:13:03+00:00",
    "casas": 0.5635
   },
   "KXNBAGAME-26DEC15DENPOR-POR": {
    "p": 0.4408,
    "kalshi": 0.445,
    "apertura": 0.455,
-   "ts": "2026-12-16T03:08:02+00:00",
+   "ts": "2026-12-16T03:13:03+00:00",
    "casas": 0.4365
   }
  },
