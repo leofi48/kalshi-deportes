@@ -1,19 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC12CHAWAS-CHA": {
-   "p": 0.5299,
-   "kalshi": 0.5274,
-   "apertura": 0.4975,
-   "ts": "2026-12-13T00:09:12+00:00",
-   "casas": 0.5325
-  },
-  "KXNBAGAME-26DEC12CHAWAS-WAS": {
-   "p": 0.4701,
-   "kalshi": 0.4726,
-   "apertura": 0.5025,
-   "ts": "2026-12-13T00:09:12+00:00",
-   "casas": 0.4675
-  },
   "KXNBAGAME-26DEC12ORLPHI-ORL": {
    "p": 0.4689,
    "kalshi": 0.4703,
@@ -349,31 +335,31 @@
    "casas": 0.7214
   },
   "KXNBAGAME-26DEC15SASCLE-SAS": {
-   "p": 0.6314,
-   "kalshi": 0.635,
+   "p": 0.6274,
+   "kalshi": 0.6269,
    "apertura": 0.645,
-   "ts": "2026-12-16T00:07:49+00:00",
+   "ts": "2026-12-16T00:12:49+00:00",
    "casas": 0.6279
   },
   "KXNBAGAME-26DEC15SASCLE-CLE": {
-   "p": 0.3686,
-   "kalshi": 0.365,
+   "p": 0.3726,
+   "kalshi": 0.3731,
    "apertura": 0.355,
-   "ts": "2026-12-16T00:07:49+00:00",
+   "ts": "2026-12-16T00:12:49+00:00",
    "casas": 0.3721
   },
   "KXNBAGAME-26DEC15DENPOR-DEN": {
    "p": 0.5429,
    "kalshi": 0.545,
    "apertura": 0.545,
-   "ts": "2026-12-16T00:07:49+00:00",
+   "ts": "2026-12-16T00:12:49+00:00",
    "casas": 0.5407
   },
   "KXNBAGAME-26DEC15DENPOR-POR": {
    "p": 0.4571,
    "kalshi": 0.455,
    "apertura": 0.455,
-   "ts": "2026-12-16T00:07:49+00:00",
+   "ts": "2026-12-16T00:12:49+00:00",
    "casas": 0.4593
   }
  },
