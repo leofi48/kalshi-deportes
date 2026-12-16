@@ -1,19 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC12NYKMIA-NYK": {
-   "p": 0.4815,
-   "kalshi": 0.485,
-   "apertura": 0.455,
-   "ts": "2026-12-13T01:39:11+00:00",
-   "casas": 0.478
-  },
-  "KXNBAGAME-26DEC12NYKMIA-MIA": {
-   "p": 0.5185,
-   "kalshi": 0.515,
-   "apertura": 0.545,
-   "ts": "2026-12-13T01:39:11+00:00",
-   "casas": 0.522
-  },
   "KXNBAGAME-26DEC12MINPHX-MIN": {
    "p": 0.5028,
    "kalshi": 0.5,
@@ -324,36 +310,18 @@
    "p": 0.5592,
    "kalshi": 0.555,
    "apertura": 0.545,
-   "ts": "2026-12-16T01:38:03+00:00",
+   "ts": "2026-12-16T01:43:02+00:00",
    "casas": 0.5635
   },
   "KXNBAGAME-26DEC15DENPOR-POR": {
    "p": 0.4408,
    "kalshi": 0.445,
    "apertura": 0.455,
-   "ts": "2026-12-16T01:38:03+00:00",
+   "ts": "2026-12-16T01:43:02+00:00",
    "casas": 0.4365
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC15SASCLE",
-   "ticker": "KXNBAGAME-26DEC15SASCLE-SAS",
-   "nombre": "SA",
-   "rival": "CLE",
-   "marcador_entrada": "33-27, cuarto 1, quedan 1:19",
-   "prob_modelo": 0.7585,
-   "ventaja": 0.0785,
-   "abierta_ts": "2026-12-16T01:38:03+00:00",
-   "comision": 0.22,
-   "contratos": 14,
-   "entrada": 0.68,
-   "objetivo": 0.77,
-   "stop": 0.6
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -2716,6 +2684,35 @@
    "cierre_ts": "2026-12-15T03:31:58+00:00",
    "motivo": "stop -12%",
    "ganancia": -2.12
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC15SASCLE",
+   "ticker": "KXNBAGAME-26DEC15SASCLE-SAS",
+   "nombre": "SA",
+   "rival": "CLE",
+   "marcador_entrada": "33-27, cuarto 1, quedan 1:19",
+   "prob_modelo": 0.7585,
+   "ventaja": 0.0785,
+   "abierta_ts": "2026-12-16T01:38:03+00:00",
+   "comision": 0.22,
+   "contratos": 14,
+   "entrada": 0.68,
+   "objetivo": 0.77,
+   "stop": 0.6,
+   "recorrido": [
+    [
+     "2026-12-16T01:43:03+00:00",
+     0.57
+    ]
+   ],
+   "bid_minimo": 0.57,
+   "bid_maximo": 0.57,
+   "cierre_precio": 0.57,
+   "cierre_ts": "2026-12-16T01:43:03+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -2.01
   }
  ]
 }
