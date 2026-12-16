@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | SA vs CLE | 68¢ | 77¢ | 60¢ | 14 |
 
 ## Últimas cerradas
 
