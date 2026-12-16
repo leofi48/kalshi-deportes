@@ -279,33 +279,7 @@
    "casas": 0.4663
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC15DENPOR",
-   "ticker": "KXNBAGAME-26DEC15DENPOR-POR",
-   "nombre": "POR",
-   "rival": "DEN",
-   "marcador_entrada": "9-6, cuarto 1, quedan 7:19",
-   "prob_modelo": 0.5605,
-   "ventaja": 0.0805,
-   "abierta_ts": "2026-12-16T04:23:03+00:00",
-   "comision": 0.35,
-   "contratos": 20,
-   "entrada": 0.48,
-   "objetivo": 0.54,
-   "stop": 0.42,
-   "recorrido": [
-    [
-     "2026-12-16T04:28:02+00:00",
-     0.49
-    ]
-   ],
-   "bid_minimo": 0.49,
-   "bid_maximo": 0.49
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -2697,6 +2671,39 @@
    "cierre_ts": "2026-12-16T01:43:03+00:00",
    "motivo": "stop -12%",
    "ganancia": -2.01
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC15DENPOR",
+   "ticker": "KXNBAGAME-26DEC15DENPOR-POR",
+   "nombre": "POR",
+   "rival": "DEN",
+   "marcador_entrada": "9-6, cuarto 1, quedan 7:19",
+   "prob_modelo": 0.5605,
+   "ventaja": 0.0805,
+   "abierta_ts": "2026-12-16T04:23:03+00:00",
+   "comision": 0.35,
+   "contratos": 20,
+   "entrada": 0.48,
+   "objetivo": 0.54,
+   "stop": 0.42,
+   "recorrido": [
+    [
+     "2026-12-16T04:28:02+00:00",
+     0.49
+    ],
+    [
+     "2026-12-16T04:33:02+00:00",
+     0.57
+    ]
+   ],
+   "bid_minimo": 0.49,
+   "bid_maximo": 0.57,
+   "cierre_precio": 0.54,
+   "cierre_ts": "2026-12-16T04:33:02+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 0.85
   }
  ]
 }
