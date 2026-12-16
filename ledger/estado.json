@@ -279,7 +279,25 @@
    "casas": 0.4663
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC15DENPOR",
+   "ticker": "KXNBAGAME-26DEC15DENPOR-POR",
+   "nombre": "POR",
+   "rival": "DEN",
+   "marcador_entrada": "9-6, cuarto 1, quedan 7:19",
+   "prob_modelo": 0.5605,
+   "ventaja": 0.0805,
+   "abierta_ts": "2026-12-16T04:23:03+00:00",
+   "comision": 0.35,
+   "contratos": 20,
+   "entrada": 0.48,
+   "objetivo": 0.54,
+   "stop": 0.42
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
