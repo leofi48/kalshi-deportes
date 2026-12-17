@@ -1,18 +1,20 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$110.82** · 73 apuestas cerradas · 34 ganadas · 39 perdidas
+**Total: -$112.65** · 74 apuestas cerradas · 34 ganadas · 40 perdidas
 
 ## Abiertas
 
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
-| nba | CHA vs LAC | 73¢ | 82¢ | 64¢ | 13 |
 | nba | IND vs GS | 78¢ | 88¢ | 69¢ | 12 |
+| nba | CLE vs ORL | 72¢ | 81¢ | 63¢ | 13 |
+| nba | DAL vs BKN | 69¢ | 78¢ | 61¢ | 14 |
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-17 00:44 UTC | CHA vs LAC | 73¢ → 62¢ | stop -12% | -$1.83 |
 | 2026-12-17 00:39 UTC | DET vs PHX | 71¢ → 61¢ | stop -12% | -$1.85 |
 | 2026-12-16 04:33 UTC | POR vs DEN | 48¢ → 54¢ | venta +12% | +$0.85 |
 | 2026-12-16 01:43 UTC | SA vs CLE | 68¢ → 57¢ | stop -12% | -$2.01 |
@@ -42,4 +44,3 @@
 | 2026-12-12 21:13 UTC | Jan Kumstat vs Darwin Blanch | 57¢ → 30¢ | stop -12% | -$5.14 |
 | 2026-12-12 18:23 UTC | Rei Sakamoto vs Martin Landaluce | 18¢ → 13¢ | stop -12% | -$3.76 |
 | 2026-12-12 01:48 UTC | BOS vs SA | 52¢ → 59¢ | venta +12% | +$0.99 |
-| 2026-12-11 20:42 UTC | Joel Josef Schwaerzler vs Darwin Blanch | 19¢ → 10¢ | stop -12% | -$5.58 |
