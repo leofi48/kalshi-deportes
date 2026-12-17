@@ -1,12 +1,11 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$108.97** · 72 apuestas cerradas · 34 ganadas · 38 perdidas
+**Total: -$110.82** · 73 apuestas cerradas · 34 ganadas · 39 perdidas
 
 ## Abiertas
 
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
-| nba | DET vs PHX | 71¢ | 80¢ | 62¢ | 14 |
 | nba | CHA vs LAC | 73¢ | 82¢ | 64¢ | 13 |
 | nba | IND vs GS | 78¢ | 88¢ | 69¢ | 12 |
 
@@ -14,6 +13,7 @@
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-17 00:39 UTC | DET vs PHX | 71¢ → 61¢ | stop -12% | -$1.85 |
 | 2026-12-16 04:33 UTC | POR vs DEN | 48¢ → 54¢ | venta +12% | +$0.85 |
 | 2026-12-16 01:43 UTC | SA vs CLE | 68¢ → 57¢ | stop -12% | -$2.01 |
 | 2026-12-15 03:31 UTC | LAL vs NO | 81¢ → 66¢ | stop -12% | -$2.12 |
@@ -43,4 +43,3 @@
 | 2026-12-12 18:23 UTC | Rei Sakamoto vs Martin Landaluce | 18¢ → 13¢ | stop -12% | -$3.76 |
 | 2026-12-12 01:48 UTC | BOS vs SA | 52¢ → 59¢ | venta +12% | +$0.99 |
 | 2026-12-11 20:42 UTC | Joel Josef Schwaerzler vs Darwin Blanch | 19¢ → 10¢ | stop -12% | -$5.58 |
-| 2026-12-11 19:17 UTC | Martin Landaluce vs Federico Cina | 73¢ → 82¢ | venta +12% | +$0.99 |
