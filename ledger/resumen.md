@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | BOS vs WSH | 83¢ | 93¢ | 73¢ | 12 |
+| nba | NY vs NO | 76¢ | 86¢ | 67¢ | 13 |
 
 ## Últimas cerradas
 
