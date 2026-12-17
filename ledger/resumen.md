@@ -7,6 +7,8 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | DET vs PHX | 71¢ | 80¢ | 62¢ | 14 |
+| nba | CHA vs LAC | 73¢ | 82¢ | 64¢ | 13 |
+| nba | IND vs GS | 78¢ | 88¢ | 69¢ | 12 |
 
 ## Últimas cerradas
 
