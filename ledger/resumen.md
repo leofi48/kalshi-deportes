@@ -7,6 +7,8 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | BOS vs WSH | 83¢ | 93¢ | 73¢ | 12 |
+| nba | TOR vs SA | 53¢ | 60¢ | 47¢ | 18 |
+| nba | MEM vs MIA | 57¢ | 64¢ | 50¢ | 17 |
 
 ## Últimas cerradas
 

@@ -351,31 +351,31 @@
    "casas": 0.5
   },
   "KXNBAGAME-26DEC16MILHOU-MIL": {
-   "p": 0.1183,
+   "p": 0.1206,
    "kalshi": 0.115,
    "apertura": 0.115,
-   "ts": "2026-12-17T01:09:04+00:00",
-   "casas": 0.1217
+   "ts": "2026-12-17T01:14:05+00:00",
+   "casas": 0.1262
   },
   "KXNBAGAME-26DEC16MILHOU-HOU": {
-   "p": 0.8817,
+   "p": 0.8794,
    "kalshi": 0.885,
    "apertura": 0.885,
-   "ts": "2026-12-17T01:09:04+00:00",
-   "casas": 0.8783
+   "ts": "2026-12-17T01:14:05+00:00",
+   "casas": 0.8738
   },
   "KXNBAGAME-26DEC16LALMIN-LAL": {
    "p": 0.5047,
    "kalshi": 0.505,
    "apertura": 0.415,
-   "ts": "2026-12-17T01:09:04+00:00",
+   "ts": "2026-12-17T01:14:05+00:00",
    "casas": 0.5044
   },
   "KXNBAGAME-26DEC16LALMIN-MIN": {
    "p": 0.4953,
    "kalshi": 0.495,
    "apertura": 0.585,
-   "ts": "2026-12-17T01:09:04+00:00",
+   "ts": "2026-12-17T01:14:05+00:00",
    "casas": 0.4956
   }
  },
@@ -404,10 +404,48 @@
     [
      "2026-12-17T01:09:05+00:00",
      0.86
+    ],
+    [
+     "2026-12-17T01:14:05+00:00",
+     0.82
     ]
    ],
-   "bid_minimo": 0.86,
+   "bid_minimo": 0.82,
    "bid_maximo": 0.88
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC16SASTOR",
+   "ticker": "KXNBAGAME-26DEC16SASTOR-TOR",
+   "nombre": "TOR",
+   "rival": "SA",
+   "marcador_entrada": "28-23, cuarto 2, quedan 11:35",
+   "prob_modelo": 0.612,
+   "ventaja": 0.082,
+   "abierta_ts": "2026-12-17T01:14:05+00:00",
+   "comision": 0.32,
+   "contratos": 18,
+   "entrada": 0.53,
+   "objetivo": 0.6,
+   "stop": 0.47
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC16MIAMEM",
+   "ticker": "KXNBAGAME-26DEC16MIAMEM-MEM",
+   "nombre": "MEM",
+   "rival": "MIA",
+   "marcador_entrada": "6-0, cuarto 1, quedan 9:57",
+   "prob_modelo": 0.6408,
+   "ventaja": 0.0708,
+   "abierta_ts": "2026-12-17T01:14:05+00:00",
+   "comision": 0.3,
+   "contratos": 17,
+   "entrada": 0.57,
+   "objetivo": 0.64,
+   "stop": 0.5
   }
  ],
  "cerradas": [
