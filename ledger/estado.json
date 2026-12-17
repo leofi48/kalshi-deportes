@@ -354,28 +354,28 @@
    "p": 0.1156,
    "kalshi": 0.105,
    "apertura": 0.115,
-   "ts": "2026-12-17T01:34:04+00:00",
+   "ts": "2026-12-17T01:39:04+00:00",
    "casas": 0.1262
   },
   "KXNBAGAME-26DEC16MILHOU-HOU": {
    "p": 0.8844,
    "kalshi": 0.895,
    "apertura": 0.885,
-   "ts": "2026-12-17T01:34:04+00:00",
+   "ts": "2026-12-17T01:39:04+00:00",
    "casas": 0.8738
   },
   "KXNBAGAME-26DEC16LALMIN-LAL": {
    "p": 0.5047,
    "kalshi": 0.505,
    "apertura": 0.415,
-   "ts": "2026-12-17T01:34:04+00:00",
+   "ts": "2026-12-17T01:39:04+00:00",
    "casas": 0.5044
   },
   "KXNBAGAME-26DEC16LALMIN-MIN": {
    "p": 0.4953,
    "kalshi": 0.495,
    "apertura": 0.585,
-   "ts": "2026-12-17T01:34:04+00:00",
+   "ts": "2026-12-17T01:39:04+00:00",
    "casas": 0.4956
   }
  },
@@ -445,10 +445,48 @@
     [
      "2026-12-17T01:34:05+00:00",
      0.85
+    ],
+    [
+     "2026-12-17T01:39:05+00:00",
+     0.84
     ]
    ],
    "bid_minimo": 0.82,
    "bid_maximo": 0.85
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC16UTACHI",
+   "ticker": "KXNBAGAME-26DEC16UTACHI-CHI",
+   "nombre": "CHI",
+   "rival": "UTAH",
+   "marcador_entrada": "37-28, cuarto 1, quedan 6.3",
+   "prob_modelo": 0.7838,
+   "ventaja": 0.0938,
+   "abierta_ts": "2026-12-17T01:39:05+00:00",
+   "comision": 0.21,
+   "contratos": 14,
+   "entrada": 0.69,
+   "objetivo": 0.78,
+   "stop": 0.61
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC16SACOKC",
+   "ticker": "KXNBAGAME-26DEC16SACOKC-SAC",
+   "nombre": "SAC",
+   "rival": "OKC",
+   "marcador_entrada": "30-26, cuarto 2, quedan 10:53",
+   "prob_modelo": 0.291,
+   "ventaja": 0.061,
+   "abierta_ts": "2026-12-17T01:39:05+00:00",
+   "comision": 0.54,
+   "contratos": 43,
+   "entrada": 0.23,
+   "objetivo": 0.26,
+   "stop": 0.2
   }
  ],
  "cerradas": [

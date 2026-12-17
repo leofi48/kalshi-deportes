@@ -8,6 +8,8 @@
 |---|---|---|---|---|---|
 | nba | BOS vs WSH | 83¢ | 93¢ | 73¢ | 12 |
 | nba | NY vs NO | 76¢ | 86¢ | 67¢ | 13 |
+| nba | CHI vs UTAH | 69¢ | 78¢ | 61¢ | 14 |
+| nba | SAC vs OKC | 23¢ | 26¢ | 20¢ | 43 |
 
 ## Últimas cerradas
 
