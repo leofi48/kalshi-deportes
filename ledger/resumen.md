@@ -1,18 +1,18 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$111.67** · 75 apuestas cerradas · 35 ganadas · 40 perdidas
+**Total: -$110.62** · 76 apuestas cerradas · 36 ganadas · 40 perdidas
 
 ## Abiertas
 
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | IND vs GS | 78¢ | 88¢ | 69¢ | 12 |
-| nba | DAL vs BKN | 69¢ | 78¢ | 61¢ | 14 |
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-17 00:54 UTC | DAL vs BKN | 69¢ → 78¢ | venta +12% | +$1.05 |
 | 2026-12-17 00:49 UTC | CLE vs ORL | 72¢ → 81¢ | venta +12% | +$0.98 |
 | 2026-12-17 00:44 UTC | CHA vs LAC | 73¢ → 62¢ | stop -12% | -$1.83 |
 | 2026-12-17 00:39 UTC | DET vs PHX | 71¢ → 61¢ | stop -12% | -$1.85 |
@@ -42,4 +42,3 @@
 | 2026-12-13 01:29 UTC | CLE vs GS | 68¢ → 59¢ | stop -12% | -$1.72 |
 | 2026-12-13 00:29 UTC | WSH vs CHA | 59¢ → 66¢ | venta +12% | +$0.84 |
 | 2026-12-12 21:13 UTC | Jan Kumstat vs Darwin Blanch | 57¢ → 30¢ | stop -12% | -$5.14 |
-| 2026-12-12 18:23 UTC | Rei Sakamoto vs Martin Landaluce | 18¢ → 13¢ | stop -12% | -$3.76 |
