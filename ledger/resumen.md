@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$117.30** · 82 apuestas cerradas · 39 ganadas · 43 perdidas
+**Total: -$119.65** · 83 apuestas cerradas · 39 ganadas · 44 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| nba | BOS vs WSH | 83¢ | 93¢ | 73¢ | 12 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-17 02:09 UTC | BOS vs WSH | 83¢ → 66¢ | stop -12% | -$2.35 |
 | 2026-12-17 02:04 UTC | NY vs NO | 76¢ → 86¢ | venta +12% | +$1.13 |
 | 2026-12-17 01:59 UTC | CHI vs UTAH | 69¢ → 78¢ | venta +12% | +$1.05 |
 | 2026-12-17 01:44 UTC | SAC vs OKC | 23¢ → 18¢ | stop -12% | -$3.14 |
@@ -41,4 +40,3 @@
 | 2026-12-13 22:20 UTC | DET vs IND | 59¢ → 50¢ | stop -12% | -$2.00 |
 | 2026-12-13 21:25 UTC | OKC vs TOR | 68¢ → 77¢ | venta +12% | +$1.04 |
 | 2026-12-13 20:30 UTC | BKN vs BOS | 36¢ → 41¢ | venta +12% | +$0.91 |
-| 2026-12-13 17:30 UTC | Darwin Blanch vs Martin Landaluce | 16¢ → 3¢ | stop -12% | -$8.78 |
