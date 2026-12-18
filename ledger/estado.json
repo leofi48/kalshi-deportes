@@ -1,19 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC14TORCHA-TOR": {
-   "p": 0.4881,
-   "kalshi": 0.485,
-   "apertura": 0.505,
-   "ts": "2026-12-15T00:11:44+00:00",
-   "casas": 0.4912
-  },
-  "KXNBAGAME-26DEC14TORCHA-CHA": {
-   "p": 0.5119,
-   "kalshi": 0.515,
-   "apertura": 0.495,
-   "ts": "2026-12-15T00:11:44+00:00",
-   "casas": 0.5088
-  },
   "KXNBAGAME-26DEC14WASBOS-WAS": {
    "p": 0.2948,
    "kalshi": 0.295,
@@ -368,18 +354,53 @@
    "p": 0.3802,
    "kalshi": 0.375,
    "apertura": 0.3781,
-   "ts": "2026-12-18T00:10:29+00:00",
+   "ts": "2026-12-18T00:15:28+00:00",
    "casas": 0.3855
   },
   "KXNBAGAME-26DEC17ATLDEN-DEN": {
    "p": 0.6198,
    "kalshi": 0.625,
    "apertura": 0.6219,
-   "ts": "2026-12-18T00:10:29+00:00",
+   "ts": "2026-12-18T00:15:28+00:00",
    "casas": 0.6145
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC17PORIND",
+   "ticker": "KXNBAGAME-26DEC17PORIND-POR",
+   "nombre": "POR",
+   "rival": "IND",
+   "marcador_entrada": "6-2, cuarto 1, quedan 10:13",
+   "prob_modelo": 0.6523,
+   "ventaja": 0.0723,
+   "abierta_ts": "2026-12-18T00:15:29+00:00",
+   "comision": 0.29,
+   "contratos": 17,
+   "entrada": 0.58,
+   "objetivo": 0.65,
+   "stop": 0.51
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC17DALPHI",
+   "ticker": "KXNBAGAME-26DEC17DALPHI-PHI",
+   "nombre": "PHI",
+   "rival": "DAL",
+   "marcador_entrada": "9-4, cuarto 1, quedan 9:05",
+   "prob_modelo": 0.833,
+   "ventaja": 0.053,
+   "abierta_ts": "2026-12-18T00:15:29+00:00",
+   "comision": 0.15,
+   "contratos": 12,
+   "entrada": 0.78,
+   "objetivo": 0.88,
+   "stop": 0.69
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",

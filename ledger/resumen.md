@@ -4,7 +4,10 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | POR vs IND | 58¢ | 65¢ | 51¢ | 17 |
+| nba | PHI vs DAL | 78¢ | 88¢ | 69¢ | 12 |
 
 ## Últimas cerradas
 
