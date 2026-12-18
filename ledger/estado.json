@@ -267,37 +267,7 @@
    "casas": 0.6077
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC17ATLDEN",
-   "ticker": "KXNBAGAME-26DEC17ATLDEN-DEN",
-   "nombre": "DEN",
-   "rival": "ATL",
-   "marcador_entrada": "16-11, cuarto 1, quedan 7:04",
-   "prob_modelo": 0.7451,
-   "ventaja": 0.0551,
-   "abierta_ts": "2026-12-18T02:20:29+00:00",
-   "comision": 0.21,
-   "contratos": 14,
-   "entrada": 0.69,
-   "objetivo": 0.78,
-   "stop": 0.61,
-   "recorrido": [
-    [
-     "2026-12-18T02:25:29+00:00",
-     0.74
-    ],
-    [
-     "2026-12-18T02:30:29+00:00",
-     0.75
-    ]
-   ],
-   "bid_minimo": 0.74,
-   "bid_maximo": 0.75
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -3264,6 +3234,43 @@
    "cierre_ts": "2026-12-18T00:35:29+00:00",
    "motivo": "stop -12%",
    "ganancia": -1.78
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC17ATLDEN",
+   "ticker": "KXNBAGAME-26DEC17ATLDEN-DEN",
+   "nombre": "DEN",
+   "rival": "ATL",
+   "marcador_entrada": "16-11, cuarto 1, quedan 7:04",
+   "prob_modelo": 0.7451,
+   "ventaja": 0.0551,
+   "abierta_ts": "2026-12-18T02:20:29+00:00",
+   "comision": 0.21,
+   "contratos": 14,
+   "entrada": 0.69,
+   "objetivo": 0.78,
+   "stop": 0.61,
+   "recorrido": [
+    [
+     "2026-12-18T02:25:29+00:00",
+     0.74
+    ],
+    [
+     "2026-12-18T02:30:29+00:00",
+     0.75
+    ],
+    [
+     "2026-12-18T02:35:29+00:00",
+     0.81
+    ]
+   ],
+   "bid_minimo": 0.74,
+   "bid_maximo": 0.81,
+   "cierre_precio": 0.78,
+   "cierre_ts": "2026-12-18T02:35:29+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 1.05
   }
  ]
 }
