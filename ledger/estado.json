@@ -1,47 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC14GSWMEM-GSW": {
-   "p": 0.4978,
-   "kalshi": 0.4901,
-   "apertura": 0.515,
-   "ts": "2026-12-15T01:06:44+00:00",
-   "casas": 0.5055
-  },
-  "KXNBAGAME-26DEC14GSWMEM-MEM": {
-   "p": 0.5022,
-   "kalshi": 0.5099,
-   "apertura": 0.485,
-   "ts": "2026-12-15T01:06:44+00:00",
-   "casas": 0.4945
-  },
-  "KXNBAGAME-26DEC14MIACHI-MIA": {
-   "p": 0.7495,
-   "kalshi": 0.7525,
-   "apertura": 0.7363,
-   "ts": "2026-12-15T01:06:44+00:00",
-   "casas": 0.7466
-  },
-  "KXNBAGAME-26DEC14MIACHI-CHI": {
-   "p": 0.2505,
-   "kalshi": 0.2475,
-   "apertura": 0.2637,
-   "ts": "2026-12-15T01:06:44+00:00",
-   "casas": 0.2534
-  },
-  "KXNBAGAME-26DEC14MILDAL-MIL": {
-   "p": 0.2659,
-   "kalshi": 0.255,
-   "apertura": 0.2759,
-   "ts": "2026-12-15T01:06:44+00:00",
-   "casas": 0.2768
-  },
-  "KXNBAGAME-26DEC14MILDAL-DAL": {
-   "p": 0.7341,
-   "kalshi": 0.745,
-   "apertura": 0.7241,
-   "ts": "2026-12-15T01:06:44+00:00",
-   "casas": 0.7232
-  },
   "KXNBAGAME-26DEC14NYKHOU-NYK": {
    "p": 0.4903,
    "kalshi": 0.495,
@@ -340,14 +298,14 @@
    "p": 0.3802,
    "kalshi": 0.375,
    "apertura": 0.3781,
-   "ts": "2026-12-18T01:05:29+00:00",
+   "ts": "2026-12-18T01:10:28+00:00",
    "casas": 0.3855
   },
   "KXNBAGAME-26DEC17ATLDEN-DEN": {
    "p": 0.6198,
    "kalshi": 0.625,
    "apertura": 0.6219,
-   "ts": "2026-12-18T01:05:29+00:00",
+   "ts": "2026-12-18T01:10:28+00:00",
    "casas": 0.6145
   }
  },
