@@ -1,19 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC14NYKHOU-NYK": {
-   "p": 0.4903,
-   "kalshi": 0.495,
-   "apertura": 0.395,
-   "ts": "2026-12-15T01:36:44+00:00",
-   "casas": 0.4856
-  },
-  "KXNBAGAME-26DEC14NYKHOU-HOU": {
-   "p": 0.5097,
-   "kalshi": 0.505,
-   "apertura": 0.605,
-   "ts": "2026-12-15T01:36:44+00:00",
-   "casas": 0.5144
-  },
   "KXNBAGAME-26DEC14ATLPHX-ATL": {
    "p": 0.487,
    "kalshi": 0.485,
@@ -298,14 +284,14 @@
    "p": 0.3852,
    "kalshi": 0.385,
    "apertura": 0.3781,
-   "ts": "2026-12-18T01:35:29+00:00",
+   "ts": "2026-12-18T01:40:28+00:00",
    "casas": 0.3855
   },
   "KXNBAGAME-26DEC17ATLDEN-DEN": {
    "p": 0.6148,
    "kalshi": 0.615,
    "apertura": 0.6219,
-   "ts": "2026-12-18T01:35:29+00:00",
+   "ts": "2026-12-18T01:40:28+00:00",
    "casas": 0.6145
   }
  },
