@@ -267,7 +267,25 @@
    "casas": 0.6077
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC17ATLDEN",
+   "ticker": "KXNBAGAME-26DEC17ATLDEN-DEN",
+   "nombre": "DEN",
+   "rival": "ATL",
+   "marcador_entrada": "16-11, cuarto 1, quedan 7:04",
+   "prob_modelo": 0.7451,
+   "ventaja": 0.0551,
+   "abierta_ts": "2026-12-18T02:20:29+00:00",
+   "comision": 0.21,
+   "contratos": 14,
+   "entrada": 0.69,
+   "objetivo": 0.78,
+   "stop": 0.61
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
