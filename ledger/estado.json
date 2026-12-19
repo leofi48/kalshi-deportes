@@ -340,84 +340,84 @@
    "p": 0.1758,
    "kalshi": 0.175,
    "apertura": 0.175,
-   "ts": "2026-12-19T01:02:53+00:00",
+   "ts": "2026-12-19T01:07:52+00:00",
    "casas": 0.1767
   },
   "KXNBAGAME-26DEC18CHISAS-SAS": {
    "p": 0.8242,
    "kalshi": 0.825,
    "apertura": 0.825,
-   "ts": "2026-12-19T01:02:53+00:00",
+   "ts": "2026-12-19T01:07:52+00:00",
    "casas": 0.8233
   },
   "KXNBAGAME-26DEC18HOUMEM-HOU": {
    "p": 0.6559,
    "kalshi": 0.6584,
    "apertura": 0.645,
-   "ts": "2026-12-19T01:02:53+00:00",
+   "ts": "2026-12-19T01:07:52+00:00",
    "casas": 0.6534
   },
   "KXNBAGAME-26DEC18HOUMEM-MEM": {
    "p": 0.3441,
    "kalshi": 0.3416,
    "apertura": 0.355,
-   "ts": "2026-12-19T01:02:53+00:00",
+   "ts": "2026-12-19T01:07:52+00:00",
    "casas": 0.3466
   },
   "KXNBAGAME-26DEC18LACMIA-LAC": {
    "p": 0.2317,
    "kalshi": 0.225,
    "apertura": 0.175,
-   "ts": "2026-12-19T01:02:53+00:00",
+   "ts": "2026-12-19T01:07:52+00:00",
    "casas": 0.2384
   },
   "KXNBAGAME-26DEC18LACMIA-MIA": {
    "p": 0.7683,
    "kalshi": 0.775,
    "apertura": 0.825,
-   "ts": "2026-12-19T01:02:53+00:00",
+   "ts": "2026-12-19T01:07:52+00:00",
    "casas": 0.7616
   },
   "KXNBAGAME-26DEC18LALMIN-LAL": {
    "p": 0.487,
    "kalshi": 0.485,
    "apertura": 0.43,
-   "ts": "2026-12-19T01:02:53+00:00",
+   "ts": "2026-12-19T01:07:52+00:00",
    "casas": 0.489
   },
   "KXNBAGAME-26DEC18LALMIN-MIN": {
    "p": 0.513,
    "kalshi": 0.515,
    "apertura": 0.57,
-   "ts": "2026-12-19T01:02:53+00:00",
+   "ts": "2026-12-19T01:07:52+00:00",
    "casas": 0.511
   },
   "KXNBAGAME-26DEC18PHXMIL-PHX": {
    "p": 0.7079,
    "kalshi": 0.715,
    "apertura": 0.695,
-   "ts": "2026-12-19T01:02:53+00:00",
+   "ts": "2026-12-19T01:07:52+00:00",
    "casas": 0.7008
   },
   "KXNBAGAME-26DEC18PHXMIL-MIL": {
    "p": 0.2921,
    "kalshi": 0.285,
    "apertura": 0.305,
-   "ts": "2026-12-19T01:02:53+00:00",
+   "ts": "2026-12-19T01:07:52+00:00",
    "casas": 0.2992
   },
   "KXNBAGAME-26DEC18SACNOP-SAC": {
    "p": 0.2698,
    "kalshi": 0.265,
    "apertura": 0.265,
-   "ts": "2026-12-19T01:02:53+00:00",
+   "ts": "2026-12-19T01:07:52+00:00",
    "casas": 0.2746
   },
   "KXNBAGAME-26DEC18SACNOP-NOP": {
    "p": 0.7302,
    "kalshi": 0.735,
    "apertura": 0.735,
-   "ts": "2026-12-19T01:02:53+00:00",
+   "ts": "2026-12-19T01:07:52+00:00",
    "casas": 0.7254
   }
  },
@@ -446,10 +446,31 @@
     [
      "2026-12-19T01:02:33+00:00",
      0.55
+    ],
+    [
+     "2026-12-19T01:07:53+00:00",
+     0.53
     ]
    ],
-   "bid_minimo": 0.55,
+   "bid_minimo": 0.53,
    "bid_maximo": 0.56
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC18GSWTOR",
+   "ticker": "KXNBAGAME-26DEC18GSWTOR-TOR",
+   "nombre": "TOR",
+   "rival": "GS",
+   "marcador_entrada": "44-42, cuarto 2, quedan 3:34",
+   "prob_modelo": 0.526,
+   "ventaja": 0.076,
+   "abierta_ts": "2026-12-19T01:07:53+00:00",
+   "comision": 0.39,
+   "contratos": 22,
+   "entrada": 0.45,
+   "objetivo": 0.51,
+   "stop": 0.4
   }
  ],
  "cerradas": [

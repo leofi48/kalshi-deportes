@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | BKN vs ORL | 53¢ | 60¢ | 47¢ | 18 |
+| nba | TOR vs GS | 45¢ | 51¢ | 40¢ | 22 |
 
 ## Últimas cerradas
 
