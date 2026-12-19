@@ -8,6 +8,8 @@
 |---|---|---|---|---|---|
 | nba | MIL vs PHX | 29¢ | 33¢ | 26¢ | 34 |
 | nba | HOU vs MEM | 72¢ | 81¢ | 63¢ | 13 |
+| nba | LAL vs MIN | 55¢ | 62¢ | 48¢ | 18 |
+| nba | NO vs SAC | 78¢ | 88¢ | 69¢ | 12 |
 
 ## Últimas cerradas
 

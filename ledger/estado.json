@@ -1,19 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC15SASCLE-SAS": {
-   "p": 0.5886,
-   "kalshi": 0.5792,
-   "apertura": 0.645,
-   "ts": "2026-12-16T01:13:02+00:00",
-   "casas": 0.5981
-  },
-  "KXNBAGAME-26DEC15SASCLE-CLE": {
-   "p": 0.4114,
-   "kalshi": 0.4208,
-   "apertura": 0.355,
-   "ts": "2026-12-16T01:13:02+00:00",
-   "casas": 0.4019
-  },
   "KXNBAGAME-26DEC15DENPOR-DEN": {
    "p": 0.5343,
    "kalshi": 0.535,
@@ -437,7 +423,15 @@
    "contratos": 34,
    "entrada": 0.29,
    "objetivo": 0.33,
-   "stop": 0.26
+   "stop": 0.26,
+   "recorrido": [
+    [
+     "2026-12-19T01:17:53+00:00",
+     0.27
+    ]
+   ],
+   "bid_minimo": 0.27,
+   "bid_maximo": 0.27
   },
   {
    "modo": "practica",
@@ -454,7 +448,49 @@
    "contratos": 13,
    "entrada": 0.72,
    "objetivo": 0.81,
-   "stop": 0.63
+   "stop": 0.63,
+   "recorrido": [
+    [
+     "2026-12-19T01:17:53+00:00",
+     0.71
+    ]
+   ],
+   "bid_minimo": 0.71,
+   "bid_maximo": 0.71
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC18LALMIN",
+   "ticker": "KXNBAGAME-26DEC18LALMIN-LAL",
+   "nombre": "LAL",
+   "rival": "MIN",
+   "marcador_entrada": "12-7, cuarto 1, quedan 8:30",
+   "prob_modelo": 0.6381,
+   "ventaja": 0.0881,
+   "abierta_ts": "2026-12-19T01:17:53+00:00",
+   "comision": 0.32,
+   "contratos": 18,
+   "entrada": 0.55,
+   "objetivo": 0.62,
+   "stop": 0.48
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC18SACNOP",
+   "ticker": "KXNBAGAME-26DEC18SACNOP-NOP",
+   "nombre": "NO",
+   "rival": "SAC",
+   "marcador_entrada": "10-5, cuarto 1, quedan 8:31",
+   "prob_modelo": 0.8353,
+   "ventaja": 0.0553,
+   "abierta_ts": "2026-12-19T01:17:53+00:00",
+   "comision": 0.15,
+   "contratos": 12,
+   "entrada": 0.78,
+   "objetivo": 0.88,
+   "stop": 0.69
   }
  ],
  "cerradas": [
