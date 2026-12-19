@@ -407,33 +407,7 @@
    "casas": 0.7254
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC18CHISAS",
-   "ticker": "KXNBAGAME-26DEC18CHISAS-CHI",
-   "nombre": "CHI",
-   "rival": "SA",
-   "marcador_entrada": "41-38, cuarto 2, quedan 3:06",
-   "prob_modelo": 0.343,
-   "ventaja": 0.083,
-   "abierta_ts": "2026-12-19T02:02:53+00:00",
-   "comision": 0.52,
-   "contratos": 38,
-   "entrada": 0.26,
-   "objetivo": 0.3,
-   "stop": 0.23,
-   "recorrido": [
-    [
-     "2026-12-19T02:07:53+00:00",
-     0.24
-    ]
-   ],
-   "bid_minimo": 0.24,
-   "bid_maximo": 0.24
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -3792,6 +3766,39 @@
    "cierre_ts": "2026-12-19T01:37:53+00:00",
    "motivo": "stop -12%",
    "ganancia": -2.11
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC18CHISAS",
+   "ticker": "KXNBAGAME-26DEC18CHISAS-CHI",
+   "nombre": "CHI",
+   "rival": "SA",
+   "marcador_entrada": "41-38, cuarto 2, quedan 3:06",
+   "prob_modelo": 0.343,
+   "ventaja": 0.083,
+   "abierta_ts": "2026-12-19T02:02:53+00:00",
+   "comision": 0.52,
+   "contratos": 38,
+   "entrada": 0.26,
+   "objetivo": 0.3,
+   "stop": 0.23,
+   "recorrido": [
+    [
+     "2026-12-19T02:07:53+00:00",
+     0.24
+    ],
+    [
+     "2026-12-19T02:12:53+00:00",
+     0.14
+    ]
+   ],
+   "bid_minimo": 0.14,
+   "bid_maximo": 0.24,
+   "cierre_precio": 0.14,
+   "cierre_ts": "2026-12-19T02:12:53+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -5.41
   }
  ]
 }
