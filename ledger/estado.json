@@ -411,31 +411,6 @@
   {
    "modo": "practica",
    "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC18PHXMIL",
-   "ticker": "KXNBAGAME-26DEC18PHXMIL-MIL",
-   "nombre": "MIL",
-   "rival": "PHX",
-   "marcador_entrada": "5-2, cuarto 1, quedan 10:26",
-   "prob_modelo": 0.3774,
-   "ventaja": 0.0874,
-   "abierta_ts": "2026-12-19T01:12:53+00:00",
-   "comision": 0.5,
-   "contratos": 34,
-   "entrada": 0.29,
-   "objetivo": 0.33,
-   "stop": 0.26,
-   "recorrido": [
-    [
-     "2026-12-19T01:17:53+00:00",
-     0.27
-    ]
-   ],
-   "bid_minimo": 0.27,
-   "bid_maximo": 0.27
-  },
-  {
-   "modo": "practica",
-   "deporte": "nba",
    "evento": "KXNBAGAME-26DEC18HOUMEM",
    "ticker": "KXNBAGAME-26DEC18HOUMEM-HOU",
    "nombre": "HOU",
@@ -453,27 +428,14 @@
     [
      "2026-12-19T01:17:53+00:00",
      0.71
+    ],
+    [
+     "2026-12-19T01:22:53+00:00",
+     0.76
     ]
    ],
    "bid_minimo": 0.71,
-   "bid_maximo": 0.71
-  },
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC18LALMIN",
-   "ticker": "KXNBAGAME-26DEC18LALMIN-LAL",
-   "nombre": "LAL",
-   "rival": "MIN",
-   "marcador_entrada": "12-7, cuarto 1, quedan 8:30",
-   "prob_modelo": 0.6381,
-   "ventaja": 0.0881,
-   "abierta_ts": "2026-12-19T01:17:53+00:00",
-   "comision": 0.32,
-   "contratos": 18,
-   "entrada": 0.55,
-   "objetivo": 0.62,
-   "stop": 0.48
+   "bid_maximo": 0.76
   },
   {
    "modo": "practica",
@@ -490,7 +452,32 @@
    "contratos": 12,
    "entrada": 0.78,
    "objetivo": 0.88,
-   "stop": 0.69
+   "stop": 0.69,
+   "recorrido": [
+    [
+     "2026-12-19T01:22:53+00:00",
+     0.73
+    ]
+   ],
+   "bid_minimo": 0.73,
+   "bid_maximo": 0.73
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC18LACMIA",
+   "ticker": "KXNBAGAME-26DEC18LACMIA-LAC",
+   "nombre": "LAC",
+   "rival": "MIA",
+   "marcador_entrada": "14-8, cuarto 1, quedan 7:30",
+   "prob_modelo": 0.4086,
+   "ventaja": 0.0786,
+   "abierta_ts": "2026-12-19T01:22:53+00:00",
+   "comision": 0.47,
+   "contratos": 30,
+   "entrada": 0.33,
+   "objetivo": 0.37,
+   "stop": 0.29
   }
  ],
  "cerradas": [
@@ -3682,6 +3669,68 @@
    "cierre_ts": "2026-12-19T01:12:53+00:00",
    "motivo": "venta +12%",
    "ganancia": 0.93
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC18PHXMIL",
+   "ticker": "KXNBAGAME-26DEC18PHXMIL-MIL",
+   "nombre": "MIL",
+   "rival": "PHX",
+   "marcador_entrada": "5-2, cuarto 1, quedan 10:26",
+   "prob_modelo": 0.3774,
+   "ventaja": 0.0874,
+   "abierta_ts": "2026-12-19T01:12:53+00:00",
+   "comision": 0.5,
+   "contratos": 34,
+   "entrada": 0.29,
+   "objetivo": 0.33,
+   "stop": 0.26,
+   "recorrido": [
+    [
+     "2026-12-19T01:17:53+00:00",
+     0.27
+    ],
+    [
+     "2026-12-19T01:22:53+00:00",
+     0.26
+    ]
+   ],
+   "bid_minimo": 0.26,
+   "bid_maximo": 0.27,
+   "cierre_precio": 0.26,
+   "cierre_ts": "2026-12-19T01:22:53+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -1.98
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC18LALMIN",
+   "ticker": "KXNBAGAME-26DEC18LALMIN-LAL",
+   "nombre": "LAL",
+   "rival": "MIN",
+   "marcador_entrada": "12-7, cuarto 1, quedan 8:30",
+   "prob_modelo": 0.6381,
+   "ventaja": 0.0881,
+   "abierta_ts": "2026-12-19T01:17:53+00:00",
+   "comision": 0.32,
+   "contratos": 18,
+   "entrada": 0.55,
+   "objetivo": 0.62,
+   "stop": 0.48,
+   "recorrido": [
+    [
+     "2026-12-19T01:22:53+00:00",
+     0.43
+    ]
+   ],
+   "bid_minimo": 0.43,
+   "bid_maximo": 0.43,
+   "cierre_precio": 0.43,
+   "cierre_ts": "2026-12-19T01:22:53+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -2.79
   }
  ]
 }

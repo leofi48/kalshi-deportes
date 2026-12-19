@@ -1,20 +1,21 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$125.33** · 93 apuestas cerradas · 45 ganadas · 48 perdidas
+**Total: -$130.10** · 95 apuestas cerradas · 45 ganadas · 50 perdidas
 
 ## Abiertas
 
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
-| nba | MIL vs PHX | 29¢ | 33¢ | 26¢ | 34 |
 | nba | HOU vs MEM | 72¢ | 81¢ | 63¢ | 13 |
-| nba | LAL vs MIN | 55¢ | 62¢ | 48¢ | 18 |
 | nba | NO vs SAC | 78¢ | 88¢ | 69¢ | 12 |
+| nba | LAC vs MIA | 33¢ | 37¢ | 29¢ | 30 |
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-19 01:22 UTC | LAL vs MIN | 55¢ → 43¢ | stop -12% | -$2.79 |
+| 2026-12-19 01:22 UTC | MIL vs PHX | 29¢ → 26¢ | stop -12% | -$1.98 |
 | 2026-12-19 01:12 UTC | TOR vs GS | 45¢ → 51¢ | venta +12% | +$0.93 |
 | 2026-12-19 01:12 UTC | BKN vs ORL | 53¢ → 60¢ | venta +12% | +$0.94 |
 | 2026-12-19 01:02 UTC | UTAH vs BOS | 23¢ → 26¢ | venta +12% | +$0.75 |
@@ -43,5 +44,3 @@
 | 2026-12-15 02:41 UTC | PHX vs ATL | 59¢ → 46¢ | stop -12% | -$2.64 |
 | 2026-12-15 02:21 UTC | NY vs HOU | 58¢ → 65¢ | venta +12% | +$0.90 |
 | 2026-12-15 01:46 UTC | CHI vs MIA | 40¢ → 32¢ | stop -12% | -$2.70 |
-| 2026-12-15 01:31 UTC | BOS vs WSH | 85¢ → 96¢ | venta +12% | +$1.11 |
-| 2026-12-15 01:26 UTC | MEM vs GS | 60¢ → 45¢ | stop -12% | -$2.95 |
