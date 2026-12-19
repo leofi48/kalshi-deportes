@@ -410,72 +410,46 @@
    "p": 0.4104,
    "kalshi": 0.4121,
    "apertura": 0.375,
-   "ts": "2026-12-19T23:39:09+00:00",
+   "ts": "2026-12-19T23:44:08+00:00",
    "casas": 0.4088
   },
   "KXNBAGAME-26DEC19ORLATL-ATL": {
    "p": 0.5896,
    "kalshi": 0.5879,
    "apertura": 0.625,
-   "ts": "2026-12-19T23:39:09+00:00",
+   "ts": "2026-12-19T23:44:08+00:00",
    "casas": 0.5912
   },
   "KXNBAGAME-26DEC19CHIDAL-CHI": {
-   "p": 0.348,
-   "kalshi": 0.3416,
+   "p": 0.3447,
+   "kalshi": 0.335,
    "apertura": 0.325,
-   "ts": "2026-12-19T23:39:09+00:00",
+   "ts": "2026-12-19T23:44:08+00:00",
    "casas": 0.3544
   },
   "KXNBAGAME-26DEC19CHIDAL-DAL": {
-   "p": 0.652,
-   "kalshi": 0.6584,
+   "p": 0.6553,
+   "kalshi": 0.665,
    "apertura": 0.675,
-   "ts": "2026-12-19T23:39:09+00:00",
+   "ts": "2026-12-19T23:44:08+00:00",
    "casas": 0.6456
   },
   "KXNBAGAME-26DEC19LALDEN-LAL": {
-   "p": 0.3005,
-   "kalshi": 0.298,
+   "p": 0.3041,
+   "kalshi": 0.305,
    "apertura": 0.3515,
-   "ts": "2026-12-19T23:39:09+00:00",
+   "ts": "2026-12-19T23:44:08+00:00",
    "casas": 0.3031
   },
   "KXNBAGAME-26DEC19LALDEN-DEN": {
-   "p": 0.6995,
-   "kalshi": 0.702,
+   "p": 0.6959,
+   "kalshi": 0.695,
    "apertura": 0.6485,
-   "ts": "2026-12-19T23:39:09+00:00",
+   "ts": "2026-12-19T23:44:08+00:00",
    "casas": 0.6969
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC19PORCHA",
-   "ticker": "KXNBAGAME-26DEC19PORCHA-POR",
-   "nombre": "POR",
-   "rival": "CHA",
-   "marcador_entrada": "26-20, cuarto 1, quedan 7.4",
-   "prob_modelo": 0.7639,
-   "ventaja": 0.0639,
-   "abierta_ts": "2026-12-19T23:34:09+00:00",
-   "comision": 0.21,
-   "contratos": 14,
-   "entrada": 0.7,
-   "objetivo": 0.79,
-   "stop": 0.62,
-   "recorrido": [
-    [
-     "2026-12-19T23:39:10+00:00",
-     0.66
-    ]
-   ],
-   "bid_minimo": 0.66,
-   "bid_maximo": 0.66
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -3867,6 +3841,39 @@
    "cierre_ts": "2026-12-19T02:12:53+00:00",
    "motivo": "stop -12%",
    "ganancia": -5.41
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC19PORCHA",
+   "ticker": "KXNBAGAME-26DEC19PORCHA-POR",
+   "nombre": "POR",
+   "rival": "CHA",
+   "marcador_entrada": "26-20, cuarto 1, quedan 7.4",
+   "prob_modelo": 0.7639,
+   "ventaja": 0.0639,
+   "abierta_ts": "2026-12-19T23:34:09+00:00",
+   "comision": 0.21,
+   "contratos": 14,
+   "entrada": 0.7,
+   "objetivo": 0.79,
+   "stop": 0.62,
+   "recorrido": [
+    [
+     "2026-12-19T23:39:10+00:00",
+     0.66
+    ],
+    [
+     "2026-12-19T23:44:09+00:00",
+     0.59
+    ]
+   ],
+   "bid_minimo": 0.59,
+   "bid_maximo": 0.66,
+   "cierre_precio": 0.59,
+   "cierre_ts": "2026-12-19T23:44:09+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -1.99
   }
  ]
 }
