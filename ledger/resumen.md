@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | BKN vs ORL | 53¢ | 60¢ | 47¢ | 18 |
+| nba | UTAH vs BOS | 23¢ | 26¢ | 20¢ | 43 |
 
 ## Últimas cerradas
 
