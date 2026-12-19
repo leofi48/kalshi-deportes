@@ -407,7 +407,25 @@
    "casas": 0.7254
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC18CHISAS",
+   "ticker": "KXNBAGAME-26DEC18CHISAS-CHI",
+   "nombre": "CHI",
+   "rival": "SA",
+   "marcador_entrada": "41-38, cuarto 2, quedan 3:06",
+   "prob_modelo": 0.343,
+   "ventaja": 0.083,
+   "abierta_ts": "2026-12-19T02:02:53+00:00",
+   "comision": 0.52,
+   "contratos": 38,
+   "entrada": 0.26,
+   "objetivo": 0.3,
+   "stop": 0.23
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",

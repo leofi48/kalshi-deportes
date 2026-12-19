@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | CHI vs SA | 26¢ | 30¢ | 23¢ | 38 |
 
 ## Últimas cerradas
 
