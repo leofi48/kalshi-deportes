@@ -411,60 +411,6 @@
   {
    "modo": "practica",
    "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC18HOUMEM",
-   "ticker": "KXNBAGAME-26DEC18HOUMEM-HOU",
-   "nombre": "HOU",
-   "rival": "MEM",
-   "marcador_entrada": "5-0, cuarto 1, quedan 9:47",
-   "prob_modelo": 0.7797,
-   "ventaja": 0.0597,
-   "abierta_ts": "2026-12-19T01:12:53+00:00",
-   "comision": 0.19,
-   "contratos": 13,
-   "entrada": 0.72,
-   "objetivo": 0.81,
-   "stop": 0.63,
-   "recorrido": [
-    [
-     "2026-12-19T01:17:53+00:00",
-     0.71
-    ],
-    [
-     "2026-12-19T01:22:53+00:00",
-     0.76
-    ]
-   ],
-   "bid_minimo": 0.71,
-   "bid_maximo": 0.76
-  },
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC18SACNOP",
-   "ticker": "KXNBAGAME-26DEC18SACNOP-NOP",
-   "nombre": "NO",
-   "rival": "SAC",
-   "marcador_entrada": "10-5, cuarto 1, quedan 8:31",
-   "prob_modelo": 0.8353,
-   "ventaja": 0.0553,
-   "abierta_ts": "2026-12-19T01:17:53+00:00",
-   "comision": 0.15,
-   "contratos": 12,
-   "entrada": 0.78,
-   "objetivo": 0.88,
-   "stop": 0.69,
-   "recorrido": [
-    [
-     "2026-12-19T01:22:53+00:00",
-     0.73
-    ]
-   ],
-   "bid_minimo": 0.73,
-   "bid_maximo": 0.73
-  },
-  {
-   "modo": "practica",
-   "deporte": "nba",
    "evento": "KXNBAGAME-26DEC18LACMIA",
    "ticker": "KXNBAGAME-26DEC18LACMIA-LAC",
    "nombre": "LAC",
@@ -477,7 +423,15 @@
    "contratos": 30,
    "entrada": 0.33,
    "objetivo": 0.37,
-   "stop": 0.29
+   "stop": 0.29,
+   "recorrido": [
+    [
+     "2026-12-19T01:27:53+00:00",
+     0.34
+    ]
+   ],
+   "bid_minimo": 0.34,
+   "bid_maximo": 0.34
   }
  ],
  "cerradas": [
@@ -3731,6 +3685,76 @@
    "cierre_ts": "2026-12-19T01:22:53+00:00",
    "motivo": "stop -12%",
    "ganancia": -2.79
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC18HOUMEM",
+   "ticker": "KXNBAGAME-26DEC18HOUMEM-HOU",
+   "nombre": "HOU",
+   "rival": "MEM",
+   "marcador_entrada": "5-0, cuarto 1, quedan 9:47",
+   "prob_modelo": 0.7797,
+   "ventaja": 0.0597,
+   "abierta_ts": "2026-12-19T01:12:53+00:00",
+   "comision": 0.19,
+   "contratos": 13,
+   "entrada": 0.72,
+   "objetivo": 0.81,
+   "stop": 0.63,
+   "recorrido": [
+    [
+     "2026-12-19T01:17:53+00:00",
+     0.71
+    ],
+    [
+     "2026-12-19T01:22:53+00:00",
+     0.76
+    ],
+    [
+     "2026-12-19T01:27:53+00:00",
+     0.83
+    ]
+   ],
+   "bid_minimo": 0.71,
+   "bid_maximo": 0.83,
+   "cierre_precio": 0.81,
+   "cierre_ts": "2026-12-19T01:27:53+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 0.98
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC18SACNOP",
+   "ticker": "KXNBAGAME-26DEC18SACNOP-NOP",
+   "nombre": "NO",
+   "rival": "SAC",
+   "marcador_entrada": "10-5, cuarto 1, quedan 8:31",
+   "prob_modelo": 0.8353,
+   "ventaja": 0.0553,
+   "abierta_ts": "2026-12-19T01:17:53+00:00",
+   "comision": 0.15,
+   "contratos": 12,
+   "entrada": 0.78,
+   "objetivo": 0.88,
+   "stop": 0.69,
+   "recorrido": [
+    [
+     "2026-12-19T01:22:53+00:00",
+     0.73
+    ],
+    [
+     "2026-12-19T01:27:53+00:00",
+     0.69
+    ]
+   ],
+   "bid_minimo": 0.69,
+   "bid_maximo": 0.73,
+   "cierre_precio": 0.69,
+   "cierre_ts": "2026-12-19T01:27:53+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -1.41
   }
  ]
 }
