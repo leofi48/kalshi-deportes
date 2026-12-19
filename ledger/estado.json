@@ -407,37 +407,7 @@
    "casas": 0.7254
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC18LACMIA",
-   "ticker": "KXNBAGAME-26DEC18LACMIA-LAC",
-   "nombre": "LAC",
-   "rival": "MIA",
-   "marcador_entrada": "14-8, cuarto 1, quedan 7:30",
-   "prob_modelo": 0.4086,
-   "ventaja": 0.0786,
-   "abierta_ts": "2026-12-19T01:22:53+00:00",
-   "comision": 0.47,
-   "contratos": 30,
-   "entrada": 0.33,
-   "objetivo": 0.37,
-   "stop": 0.29,
-   "recorrido": [
-    [
-     "2026-12-19T01:27:53+00:00",
-     0.34
-    ],
-    [
-     "2026-12-19T01:32:53+00:00",
-     0.33
-    ]
-   ],
-   "bid_minimo": 0.33,
-   "bid_maximo": 0.34
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -3759,6 +3729,43 @@
    "cierre_ts": "2026-12-19T01:27:53+00:00",
    "motivo": "stop -12%",
    "ganancia": -1.41
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC18LACMIA",
+   "ticker": "KXNBAGAME-26DEC18LACMIA-LAC",
+   "nombre": "LAC",
+   "rival": "MIA",
+   "marcador_entrada": "14-8, cuarto 1, quedan 7:30",
+   "prob_modelo": 0.4086,
+   "ventaja": 0.0786,
+   "abierta_ts": "2026-12-19T01:22:53+00:00",
+   "comision": 0.47,
+   "contratos": 30,
+   "entrada": 0.33,
+   "objetivo": 0.37,
+   "stop": 0.29,
+   "recorrido": [
+    [
+     "2026-12-19T01:27:53+00:00",
+     0.34
+    ],
+    [
+     "2026-12-19T01:32:53+00:00",
+     0.33
+    ],
+    [
+     "2026-12-19T01:37:53+00:00",
+     0.29
+    ]
+   ],
+   "bid_minimo": 0.29,
+   "bid_maximo": 0.34,
+   "cierre_precio": 0.29,
+   "cierre_ts": "2026-12-19T01:37:53+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -2.11
   }
  ]
 }
