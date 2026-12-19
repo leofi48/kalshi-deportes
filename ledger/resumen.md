@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | CHA vs OKC | 43¢ | 49¢ | 38¢ | 23 |
 
 ## Últimas cerradas
 
