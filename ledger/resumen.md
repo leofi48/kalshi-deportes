@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | BKN vs WSH | 69¢ | 78¢ | 61¢ | 14 |
 
 ## Últimas cerradas
 
