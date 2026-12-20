@@ -326,66 +326,32 @@
    "p": 0.348,
    "kalshi": 0.3416,
    "apertura": 0.325,
-   "ts": "2026-12-20T00:39:08+00:00",
+   "ts": "2026-12-20T00:44:09+00:00",
    "casas": 0.3544
   },
   "KXNBAGAME-26DEC19CHIDAL-DAL": {
    "p": 0.652,
    "kalshi": 0.6584,
    "apertura": 0.675,
-   "ts": "2026-12-20T00:39:08+00:00",
+   "ts": "2026-12-20T00:44:09+00:00",
    "casas": 0.6456
   },
   "KXNBAGAME-26DEC19LALDEN-LAL": {
    "p": 0.3041,
    "kalshi": 0.305,
    "apertura": 0.3515,
-   "ts": "2026-12-20T00:39:08+00:00",
+   "ts": "2026-12-20T00:44:09+00:00",
    "casas": 0.3031
   },
   "KXNBAGAME-26DEC19LALDEN-DEN": {
    "p": 0.6959,
    "kalshi": 0.695,
    "apertura": 0.6485,
-   "ts": "2026-12-20T00:39:08+00:00",
+   "ts": "2026-12-20T00:44:09+00:00",
    "casas": 0.6969
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC19ORLATL",
-   "ticker": "KXNBAGAME-26DEC19ORLATL-ORL",
-   "nombre": "ORL",
-   "rival": "ATL",
-   "marcador_entrada": "9-4, cuarto 1, quedan 7:07",
-   "prob_modelo": 0.5705,
-   "ventaja": 0.0905,
-   "abierta_ts": "2026-12-20T00:19:09+00:00",
-   "comision": 0.35,
-   "contratos": 20,
-   "entrada": 0.48,
-   "objetivo": 0.54,
-   "stop": 0.42,
-   "recorrido": [
-    [
-     "2026-12-20T00:24:09+00:00",
-     0.44
-    ],
-    [
-     "2026-12-20T00:34:09+00:00",
-     0.43
-    ],
-    [
-     "2026-12-20T00:39:09+00:00",
-     0.49
-    ]
-   ],
-   "bid_minimo": 0.43,
-   "bid_maximo": 0.49
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -3810,6 +3776,47 @@
    "cierre_ts": "2026-12-19T23:44:09+00:00",
    "motivo": "stop -12%",
    "ganancia": -1.99
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC19ORLATL",
+   "ticker": "KXNBAGAME-26DEC19ORLATL-ORL",
+   "nombre": "ORL",
+   "rival": "ATL",
+   "marcador_entrada": "9-4, cuarto 1, quedan 7:07",
+   "prob_modelo": 0.5705,
+   "ventaja": 0.0905,
+   "abierta_ts": "2026-12-20T00:19:09+00:00",
+   "comision": 0.35,
+   "contratos": 20,
+   "entrada": 0.48,
+   "objetivo": 0.54,
+   "stop": 0.42,
+   "recorrido": [
+    [
+     "2026-12-20T00:24:09+00:00",
+     0.44
+    ],
+    [
+     "2026-12-20T00:34:09+00:00",
+     0.43
+    ],
+    [
+     "2026-12-20T00:39:09+00:00",
+     0.49
+    ],
+    [
+     "2026-12-20T00:44:09+00:00",
+     0.39
+    ]
+   ],
+   "bid_minimo": 0.39,
+   "bid_maximo": 0.49,
+   "cierre_precio": 0.39,
+   "cierre_ts": "2026-12-20T00:44:09+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -2.49
   }
  ]
 }
