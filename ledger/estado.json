@@ -284,52 +284,18 @@
    "p": 0.3058,
    "kalshi": 0.3085,
    "apertura": 0.3515,
-   "ts": "2026-12-20T01:29:09+00:00",
+   "ts": "2026-12-20T01:34:09+00:00",
    "casas": 0.3031
   },
   "KXNBAGAME-26DEC19LALDEN-DEN": {
    "p": 0.6942,
    "kalshi": 0.6915,
    "apertura": 0.6485,
-   "ts": "2026-12-20T01:29:09+00:00",
+   "ts": "2026-12-20T01:34:09+00:00",
    "casas": 0.6969
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC19CHIDAL",
-   "ticker": "KXNBAGAME-26DEC19CHIDAL-DAL",
-   "nombre": "DAL",
-   "rival": "CHI",
-   "marcador_entrada": "6-0, cuarto 1, quedan 10:04",
-   "prob_modelo": 0.8023,
-   "ventaja": 0.0523,
-   "abierta_ts": "2026-12-20T01:14:09+00:00",
-   "comision": 0.18,
-   "contratos": 13,
-   "entrada": 0.75,
-   "objetivo": 0.84,
-   "stop": 0.66,
-   "recorrido": [
-    [
-     "2026-12-20T01:19:09+00:00",
-     0.79
-    ],
-    [
-     "2026-12-20T01:24:09+00:00",
-     0.81
-    ],
-    [
-     "2026-12-20T01:29:09+00:00",
-     0.82
-    ]
-   ],
-   "bid_minimo": 0.79,
-   "bid_maximo": 0.82
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -3795,6 +3761,47 @@
    "cierre_ts": "2026-12-20T00:44:09+00:00",
    "motivo": "stop -12%",
    "ganancia": -2.49
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC19CHIDAL",
+   "ticker": "KXNBAGAME-26DEC19CHIDAL-DAL",
+   "nombre": "DAL",
+   "rival": "CHI",
+   "marcador_entrada": "6-0, cuarto 1, quedan 10:04",
+   "prob_modelo": 0.8023,
+   "ventaja": 0.0523,
+   "abierta_ts": "2026-12-20T01:14:09+00:00",
+   "comision": 0.18,
+   "contratos": 13,
+   "entrada": 0.75,
+   "objetivo": 0.84,
+   "stop": 0.66,
+   "recorrido": [
+    [
+     "2026-12-20T01:19:09+00:00",
+     0.79
+    ],
+    [
+     "2026-12-20T01:24:09+00:00",
+     0.81
+    ],
+    [
+     "2026-12-20T01:29:09+00:00",
+     0.82
+    ],
+    [
+     "2026-12-20T01:34:09+00:00",
+     0.84
+    ]
+   ],
+   "bid_minimo": 0.79,
+   "bid_maximo": 0.84,
+   "cierre_precio": 0.84,
+   "cierre_ts": "2026-12-20T01:34:09+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 0.99
   }
  ]
 }
