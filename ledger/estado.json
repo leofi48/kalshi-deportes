@@ -354,32 +354,50 @@
    "p": 0.348,
    "kalshi": 0.3416,
    "apertura": 0.325,
-   "ts": "2026-12-20T00:14:09+00:00",
+   "ts": "2026-12-20T00:19:08+00:00",
    "casas": 0.3544
   },
   "KXNBAGAME-26DEC19CHIDAL-DAL": {
    "p": 0.652,
    "kalshi": 0.6584,
    "apertura": 0.675,
-   "ts": "2026-12-20T00:14:09+00:00",
+   "ts": "2026-12-20T00:19:08+00:00",
    "casas": 0.6456
   },
   "KXNBAGAME-26DEC19LALDEN-LAL": {
-   "p": 0.3073,
-   "kalshi": 0.3116,
+   "p": 0.3056,
+   "kalshi": 0.3081,
    "apertura": 0.3515,
-   "ts": "2026-12-20T00:14:09+00:00",
+   "ts": "2026-12-20T00:19:08+00:00",
    "casas": 0.3031
   },
   "KXNBAGAME-26DEC19LALDEN-DEN": {
-   "p": 0.6927,
-   "kalshi": 0.6884,
+   "p": 0.6944,
+   "kalshi": 0.6919,
    "apertura": 0.6485,
-   "ts": "2026-12-20T00:14:09+00:00",
+   "ts": "2026-12-20T00:19:08+00:00",
    "casas": 0.6969
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC19ORLATL",
+   "ticker": "KXNBAGAME-26DEC19ORLATL-ORL",
+   "nombre": "ORL",
+   "rival": "ATL",
+   "marcador_entrada": "9-4, cuarto 1, quedan 7:07",
+   "prob_modelo": 0.5705,
+   "ventaja": 0.0905,
+   "abierta_ts": "2026-12-20T00:19:09+00:00",
+   "comision": 0.35,
+   "contratos": 20,
+   "entrada": 0.48,
+   "objetivo": 0.54,
+   "stop": 0.42
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
