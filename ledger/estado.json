@@ -281,7 +281,25 @@
    "casas": 0.6851
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC19LALDEN",
+   "ticker": "KXNBAGAME-26DEC19LALDEN-DEN",
+   "nombre": "DEN",
+   "rival": "LAL",
+   "marcador_entrada": "24-17, cuarto 1, quedan 2:52",
+   "prob_modelo": 0.8407,
+   "ventaja": 0.0807,
+   "abierta_ts": "2026-12-20T02:29:10+00:00",
+   "comision": 0.17,
+   "contratos": 13,
+   "entrada": 0.76,
+   "objetivo": 0.86,
+   "stop": 0.67
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
