@@ -267,41 +267,7 @@
    "casas": 0.6851
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC19LALDEN",
-   "ticker": "KXNBAGAME-26DEC19LALDEN-DEN",
-   "nombre": "DEN",
-   "rival": "LAL",
-   "marcador_entrada": "24-17, cuarto 1, quedan 2:52",
-   "prob_modelo": 0.8407,
-   "ventaja": 0.0807,
-   "abierta_ts": "2026-12-20T02:29:10+00:00",
-   "comision": 0.17,
-   "contratos": 13,
-   "entrada": 0.76,
-   "objetivo": 0.86,
-   "stop": 0.67,
-   "recorrido": [
-    [
-     "2026-12-20T02:34:09+00:00",
-     0.77
-    ],
-    [
-     "2026-12-20T02:44:09+00:00",
-     0.71
-    ],
-    [
-     "2026-12-20T02:49:09+00:00",
-     0.7
-    ]
-   ],
-   "bid_minimo": 0.7,
-   "bid_maximo": 0.77
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -3808,6 +3774,47 @@
    "cierre_ts": "2026-12-20T01:34:09+00:00",
    "motivo": "venta +12%",
    "ganancia": 0.99
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC19LALDEN",
+   "ticker": "KXNBAGAME-26DEC19LALDEN-DEN",
+   "nombre": "DEN",
+   "rival": "LAL",
+   "marcador_entrada": "24-17, cuarto 1, quedan 2:52",
+   "prob_modelo": 0.8407,
+   "ventaja": 0.0807,
+   "abierta_ts": "2026-12-20T02:29:10+00:00",
+   "comision": 0.17,
+   "contratos": 13,
+   "entrada": 0.76,
+   "objetivo": 0.86,
+   "stop": 0.67,
+   "recorrido": [
+    [
+     "2026-12-20T02:34:09+00:00",
+     0.77
+    ],
+    [
+     "2026-12-20T02:44:09+00:00",
+     0.71
+    ],
+    [
+     "2026-12-20T02:49:09+00:00",
+     0.7
+    ],
+    [
+     "2026-12-20T02:54:09+00:00",
+     0.54
+    ]
+   ],
+   "bid_minimo": 0.54,
+   "bid_maximo": 0.77,
+   "cierre_precio": 0.54,
+   "cierre_ts": "2026-12-20T02:54:09+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -3.26
   }
  ]
 }
