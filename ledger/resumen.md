@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | MEM vs PHX | 71¢ | 80¢ | 62¢ | 14 |
 
 ## Últimas cerradas
 
