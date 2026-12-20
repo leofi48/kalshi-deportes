@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | TOR vs HOU | 30¢ | 34¢ | 26¢ | 33 |
 
 ## Últimas cerradas
 
