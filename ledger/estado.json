@@ -284,18 +284,36 @@
    "p": 0.3041,
    "kalshi": 0.305,
    "apertura": 0.3515,
-   "ts": "2026-12-20T01:09:09+00:00",
+   "ts": "2026-12-20T01:14:08+00:00",
    "casas": 0.3031
   },
   "KXNBAGAME-26DEC19LALDEN-DEN": {
    "p": 0.6959,
    "kalshi": 0.695,
    "apertura": 0.6485,
-   "ts": "2026-12-20T01:09:09+00:00",
+   "ts": "2026-12-20T01:14:08+00:00",
    "casas": 0.6969
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC19CHIDAL",
+   "ticker": "KXNBAGAME-26DEC19CHIDAL-DAL",
+   "nombre": "DAL",
+   "rival": "CHI",
+   "marcador_entrada": "6-0, cuarto 1, quedan 10:04",
+   "prob_modelo": 0.8023,
+   "ventaja": 0.0523,
+   "abierta_ts": "2026-12-20T01:14:09+00:00",
+   "comision": 0.18,
+   "contratos": 13,
+   "entrada": 0.75,
+   "objetivo": 0.84,
+   "stop": 0.66
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
