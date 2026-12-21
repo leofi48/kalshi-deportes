@@ -368,18 +368,36 @@
    "p": 0.633,
    "kalshi": 0.6368,
    "apertura": 0.645,
-   "ts": "2026-12-21T01:25:55+00:00",
+   "ts": "2026-12-21T01:30:55+00:00",
    "casas": 0.6292
   },
   "KXNBAGAME-26DEC20INDLAC-LAC": {
    "p": 0.367,
    "kalshi": 0.3632,
    "apertura": 0.355,
-   "ts": "2026-12-21T01:25:55+00:00",
+   "ts": "2026-12-21T01:30:55+00:00",
    "casas": 0.3708
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC20DETBOS",
+   "ticker": "KXNBAGAME-26DEC20DETBOS-DET",
+   "nombre": "DET",
+   "rival": "BOS",
+   "marcador_entrada": "26-19, cuarto 1, quedan 4:24",
+   "prob_modelo": 0.4959,
+   "ventaja": 0.0959,
+   "abierta_ts": "2026-12-21T01:30:56+00:00",
+   "comision": 0.41,
+   "contratos": 24,
+   "entrada": 0.4,
+   "objetivo": 0.45,
+   "stop": 0.35
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
