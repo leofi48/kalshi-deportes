@@ -365,49 +365,7 @@
    "casas": 0.3708
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC20INDLAC",
-   "ticker": "KXNBAGAME-26DEC20INDLAC-IND",
-   "nombre": "IND",
-   "rival": "LAC",
-   "marcador_entrada": "20-16, cuarto 1, quedan 6:21",
-   "prob_modelo": 0.7405,
-   "ventaja": 0.0505,
-   "abierta_ts": "2026-12-21T03:20:56+00:00",
-   "comision": 0.21,
-   "contratos": 14,
-   "entrada": 0.69,
-   "objetivo": 0.78,
-   "stop": 0.61,
-   "recorrido": [
-    [
-     "2026-12-21T03:21:19+00:00",
-     0.68
-    ],
-    [
-     "2026-12-21T03:26:19+00:00",
-     0.63
-    ],
-    [
-     "2026-12-21T03:36:19+00:00",
-     0.66
-    ],
-    [
-     "2026-12-21T03:41:19+00:00",
-     0.68
-    ],
-    [
-     "2026-12-21T03:46:19+00:00",
-     0.66
-    ]
-   ],
-   "bid_minimo": 0.63,
-   "bid_maximo": 0.68
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -4133,6 +4091,55 @@
    "cierre_ts": "2026-12-21T01:35:55+00:00",
    "motivo": "venta +12%",
    "ganancia": 0.79
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC20INDLAC",
+   "ticker": "KXNBAGAME-26DEC20INDLAC-IND",
+   "nombre": "IND",
+   "rival": "LAC",
+   "marcador_entrada": "20-16, cuarto 1, quedan 6:21",
+   "prob_modelo": 0.7405,
+   "ventaja": 0.0505,
+   "abierta_ts": "2026-12-21T03:20:56+00:00",
+   "comision": 0.21,
+   "contratos": 14,
+   "entrada": 0.69,
+   "objetivo": 0.78,
+   "stop": 0.61,
+   "recorrido": [
+    [
+     "2026-12-21T03:21:19+00:00",
+     0.68
+    ],
+    [
+     "2026-12-21T03:26:19+00:00",
+     0.63
+    ],
+    [
+     "2026-12-21T03:36:19+00:00",
+     0.66
+    ],
+    [
+     "2026-12-21T03:41:19+00:00",
+     0.68
+    ],
+    [
+     "2026-12-21T03:46:19+00:00",
+     0.66
+    ],
+    [
+     "2026-12-21T03:51:19+00:00",
+     0.59
+    ]
+   ],
+   "bid_minimo": 0.59,
+   "bid_maximo": 0.68,
+   "cierre_precio": 0.59,
+   "cierre_ts": "2026-12-21T03:51:19+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -1.85
   }
  ]
 }
