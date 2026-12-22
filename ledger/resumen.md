@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | MIL vs SA | 35¢ | 40¢ | 31¢ | 28 |
 
 ## Últimas cerradas
 
