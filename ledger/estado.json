@@ -1,131 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC18CLEDET-CLE": {
-   "p": 0.5085,
-   "kalshi": 0.5126,
-   "apertura": 0.4975,
-   "ts": "2026-12-19T00:37:33+00:00",
-   "casas": 0.5044
-  },
-  "KXNBAGAME-26DEC18CLEDET-DET": {
-   "p": 0.4915,
-   "kalshi": 0.4874,
-   "apertura": 0.5025,
-   "ts": "2026-12-19T00:37:33+00:00",
-   "casas": 0.4956
-  },
-  "KXNBAGAME-26DEC18ORLBKN-ORL": {
-   "p": 0.5723,
-   "kalshi": 0.575,
-   "apertura": 0.63,
-   "ts": "2026-12-19T00:37:33+00:00",
-   "casas": 0.5696
-  },
-  "KXNBAGAME-26DEC18ORLBKN-BKN": {
-   "p": 0.4277,
-   "kalshi": 0.425,
-   "apertura": 0.37,
-   "ts": "2026-12-19T00:37:33+00:00",
-   "casas": 0.4304
-  },
-  "KXNBAGAME-26DEC18UTABOS-UTA": {
-   "p": 0.1721,
-   "kalshi": 0.165,
-   "apertura": 0.155,
-   "ts": "2026-12-19T00:37:33+00:00",
-   "casas": 0.1793
-  },
-  "KXNBAGAME-26DEC18UTABOS-BOS": {
-   "p": 0.8279,
-   "kalshi": 0.835,
-   "apertura": 0.845,
-   "ts": "2026-12-19T00:37:33+00:00",
-   "casas": 0.8207
-  },
-  "KXNBAGAME-26DEC18CHISAS-CHI": {
-   "p": 0.1758,
-   "kalshi": 0.175,
-   "apertura": 0.175,
-   "ts": "2026-12-19T01:07:52+00:00",
-   "casas": 0.1767
-  },
-  "KXNBAGAME-26DEC18CHISAS-SAS": {
-   "p": 0.8242,
-   "kalshi": 0.825,
-   "apertura": 0.825,
-   "ts": "2026-12-19T01:07:52+00:00",
-   "casas": 0.8233
-  },
-  "KXNBAGAME-26DEC18HOUMEM-HOU": {
-   "p": 0.6559,
-   "kalshi": 0.6584,
-   "apertura": 0.645,
-   "ts": "2026-12-19T01:07:52+00:00",
-   "casas": 0.6534
-  },
-  "KXNBAGAME-26DEC18HOUMEM-MEM": {
-   "p": 0.3441,
-   "kalshi": 0.3416,
-   "apertura": 0.355,
-   "ts": "2026-12-19T01:07:52+00:00",
-   "casas": 0.3466
-  },
-  "KXNBAGAME-26DEC18LACMIA-LAC": {
-   "p": 0.2317,
-   "kalshi": 0.225,
-   "apertura": 0.175,
-   "ts": "2026-12-19T01:12:53+00:00",
-   "casas": 0.2384
-  },
-  "KXNBAGAME-26DEC18LACMIA-MIA": {
-   "p": 0.7683,
-   "kalshi": 0.775,
-   "apertura": 0.825,
-   "ts": "2026-12-19T01:12:53+00:00",
-   "casas": 0.7616
-  },
-  "KXNBAGAME-26DEC18LALMIN-LAL": {
-   "p": 0.487,
-   "kalshi": 0.485,
-   "apertura": 0.43,
-   "ts": "2026-12-19T01:07:52+00:00",
-   "casas": 0.489
-  },
-  "KXNBAGAME-26DEC18LALMIN-MIN": {
-   "p": 0.513,
-   "kalshi": 0.515,
-   "apertura": 0.57,
-   "ts": "2026-12-19T01:07:52+00:00",
-   "casas": 0.511
-  },
-  "KXNBAGAME-26DEC18PHXMIL-PHX": {
-   "p": 0.7079,
-   "kalshi": 0.715,
-   "apertura": 0.695,
-   "ts": "2026-12-19T01:07:52+00:00",
-   "casas": 0.7008
-  },
-  "KXNBAGAME-26DEC18PHXMIL-MIL": {
-   "p": 0.2921,
-   "kalshi": 0.285,
-   "apertura": 0.305,
-   "ts": "2026-12-19T01:07:52+00:00",
-   "casas": 0.2992
-  },
-  "KXNBAGAME-26DEC18SACNOP-SAC": {
-   "p": 0.2698,
-   "kalshi": 0.265,
-   "apertura": 0.265,
-   "ts": "2026-12-19T01:07:52+00:00",
-   "casas": 0.2746
-  },
-  "KXNBAGAME-26DEC18SACNOP-NOP": {
-   "p": 0.7302,
-   "kalshi": 0.735,
-   "apertura": 0.735,
-   "ts": "2026-12-19T01:07:52+00:00",
-   "casas": 0.7254
-  },
   "KXNBAGAME-26DEC19PORCHA-POR": {
    "p": 0.5941,
    "kalshi": 0.585,
@@ -438,56 +312,65 @@
    "p": 0.2221,
    "kalshi": 0.215,
    "apertura": 0.2139,
-   "ts": "2026-12-22T00:26:50+00:00",
+   "ts": "2026-12-22T01:19:29+00:00",
    "casas": 0.2293
   },
   "KXNBAGAME-26DEC21INDLAL-LAL": {
    "p": 0.7779,
    "kalshi": 0.785,
    "apertura": 0.7861,
-   "ts": "2026-12-22T00:26:50+00:00",
+   "ts": "2026-12-22T01:19:29+00:00",
    "casas": 0.7707
   },
   "KXNBAGAME-26DEC21DENLAC-DEN": {
-   "p": 0.7992,
+   "p": 0.7955,
    "kalshi": 0.805,
    "apertura": 0.785,
-   "ts": "2026-12-22T00:26:50+00:00",
-   "casas": 0.7934
+   "ts": "2026-12-22T01:19:29+00:00",
+   "casas": 0.786
   },
   "KXNBAGAME-26DEC21DENLAC-LAC": {
-   "p": 0.2008,
+   "p": 0.2045,
    "kalshi": 0.195,
    "apertura": 0.215,
-   "ts": "2026-12-22T00:26:50+00:00",
-   "casas": 0.2066
+   "ts": "2026-12-22T01:19:29+00:00",
+   "casas": 0.214
   }
  },
  "abiertas": [
   {
    "modo": "practica",
    "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC21PHICHA",
-   "ticker": "KXNBAGAME-26DEC21PHICHA-PHI",
-   "nombre": "PHI",
-   "rival": "CHA",
-   "marcador_entrada": "21-13, cuarto 1, quedan 6:30",
-   "prob_modelo": 0.7565,
-   "ventaja": 0.0665,
-   "abierta_ts": "2026-12-22T00:21:50+00:00",
+   "evento": "KXNBAGAME-26DEC21PORBKN",
+   "ticker": "KXNBAGAME-26DEC21PORBKN-BKN",
+   "nombre": "BKN",
+   "rival": "POR",
+   "marcador_entrada": "41-35, cuarto 2, quedan 8:01",
+   "prob_modelo": 0.4936,
+   "ventaja": 0.0836,
+   "abierta_ts": "2026-12-22T01:19:30+00:00",
+   "comision": 0.41,
+   "contratos": 24,
+   "entrada": 0.41,
+   "objetivo": 0.46,
+   "stop": 0.36
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC21NYKCLE",
+   "ticker": "KXNBAGAME-26DEC21NYKCLE-CLE",
+   "nombre": "CLE",
+   "rival": "NY",
+   "marcador_entrada": "53-47, cuarto 2, quedan 0.0",
+   "prob_modelo": 0.7702,
+   "ventaja": 0.0702,
+   "abierta_ts": "2026-12-22T01:19:30+00:00",
    "comision": 0.21,
    "contratos": 14,
-   "entrada": 0.69,
-   "objetivo": 0.78,
-   "stop": 0.61,
-   "recorrido": [
-    [
-     "2026-12-22T00:26:51+00:00",
-     0.64
-    ]
-   ],
-   "bid_minimo": 0.64,
-   "bid_maximo": 0.64
+   "entrada": 0.7,
+   "objetivo": 0.79,
+   "stop": 0.62
   }
  ],
  "cerradas": [
@@ -4264,6 +4147,39 @@
    "cierre_ts": "2026-12-21T03:51:19+00:00",
    "motivo": "stop -12%",
    "ganancia": -1.85
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC21PHICHA",
+   "ticker": "KXNBAGAME-26DEC21PHICHA-PHI",
+   "nombre": "PHI",
+   "rival": "CHA",
+   "marcador_entrada": "21-13, cuarto 1, quedan 6:30",
+   "prob_modelo": 0.7565,
+   "ventaja": 0.0665,
+   "abierta_ts": "2026-12-22T00:21:50+00:00",
+   "comision": 0.21,
+   "contratos": 14,
+   "entrada": 0.69,
+   "objetivo": 0.78,
+   "stop": 0.61,
+   "recorrido": [
+    [
+     "2026-12-22T00:26:51+00:00",
+     0.64
+    ],
+    [
+     "2026-12-22T01:19:30+00:00",
+     0.38
+    ]
+   ],
+   "bid_minimo": 0.38,
+   "bid_maximo": 0.64,
+   "cierre_precio": 0.38,
+   "cierre_ts": "2026-12-22T01:19:30+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -4.79
   }
  ]
 }
