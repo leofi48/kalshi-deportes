@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | MIA vs CHI | 85¢ | 96¢ | 75¢ | 11 |
 
 ## Últimas cerradas
 
