@@ -309,31 +309,31 @@
    "casas": 0.7353
   },
   "KXNBAGAME-26DEC21INDLAL-IND": {
-   "p": 0.2221,
-   "kalshi": 0.215,
+   "p": 0.2241,
+   "kalshi": 0.2189,
    "apertura": 0.2139,
-   "ts": "2026-12-22T01:39:30+00:00",
+   "ts": "2026-12-22T01:44:29+00:00",
    "casas": 0.2293
   },
   "KXNBAGAME-26DEC21INDLAL-LAL": {
-   "p": 0.7779,
-   "kalshi": 0.785,
+   "p": 0.7759,
+   "kalshi": 0.7811,
    "apertura": 0.7861,
-   "ts": "2026-12-22T01:39:30+00:00",
+   "ts": "2026-12-22T01:44:29+00:00",
    "casas": 0.7707
   },
   "KXNBAGAME-26DEC21DENLAC-DEN": {
    "p": 0.7945,
    "kalshi": 0.803,
    "apertura": 0.785,
-   "ts": "2026-12-22T01:39:30+00:00",
+   "ts": "2026-12-22T01:44:29+00:00",
    "casas": 0.786
   },
   "KXNBAGAME-26DEC21DENLAC-LAC": {
    "p": 0.2055,
    "kalshi": 0.197,
    "apertura": 0.215,
-   "ts": "2026-12-22T01:39:30+00:00",
+   "ts": "2026-12-22T01:44:29+00:00",
    "casas": 0.214
   }
  },
@@ -362,6 +362,23 @@
    ],
    "bid_minimo": 0.89,
    "bid_maximo": 0.89
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC21MEMNOP",
+   "ticker": "KXNBAGAME-26DEC21MEMNOP-MEM",
+   "nombre": "MEM",
+   "rival": "NO",
+   "marcador_entrada": "34-28, cuarto 2, quedan 8:55",
+   "prob_modelo": 0.7858,
+   "ventaja": 0.0658,
+   "abierta_ts": "2026-12-22T01:44:30+00:00",
+   "comision": 0.19,
+   "contratos": 13,
+   "entrada": 0.72,
+   "objetivo": 0.81,
+   "stop": 0.63
   }
  ],
  "cerradas": [

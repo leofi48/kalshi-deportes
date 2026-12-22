@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | MIA vs CHI | 85¢ | 96¢ | 75¢ | 11 |
+| nba | MEM vs NO | 72¢ | 81¢ | 63¢ | 13 |
 
 ## Últimas cerradas
 
