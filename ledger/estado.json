@@ -309,53 +309,35 @@
    "casas": 0.7353
   },
   "KXNBAGAME-26DEC21INDLAL-IND": {
-   "p": 0.2221,
-   "kalshi": 0.215,
+   "p": 0.2271,
+   "kalshi": 0.225,
    "apertura": 0.2139,
-   "ts": "2026-12-22T02:54:29+00:00",
+   "ts": "2026-12-22T02:59:29+00:00",
    "casas": 0.2293
   },
   "KXNBAGAME-26DEC21INDLAL-LAL": {
-   "p": 0.7779,
-   "kalshi": 0.785,
+   "p": 0.7729,
+   "kalshi": 0.775,
    "apertura": 0.7861,
-   "ts": "2026-12-22T02:54:29+00:00",
+   "ts": "2026-12-22T02:59:29+00:00",
    "casas": 0.7707
   },
   "KXNBAGAME-26DEC21DENLAC-DEN": {
    "p": 0.7905,
    "kalshi": 0.795,
    "apertura": 0.785,
-   "ts": "2026-12-22T02:54:29+00:00",
+   "ts": "2026-12-22T02:59:29+00:00",
    "casas": 0.786
   },
   "KXNBAGAME-26DEC21DENLAC-LAC": {
    "p": 0.2095,
    "kalshi": 0.205,
    "apertura": 0.215,
-   "ts": "2026-12-22T02:54:29+00:00",
+   "ts": "2026-12-22T02:59:29+00:00",
    "casas": 0.214
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC21MILSAS",
-   "ticker": "KXNBAGAME-26DEC21MILSAS-MIL",
-   "nombre": "MIL",
-   "rival": "SA",
-   "marcador_entrada": "87-86, cuarto 4, quedan 9:10",
-   "prob_modelo": 0.4118,
-   "ventaja": 0.0618,
-   "abierta_ts": "2026-12-22T02:54:30+00:00",
-   "comision": 0.45,
-   "contratos": 28,
-   "entrada": 0.35,
-   "objetivo": 0.4,
-   "stop": 0.31
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -4352,6 +4334,35 @@
    "cierre_ts": "2026-12-22T02:34:30+00:00",
    "motivo": "venta +12%",
    "ganancia": 1.11
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC21MILSAS",
+   "ticker": "KXNBAGAME-26DEC21MILSAS-MIL",
+   "nombre": "MIL",
+   "rival": "SA",
+   "marcador_entrada": "87-86, cuarto 4, quedan 9:10",
+   "prob_modelo": 0.4118,
+   "ventaja": 0.0618,
+   "abierta_ts": "2026-12-22T02:54:30+00:00",
+   "comision": 0.45,
+   "contratos": 28,
+   "entrada": 0.35,
+   "objetivo": 0.4,
+   "stop": 0.31,
+   "recorrido": [
+    [
+     "2026-12-22T02:59:30+00:00",
+     0.25
+    ]
+   ],
+   "bid_minimo": 0.25,
+   "bid_maximo": 0.25,
+   "cierre_precio": 0.25,
+   "cierre_ts": "2026-12-22T02:59:30+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -3.62
   }
  ]
 }
