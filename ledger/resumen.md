@@ -1,19 +1,18 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$155.07** · 111 apuestas cerradas · 50 ganadas · 61 perdidas
+**Total: -$152.44** · 114 apuestas cerradas · 53 ganadas · 61 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| nba | BKN vs POR | 41¢ | 46¢ | 36¢ | 24 |
-| nba | CLE vs NY | 70¢ | 79¢ | 62¢ | 14 |
-| nba | PHX vs MIN | 40¢ | 45¢ | 35¢ | 24 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-22 01:29 UTC | PHX vs MIN | 40¢ → 45¢ | venta +12% | +$0.79 |
+| 2026-12-22 01:29 UTC | CLE vs NY | 70¢ → 79¢ | venta +12% | +$1.05 |
+| 2026-12-22 01:29 UTC | BKN vs POR | 41¢ → 46¢ | venta +12% | +$0.79 |
 | 2026-12-22 01:19 UTC | PHI vs CHA | 69¢ → 38¢ | stop -12% | -$4.79 |
 | 2026-12-21 03:51 UTC | IND vs LAC | 69¢ → 59¢ | stop -12% | -$1.85 |
 | 2026-12-21 01:35 UTC | DET vs BOS | 40¢ → 45¢ | venta +12% | +$0.79 |
@@ -41,6 +40,3 @@
 | 2026-12-18 02:35 UTC | DEN vs ATL | 69¢ → 78¢ | venta +12% | +$1.05 |
 | 2026-12-18 00:35 UTC | PHI vs DAL | 78¢ → 66¢ | stop -12% | -$1.78 |
 | 2026-12-18 00:25 UTC | POR vs IND | 58¢ → 65¢ | venta +12% | +$0.90 |
-| 2026-12-17 03:09 UTC | LAL vs MIN | 71¢ → 80¢ | venta +12% | +$1.05 |
-| 2026-12-17 02:09 UTC | BOS vs WSH | 83¢ → 66¢ | stop -12% | -$2.35 |
-| 2026-12-17 02:04 UTC | NY vs NO | 76¢ → 86¢ | venta +12% | +$1.13 |
