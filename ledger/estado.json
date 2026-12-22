@@ -337,7 +337,25 @@
    "casas": 0.2228
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC21INDLAL",
+   "ticker": "KXNBAGAME-26DEC21INDLAL-LAL",
+   "nombre": "LAL",
+   "rival": "IND",
+   "marcador_entrada": "42-36, cuarto 2, quedan 5:55",
+   "prob_modelo": 0.8757,
+   "ventaja": 0.0557,
+   "abierta_ts": "2026-12-22T03:54:30+00:00",
+   "comision": 0.13,
+   "contratos": 12,
+   "entrada": 0.82,
+   "objetivo": 0.92,
+   "stop": 0.72
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
