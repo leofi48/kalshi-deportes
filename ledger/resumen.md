@@ -8,6 +8,7 @@
 |---|---|---|---|---|---|
 | nba | BKN vs POR | 41¢ | 46¢ | 36¢ | 24 |
 | nba | CLE vs NY | 70¢ | 79¢ | 62¢ | 14 |
+| nba | PHX vs MIN | 40¢ | 45¢ | 35¢ | 24 |
 
 ## Últimas cerradas
 
