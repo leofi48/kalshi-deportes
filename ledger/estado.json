@@ -323,45 +323,7 @@
    "casas": 0.4193
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC22DALGSW",
-   "ticker": "KXNBAGAME-26DEC22DALGSW-DAL",
-   "nombre": "DAL",
-   "rival": "GS",
-   "marcador_entrada": "47-39, cuarto 2, quedan 6:05",
-   "prob_modelo": 0.8197,
-   "ventaja": 0.0597,
-   "abierta_ts": "2026-12-23T04:29:50+00:00",
-   "comision": 0.17,
-   "contratos": 13,
-   "entrada": 0.76,
-   "objetivo": 0.86,
-   "stop": 0.67,
-   "recorrido": [
-    [
-     "2026-12-23T04:34:50+00:00",
-     0.72
-    ],
-    [
-     "2026-12-23T04:39:50+00:00",
-     0.76
-    ],
-    [
-     "2026-12-23T04:44:50+00:00",
-     0.75
-    ],
-    [
-     "2026-12-23T04:49:50+00:00",
-     0.76
-    ]
-   ],
-   "bid_minimo": 0.72,
-   "bid_maximo": 0.76
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -4490,6 +4452,51 @@
    "cierre_ts": "2026-12-23T02:14:34+00:00",
    "motivo": "venta +12%",
    "ganancia": 0.89
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC22DALGSW",
+   "ticker": "KXNBAGAME-26DEC22DALGSW-DAL",
+   "nombre": "DAL",
+   "rival": "GS",
+   "marcador_entrada": "47-39, cuarto 2, quedan 6:05",
+   "prob_modelo": 0.8197,
+   "ventaja": 0.0597,
+   "abierta_ts": "2026-12-23T04:29:50+00:00",
+   "comision": 0.17,
+   "contratos": 13,
+   "entrada": 0.76,
+   "objetivo": 0.86,
+   "stop": 0.67,
+   "recorrido": [
+    [
+     "2026-12-23T04:34:50+00:00",
+     0.72
+    ],
+    [
+     "2026-12-23T04:39:50+00:00",
+     0.76
+    ],
+    [
+     "2026-12-23T04:44:50+00:00",
+     0.75
+    ],
+    [
+     "2026-12-23T04:49:50+00:00",
+     0.76
+    ],
+    [
+     "2026-12-23T05:04:50+00:00",
+     0.87
+    ]
+   ],
+   "bid_minimo": 0.72,
+   "bid_maximo": 0.87,
+   "cierre_precio": 0.86,
+   "cierre_ts": "2026-12-23T05:04:50+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 1.13
   }
  ]
 }
