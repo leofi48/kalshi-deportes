@@ -323,7 +323,25 @@
    "casas": 0.4193
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC22DALGSW",
+   "ticker": "KXNBAGAME-26DEC22DALGSW-DAL",
+   "nombre": "DAL",
+   "rival": "GS",
+   "marcador_entrada": "47-39, cuarto 2, quedan 6:05",
+   "prob_modelo": 0.8197,
+   "ventaja": 0.0597,
+   "abierta_ts": "2026-12-23T04:29:50+00:00",
+   "comision": 0.17,
+   "contratos": 13,
+   "entrada": 0.76,
+   "objetivo": 0.86,
+   "stop": 0.67
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
