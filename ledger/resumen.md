@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | WSH vs TOR | 58¢ | 65¢ | 51¢ | 17 |
 
 ## Últimas cerradas
 
