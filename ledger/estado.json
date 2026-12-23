@@ -1,19 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC19LALDEN-LAL": {
-   "p": 0.3199,
-   "kalshi": 0.325,
-   "apertura": 0.3515,
-   "ts": "2026-12-20T02:09:08+00:00",
-   "casas": 0.3149
-  },
-  "KXNBAGAME-26DEC19LALDEN-DEN": {
-   "p": 0.6801,
-   "kalshi": 0.675,
-   "apertura": 0.6485,
-   "ts": "2026-12-20T02:09:08+00:00",
-   "casas": 0.6851
-  },
   "KXNBAGAME-26DEC20WASBKN-WAS": {
    "p": 0.4892,
    "kalshi": 0.485,
@@ -326,18 +312,36 @@
    "p": 0.5828,
    "kalshi": 0.585,
    "apertura": 0.415,
-   "ts": "2026-12-23T02:04:33+00:00",
+   "ts": "2026-12-23T02:09:33+00:00",
    "casas": 0.5807
   },
   "KXNBAGAME-26DEC22DALGSW-GSW": {
    "p": 0.4172,
    "kalshi": 0.415,
    "apertura": 0.585,
-   "ts": "2026-12-23T02:04:33+00:00",
+   "ts": "2026-12-23T02:09:33+00:00",
    "casas": 0.4193
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC22DETOKC",
+   "ticker": "KXNBAGAME-26DEC22DETOKC-DET",
+   "nombre": "DET",
+   "rival": "OKC",
+   "marcador_entrada": "57-54, cuarto 2, quedan 2:58",
+   "prob_modelo": 0.6291,
+   "ventaja": 0.0691,
+   "abierta_ts": "2026-12-23T02:09:33+00:00",
+   "comision": 0.3,
+   "contratos": 17,
+   "entrada": 0.56,
+   "objetivo": 0.63,
+   "stop": 0.49
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
