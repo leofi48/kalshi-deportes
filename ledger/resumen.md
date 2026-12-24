@@ -4,7 +4,10 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | ATL vs DET | 70¢ | 79¢ | 62¢ | 14 |
+| nba | CLE vs WSH | 83¢ | 93¢ | 73¢ | 12 |
 
 ## Últimas cerradas
 
