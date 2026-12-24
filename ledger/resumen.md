@@ -1,18 +1,18 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$154.90** · 122 apuestas cerradas · 58 ganadas · 64 perdidas
+**Total: -$158.33** · 123 apuestas cerradas · 58 ganadas · 65 perdidas
 
 ## Abiertas
 
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | CLE vs WSH | 83¢ | 93¢ | 73¢ | 12 |
-| nba | CHA vs ORL | 47¢ | 53¢ | 41¢ | 21 |
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-24 00:30 UTC | CHA vs ORL | 47¢ → 34¢ | stop -12% | -$3.43 |
 | 2026-12-24 00:25 UTC | ATL vs DET | 70¢ → 60¢ | stop -12% | -$1.85 |
 | 2026-12-23 05:04 UTC | DAL vs GS | 76¢ → 86¢ | venta +12% | +$1.13 |
 | 2026-12-23 02:14 UTC | DET vs OKC | 56¢ → 63¢ | venta +12% | +$0.89 |
@@ -42,4 +42,3 @@
 | 2026-12-19 01:27 UTC | HOU vs MEM | 72¢ → 81¢ | venta +12% | +$0.98 |
 | 2026-12-19 01:22 UTC | LAL vs MIN | 55¢ → 43¢ | stop -12% | -$2.79 |
 | 2026-12-19 01:22 UTC | MIL vs PHX | 29¢ → 26¢ | stop -12% | -$1.98 |
-| 2026-12-19 01:12 UTC | TOR vs GS | 45¢ → 51¢ | venta +12% | +$0.93 |
