@@ -1,17 +1,18 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$168.07** · 130 apuestas cerradas · 61 ganadas · 69 perdidas
+**Total: -$166.94** · 131 apuestas cerradas · 62 ganadas · 69 perdidas
 
 ## Abiertas
 
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
-| nba | MEM vs TOR | 76¢ | 86¢ | 67¢ | 13 |
+| nba | OKC vs NO | 63¢ | 71¢ | 55¢ | 15 |
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-24 01:50 UTC | MEM vs TOR | 76¢ → 86¢ | venta +12% | +$1.13 |
 | 2026-12-24 01:35 UTC | MIL vs MIN | 24¢ → 20¢ | stop -12% | -$2.63 |
 | 2026-12-24 01:35 UTC | POR vs BOS | 32¢ → 36¢ | venta +12% | +$0.76 |
 | 2026-12-24 01:25 UTC | UTAH vs NY | 40¢ → 45¢ | venta +12% | +$0.79 |
@@ -41,4 +42,3 @@
 | 2026-12-20 20:50 UTC | TOR vs HOU | 30¢ → 26¢ | stop -12% | -$2.26 |
 | 2026-12-20 02:54 UTC | DEN vs LAL | 76¢ → 54¢ | stop -12% | -$3.26 |
 | 2026-12-20 01:34 UTC | DAL vs CHI | 75¢ → 84¢ | venta +12% | +$0.99 |
-| 2026-12-20 00:44 UTC | ORL vs ATL | 48¢ → 39¢ | stop -12% | -$2.49 |
