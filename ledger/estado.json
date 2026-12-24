@@ -393,7 +393,25 @@
    "casas": 0.3429
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC23DALSAC",
+   "ticker": "KXNBAGAME-26DEC23DALSAC-SAC",
+   "nombre": "SAC",
+   "rival": "DAL",
+   "marcador_entrada": "87-85, cuarto 3, quedan 1:03",
+   "prob_modelo": 0.4945,
+   "ventaja": 0.0945,
+   "abierta_ts": "2026-12-24T05:00:26+00:00",
+   "comision": 0.41,
+   "contratos": 24,
+   "entrada": 0.4,
+   "objetivo": 0.45,
+   "stop": 0.35
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",

@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | SAC vs DAL | 40¢ | 45¢ | 35¢ | 24 |
 
 ## Últimas cerradas
 
