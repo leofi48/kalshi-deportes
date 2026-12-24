@@ -7,6 +7,8 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | CLE vs WSH | 83¢ | 93¢ | 73¢ | 12 |
+| nba | PHI vs HOU | 32¢ | 36¢ | 28¢ | 31 |
+| nba | CHI vs MIA | 28¢ | 32¢ | 25¢ | 35 |
 
 ## Últimas cerradas
 
