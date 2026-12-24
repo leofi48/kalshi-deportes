@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$170.61** · 135 apuestas cerradas · 64 ganadas · 71 perdidas
+**Total: -$174.48** · 136 apuestas cerradas · 64 ganadas · 72 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| nba | SAC vs DAL | 40¢ | 45¢ | 35¢ | 24 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-24 05:05 UTC | SAC vs DAL | 40¢ → 27¢ | stop -12% | -$3.87 |
 | 2026-12-24 04:00 UTC | GS vs LAC | 73¢ → 57¢ | stop -12% | -$2.49 |
 | 2026-12-24 03:30 UTC | LAL vs DEN | 70¢ → 51¢ | stop -12% | -$3.12 |
 | 2026-12-24 02:35 UTC | PHX vs IND | 73¢ → 82¢ | venta +12% | +$0.99 |
@@ -41,4 +40,3 @@
 | 2026-12-21 01:35 UTC | DET vs BOS | 40¢ → 45¢ | venta +12% | +$0.79 |
 | 2026-12-21 00:20 UTC | OKC vs ATL | 59¢ → 66¢ | venta +12% | +$0.84 |
 | 2026-12-20 23:25 UTC | UTAH vs CLE | 34¢ → 38¢ | venta +12% | +$0.70 |
-| 2026-12-20 21:50 UTC | BKN vs WSH | 69¢ → 60¢ | stop -12% | -$1.71 |
