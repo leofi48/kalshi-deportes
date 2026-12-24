@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | LAL vs DEN | 70¢ | 79¢ | 62¢ | 14 |
 
 ## Últimas cerradas
 

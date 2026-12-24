@@ -379,21 +379,39 @@
    "casas": 0.5731
   },
   "KXNBAGAME-26DEC23GSWLAC-GSW": {
-   "p": 0.6602,
-   "kalshi": 0.6633,
+   "p": 0.6611,
+   "kalshi": 0.665,
    "apertura": 0.6111,
-   "ts": "2026-12-24T03:20:04+00:00",
+   "ts": "2026-12-24T03:25:04+00:00",
    "casas": 0.6571
   },
   "KXNBAGAME-26DEC23GSWLAC-LAC": {
-   "p": 0.3398,
-   "kalshi": 0.3367,
+   "p": 0.3389,
+   "kalshi": 0.335,
    "apertura": 0.3889,
-   "ts": "2026-12-24T03:20:04+00:00",
+   "ts": "2026-12-24T03:25:04+00:00",
    "casas": 0.3429
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC23DENLAL",
+   "ticker": "KXNBAGAME-26DEC23DENLAL-LAL",
+   "nombre": "LAL",
+   "rival": "DEN",
+   "marcador_entrada": "16-9, cuarto 1, quedan 7:00",
+   "prob_modelo": 0.7694,
+   "ventaja": 0.0694,
+   "abierta_ts": "2026-12-24T03:25:05+00:00",
+   "comision": 0.21,
+   "contratos": 14,
+   "entrada": 0.7,
+   "objetivo": 0.79,
+   "stop": 0.62
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
