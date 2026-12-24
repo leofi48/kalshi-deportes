@@ -354,56 +354,56 @@
    "p": 0.4644,
    "kalshi": 0.4604,
    "apertura": 0.445,
-   "ts": "2026-12-24T01:15:05+00:00",
+   "ts": "2026-12-24T01:20:04+00:00",
    "casas": 0.4684
   },
   "KXNBAGAME-26DEC23INDPHX-PHX": {
    "p": 0.5356,
    "kalshi": 0.5396,
    "apertura": 0.555,
-   "ts": "2026-12-24T01:15:05+00:00",
+   "ts": "2026-12-24T01:20:04+00:00",
    "casas": 0.5316
   },
   "KXNBAGAME-26DEC23DALSAC-DAL": {
    "p": 0.7044,
    "kalshi": 0.7079,
    "apertura": 0.72,
-   "ts": "2026-12-24T01:15:05+00:00",
+   "ts": "2026-12-24T01:20:04+00:00",
    "casas": 0.7008
   },
   "KXNBAGAME-26DEC23DALSAC-SAC": {
    "p": 0.2956,
    "kalshi": 0.2921,
    "apertura": 0.28,
-   "ts": "2026-12-24T01:15:05+00:00",
+   "ts": "2026-12-24T01:20:04+00:00",
    "casas": 0.2992
   },
   "KXNBAGAME-26DEC23DENLAL-DEN": {
    "p": 0.4089,
    "kalshi": 0.4091,
    "apertura": 0.3911,
-   "ts": "2026-12-24T01:15:05+00:00",
+   "ts": "2026-12-24T01:20:04+00:00",
    "casas": 0.4088
   },
   "KXNBAGAME-26DEC23DENLAL-LAL": {
    "p": 0.5911,
    "kalshi": 0.5909,
    "apertura": 0.6089,
-   "ts": "2026-12-24T01:15:05+00:00",
+   "ts": "2026-12-24T01:20:04+00:00",
    "casas": 0.5912
   },
   "KXNBAGAME-26DEC23GSWLAC-GSW": {
-   "p": 0.6221,
-   "kalshi": 0.6269,
+   "p": 0.623,
+   "kalshi": 0.6287,
    "apertura": 0.6111,
-   "ts": "2026-12-24T01:15:05+00:00",
+   "ts": "2026-12-24T01:20:04+00:00",
    "casas": 0.6174
   },
   "KXNBAGAME-26DEC23GSWLAC-LAC": {
-   "p": 0.3779,
-   "kalshi": 0.3731,
+   "p": 0.377,
+   "kalshi": 0.3713,
    "apertura": 0.3889,
-   "ts": "2026-12-24T01:15:05+00:00",
+   "ts": "2026-12-24T01:20:04+00:00",
    "casas": 0.3826
   }
  },
@@ -423,7 +423,32 @@
    "contratos": 24,
    "entrada": 0.4,
    "objetivo": 0.45,
-   "stop": 0.35
+   "stop": 0.35,
+   "recorrido": [
+    [
+     "2026-12-24T01:20:05+00:00",
+     0.44
+    ]
+   ],
+   "bid_minimo": 0.44,
+   "bid_maximo": 0.44
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC23TORMEM",
+   "ticker": "KXNBAGAME-26DEC23TORMEM-MEM",
+   "nombre": "MEM",
+   "rival": "TOR",
+   "marcador_entrada": "16-9, cuarto 1, quedan 7:40",
+   "prob_modelo": 0.8336,
+   "ventaja": 0.0736,
+   "abierta_ts": "2026-12-24T01:20:05+00:00",
+   "comision": 0.17,
+   "contratos": 13,
+   "entrada": 0.76,
+   "objetivo": 0.86,
+   "stop": 0.67
   }
  ],
  "cerradas": [

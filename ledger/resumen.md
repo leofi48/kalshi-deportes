@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | UTAH vs NY | 40¢ | 45¢ | 35¢ | 24 |
+| nba | MEM vs TOR | 76¢ | 86¢ | 67¢ | 13 |
 
 ## Últimas cerradas
 
