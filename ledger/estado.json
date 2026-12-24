@@ -393,7 +393,25 @@
    "casas": 0.3429
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC23GSWLAC",
+   "ticker": "KXNBAGAME-26DEC23GSWLAC-GSW",
+   "nombre": "GS",
+   "rival": "LAC",
+   "marcador_entrada": "11-6, cuarto 1, quedan 8:41",
+   "prob_modelo": 0.7837,
+   "ventaja": 0.0537,
+   "abierta_ts": "2026-12-24T03:45:25+00:00",
+   "comision": 0.18,
+   "contratos": 13,
+   "entrada": 0.73,
+   "objetivo": 0.82,
+   "stop": 0.64
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
