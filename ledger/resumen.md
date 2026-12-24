@@ -7,6 +7,8 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | MEM vs TOR | 76¢ | 86¢ | 67¢ | 13 |
+| nba | POR vs BOS | 32¢ | 36¢ | 28¢ | 31 |
+| nba | MIL vs MIN | 24¢ | 27¢ | 21¢ | 41 |
 
 ## Últimas cerradas
 
