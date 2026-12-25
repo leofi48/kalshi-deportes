@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | SA vs NY | 66¢ | 74¢ | 58¢ | 15 |
 
 ## Últimas cerradas
 
