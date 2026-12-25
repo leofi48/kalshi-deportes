@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | BOS vs MIA | 76¢ | 86¢ | 67¢ | 13 |
 
 ## Últimas cerradas
 
