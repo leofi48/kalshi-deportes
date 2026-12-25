@@ -1,75 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC21CHIMIA-CHI": {
-   "p": 0.2931,
-   "kalshi": 0.295,
-   "apertura": 0.295,
-   "ts": "2026-12-22T00:26:50+00:00",
-   "casas": 0.2912
-  },
-  "KXNBAGAME-26DEC21CHIMIA-MIA": {
-   "p": 0.7069,
-   "kalshi": 0.705,
-   "apertura": 0.705,
-   "ts": "2026-12-22T00:26:50+00:00",
-   "casas": 0.7088
-  },
-  "KXNBAGAME-26DEC21PORBKN-POR": {
-   "p": 0.7536,
-   "kalshi": 0.7574,
-   "apertura": 0.745,
-   "ts": "2026-12-22T00:26:50+00:00",
-   "casas": 0.7498
-  },
-  "KXNBAGAME-26DEC21PORBKN-BKN": {
-   "p": 0.2464,
-   "kalshi": 0.2426,
-   "apertura": 0.255,
-   "ts": "2026-12-22T00:26:50+00:00",
-   "casas": 0.2502
-  },
-  "KXNBAGAME-26DEC21MEMNOP-MEM": {
-   "p": 0.621,
-   "kalshi": 0.6173,
-   "apertura": 0.625,
-   "ts": "2026-12-22T00:26:50+00:00",
-   "casas": 0.6248
-  },
-  "KXNBAGAME-26DEC21MEMNOP-NOP": {
-   "p": 0.379,
-   "kalshi": 0.3827,
-   "apertura": 0.375,
-   "ts": "2026-12-22T00:26:50+00:00",
-   "casas": 0.3752
-  },
-  "KXNBAGAME-26DEC21MILSAS-MIL": {
-   "p": 0.1846,
-   "kalshi": 0.175,
-   "apertura": 0.2327,
-   "ts": "2026-12-22T00:26:50+00:00",
-   "casas": 0.1941
-  },
-  "KXNBAGAME-26DEC21MILSAS-SAS": {
-   "p": 0.8154,
-   "kalshi": 0.825,
-   "apertura": 0.7673,
-   "ts": "2026-12-22T00:26:50+00:00",
-   "casas": 0.8059
-  },
-  "KXNBAGAME-26DEC21PHXMIN-PHX": {
-   "p": 0.2598,
-   "kalshi": 0.255,
-   "apertura": 0.255,
-   "ts": "2026-12-22T00:26:50+00:00",
-   "casas": 0.2647
-  },
-  "KXNBAGAME-26DEC21PHXMIN-MIN": {
-   "p": 0.7402,
-   "kalshi": 0.745,
-   "apertura": 0.745,
-   "ts": "2026-12-22T00:26:50+00:00",
-   "casas": 0.7353
-  },
   "KXNBAGAME-26DEC21INDLAL-IND": {
    "p": 0.2271,
    "kalshi": 0.225,
@@ -354,70 +284,70 @@
    "p": 0.6559,
    "kalshi": 0.655,
    "apertura": 0.6485,
-   "ts": "2026-12-25T00:23:27+00:00",
+   "ts": "2026-12-25T00:28:28+00:00",
    "casas": 0.6568
   },
   "KXNBAGAME-26DEC25SASNYK-NYK": {
    "p": 0.3441,
    "kalshi": 0.345,
    "apertura": 0.3515,
-   "ts": "2026-12-25T00:23:27+00:00",
+   "ts": "2026-12-25T00:28:28+00:00",
    "casas": 0.3432
   },
   "KXNBAGAME-26DEC25MIABOS-MIA": {
    "p": 0.3281,
    "kalshi": 0.325,
    "apertura": 0.325,
-   "ts": "2026-12-25T00:23:27+00:00",
+   "ts": "2026-12-25T00:28:28+00:00",
    "casas": 0.3313
   },
   "KXNBAGAME-26DEC25MIABOS-BOS": {
    "p": 0.6719,
    "kalshi": 0.675,
    "apertura": 0.675,
-   "ts": "2026-12-25T00:23:27+00:00",
+   "ts": "2026-12-25T00:28:28+00:00",
    "casas": 0.6687
   },
   "KXNBAGAME-26DEC25PHILAL-PHI": {
-   "p": 0.4053,
-   "kalshi": 0.405,
+   "p": 0.4033,
+   "kalshi": 0.401,
    "apertura": 0.405,
-   "ts": "2026-12-25T00:23:27+00:00",
+   "ts": "2026-12-25T00:28:28+00:00",
    "casas": 0.4056
   },
   "KXNBAGAME-26DEC25PHILAL-LAL": {
-   "p": 0.5947,
-   "kalshi": 0.595,
+   "p": 0.5967,
+   "kalshi": 0.599,
    "apertura": 0.595,
-   "ts": "2026-12-25T00:23:27+00:00",
+   "ts": "2026-12-25T00:28:28+00:00",
    "casas": 0.5944
   },
   "KXNBAGAME-26DEC25OKCMIN-OKC": {
    "p": 0.354,
    "kalshi": 0.3614,
    "apertura": 0.3317,
-   "ts": "2026-12-25T00:23:27+00:00",
+   "ts": "2026-12-25T00:28:28+00:00",
    "casas": 0.3466
   },
   "KXNBAGAME-26DEC25OKCMIN-MIN": {
    "p": 0.646,
    "kalshi": 0.6386,
    "apertura": 0.6683,
-   "ts": "2026-12-25T00:23:27+00:00",
+   "ts": "2026-12-25T00:28:28+00:00",
    "casas": 0.6534
   },
   "KXNBAGAME-26DEC25DENGSW-DEN": {
-   "p": 0.5884,
-   "kalshi": 0.5911,
+   "p": 0.5904,
+   "kalshi": 0.595,
    "apertura": 0.5879,
-   "ts": "2026-12-25T00:23:27+00:00",
+   "ts": "2026-12-25T00:28:28+00:00",
    "casas": 0.5857
   },
   "KXNBAGAME-26DEC25DENGSW-GSW": {
-   "p": 0.4116,
-   "kalshi": 0.4089,
+   "p": 0.4096,
+   "kalshi": 0.405,
    "apertura": 0.4121,
-   "ts": "2026-12-25T00:23:27+00:00",
+   "ts": "2026-12-25T00:28:28+00:00",
    "casas": 0.4143
   }
  },
