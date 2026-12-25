@@ -284,84 +284,46 @@
    "p": 0.4813,
    "kalshi": 0.4802,
    "apertura": 0.405,
-   "ts": "2026-12-25T20:18:27+00:00",
+   "ts": "2026-12-25T20:23:27+00:00",
    "casas": 0.4824
   },
   "KXNBAGAME-26DEC25PHILAL-LAL": {
    "p": 0.5187,
    "kalshi": 0.5198,
    "apertura": 0.595,
-   "ts": "2026-12-25T20:18:27+00:00",
+   "ts": "2026-12-25T20:23:27+00:00",
    "casas": 0.5176
   },
   "KXNBAGAME-26DEC25OKCMIN-OKC": {
    "p": 0.3777,
    "kalshi": 0.3788,
    "apertura": 0.3317,
-   "ts": "2026-12-25T20:18:27+00:00",
+   "ts": "2026-12-25T20:23:27+00:00",
    "casas": 0.3766
   },
   "KXNBAGAME-26DEC25OKCMIN-MIN": {
    "p": 0.6223,
    "kalshi": 0.6212,
    "apertura": 0.6683,
-   "ts": "2026-12-25T20:18:27+00:00",
+   "ts": "2026-12-25T20:23:27+00:00",
    "casas": 0.6234
   },
   "KXNBAGAME-26DEC25DENGSW-DEN": {
    "p": 0.6261,
    "kalshi": 0.6287,
    "apertura": 0.5879,
-   "ts": "2026-12-25T20:18:27+00:00",
+   "ts": "2026-12-25T20:23:27+00:00",
    "casas": 0.6234
   },
   "KXNBAGAME-26DEC25DENGSW-GSW": {
    "p": 0.3739,
    "kalshi": 0.3713,
    "apertura": 0.4121,
-   "ts": "2026-12-25T20:18:27+00:00",
+   "ts": "2026-12-25T20:23:27+00:00",
    "casas": 0.3766
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC25MIABOS",
-   "ticker": "KXNBAGAME-26DEC25MIABOS-BOS",
-   "nombre": "BOS",
-   "rival": "MIA",
-   "marcador_entrada": "14-7, cuarto 1, quedan 6:46",
-   "prob_modelo": 0.8309,
-   "ventaja": 0.0709,
-   "abierta_ts": "2026-12-25T19:58:28+00:00",
-   "comision": 0.17,
-   "contratos": 13,
-   "entrada": 0.76,
-   "objetivo": 0.86,
-   "stop": 0.67,
-   "recorrido": [
-    [
-     "2026-12-25T20:03:29+00:00",
-     0.76
-    ],
-    [
-     "2026-12-25T20:08:28+00:00",
-     0.79
-    ],
-    [
-     "2026-12-25T20:13:29+00:00",
-     0.75
-    ],
-    [
-     "2026-12-25T20:18:28+00:00",
-     0.8
-    ]
-   ],
-   "bid_minimo": 0.75,
-   "bid_maximo": 0.8
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -5087,6 +5049,51 @@
    "cierre_ts": "2026-12-25T17:48:28+00:00",
    "motivo": "venta +12%",
    "ganancia": 0.96
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC25MIABOS",
+   "ticker": "KXNBAGAME-26DEC25MIABOS-BOS",
+   "nombre": "BOS",
+   "rival": "MIA",
+   "marcador_entrada": "14-7, cuarto 1, quedan 6:46",
+   "prob_modelo": 0.8309,
+   "ventaja": 0.0709,
+   "abierta_ts": "2026-12-25T19:58:28+00:00",
+   "comision": 0.17,
+   "contratos": 13,
+   "entrada": 0.76,
+   "objetivo": 0.86,
+   "stop": 0.67,
+   "recorrido": [
+    [
+     "2026-12-25T20:03:29+00:00",
+     0.76
+    ],
+    [
+     "2026-12-25T20:08:28+00:00",
+     0.79
+    ],
+    [
+     "2026-12-25T20:13:29+00:00",
+     0.75
+    ],
+    [
+     "2026-12-25T20:18:28+00:00",
+     0.8
+    ],
+    [
+     "2026-12-25T20:23:28+00:00",
+     0.87
+    ]
+   ],
+   "bid_minimo": 0.75,
+   "bid_maximo": 0.87,
+   "cierre_precio": 0.86,
+   "cierre_ts": "2026-12-25T20:23:28+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 1.13
   }
  ]
 }
