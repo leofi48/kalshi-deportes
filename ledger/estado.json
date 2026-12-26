@@ -281,25 +281,7 @@
    "casas": 0.4153
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC25DENGSW",
-   "ticker": "KXNBAGAME-26DEC25DENGSW-GSW",
-   "nombre": "GS",
-   "rival": "DEN",
-   "marcador_entrada": "6-1, cuarto 1, quedan 8:30",
-   "prob_modelo": 0.5783,
-   "ventaja": 0.0683,
-   "abierta_ts": "2026-12-26T03:49:21+00:00",
-   "comision": 0.34,
-   "contratos": 19,
-   "entrada": 0.51,
-   "objetivo": 0.58,
-   "stop": 0.45
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -5136,6 +5118,35 @@
    "cierre_ts": "2026-12-26T01:53:50+00:00",
    "motivo": "stop -12%",
    "ganancia": -2.09
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC25DENGSW",
+   "ticker": "KXNBAGAME-26DEC25DENGSW-GSW",
+   "nombre": "GS",
+   "rival": "DEN",
+   "marcador_entrada": "6-1, cuarto 1, quedan 8:30",
+   "prob_modelo": 0.5783,
+   "ventaja": 0.0683,
+   "abierta_ts": "2026-12-26T03:49:21+00:00",
+   "comision": 0.34,
+   "contratos": 19,
+   "entrada": 0.51,
+   "objetivo": 0.58,
+   "stop": 0.45,
+   "recorrido": [
+    [
+     "2026-12-26T03:54:22+00:00",
+     0.44
+    ]
+   ],
+   "bid_minimo": 0.44,
+   "bid_maximo": 0.44,
+   "cierre_precio": 0.44,
+   "cierre_ts": "2026-12-26T03:54:22+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -2.0
   }
  ]
 }
