@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | MIN vs OKC | 75¢ | 84¢ | 66¢ | 13 |
 
 ## Últimas cerradas
 
