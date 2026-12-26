@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | GS vs DEN | 51¢ | 58¢ | 45¢ | 19 |
 
 ## Últimas cerradas
 
