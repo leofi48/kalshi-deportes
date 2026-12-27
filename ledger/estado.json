@@ -1,47 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC23CHAORL-CHA": {
-   "p": 0.3992,
-   "kalshi": 0.398,
-   "apertura": 0.395,
-   "ts": "2026-12-24T00:10:04+00:00",
-   "casas": 0.4004
-  },
-  "KXNBAGAME-26DEC23CHAORL-ORL": {
-   "p": 0.6008,
-   "kalshi": 0.602,
-   "apertura": 0.605,
-   "ts": "2026-12-24T00:10:04+00:00",
-   "casas": 0.5996
-  },
-  "KXNBAGAME-26DEC23CLEWAS-CLE": {
-   "p": 0.7703,
-   "kalshi": 0.7574,
-   "apertura": 0.7079,
-   "ts": "2026-12-24T00:10:04+00:00",
-   "casas": 0.7831
-  },
-  "KXNBAGAME-26DEC23CLEWAS-WAS": {
-   "p": 0.2297,
-   "kalshi": 0.2426,
-   "apertura": 0.2921,
-   "ts": "2026-12-24T00:10:04+00:00",
-   "casas": 0.2169
-  },
-  "KXNBAGAME-26DEC23DETATL-DET": {
-   "p": 0.4366,
-   "kalshi": 0.4293,
-   "apertura": 0.445,
-   "ts": "2026-12-24T00:10:04+00:00",
-   "casas": 0.444
-  },
-  "KXNBAGAME-26DEC23DETATL-ATL": {
-   "p": 0.5634,
-   "kalshi": 0.5707,
-   "apertura": 0.555,
-   "ts": "2026-12-24T00:10:04+00:00",
-   "casas": 0.556
-  },
   "KXNBAGAME-26DEC23CHIMIA-CHI": {
    "p": 0.2533,
    "kalshi": 0.2513,
@@ -351,45 +309,45 @@
    "casas": 0.6155
   },
   "KXNBAGAME-26DEC26DETCHI-DET": {
-   "p": 0.6285,
-   "kalshi": 0.6332,
+   "p": 0.6276,
+   "kalshi": 0.6313,
    "apertura": 0.6287,
-   "ts": "2026-12-27T00:09:15+00:00",
+   "ts": "2026-12-27T00:14:15+00:00",
    "casas": 0.6238
   },
   "KXNBAGAME-26DEC26DETCHI-CHI": {
-   "p": 0.3715,
-   "kalshi": 0.3668,
+   "p": 0.3724,
+   "kalshi": 0.3687,
    "apertura": 0.3713,
-   "ts": "2026-12-27T00:09:15+00:00",
+   "ts": "2026-12-27T00:14:15+00:00",
    "casas": 0.3762
   },
   "KXNBAGAME-26DEC26PHXDAL-PHX": {
    "p": 0.4298,
    "kalshi": 0.4293,
    "apertura": 0.435,
-   "ts": "2026-12-27T00:09:15+00:00",
+   "ts": "2026-12-27T00:14:15+00:00",
    "casas": 0.4304
   },
   "KXNBAGAME-26DEC26PHXDAL-DAL": {
    "p": 0.5702,
    "kalshi": 0.5707,
    "apertura": 0.565,
-   "ts": "2026-12-27T00:09:15+00:00",
+   "ts": "2026-12-27T00:14:15+00:00",
    "casas": 0.5696
   },
   "KXNBAGAME-26DEC26MEMLAC-MEM": {
    "p": 0.7659,
    "kalshi": 0.775,
    "apertura": 0.765,
-   "ts": "2026-12-27T00:09:15+00:00",
+   "ts": "2026-12-27T00:14:15+00:00",
    "casas": 0.7569
   },
   "KXNBAGAME-26DEC26MEMLAC-LAC": {
    "p": 0.2341,
    "kalshi": 0.225,
    "apertura": 0.235,
-   "ts": "2026-12-27T00:09:15+00:00",
+   "ts": "2026-12-27T00:14:15+00:00",
    "casas": 0.2431
   }
  },
