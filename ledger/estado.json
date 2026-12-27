@@ -228,48 +228,18 @@
    "p": 0.7706,
    "kalshi": 0.775,
    "apertura": 0.765,
-   "ts": "2026-12-27T01:24:15+00:00",
+   "ts": "2026-12-27T01:29:15+00:00",
    "casas": 0.7662
   },
   "KXNBAGAME-26DEC26MEMLAC-LAC": {
    "p": 0.2294,
    "kalshi": 0.225,
    "apertura": 0.235,
-   "ts": "2026-12-27T01:24:15+00:00",
+   "ts": "2026-12-27T01:29:15+00:00",
    "casas": 0.2338
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC26PHXDAL",
-   "ticker": "KXNBAGAME-26DEC26PHXDAL-DAL",
-   "nombre": "DAL",
-   "rival": "PHX",
-   "marcador_entrada": "6-0, cuarto 1, quedan 9:34",
-   "prob_modelo": 0.7409,
-   "ventaja": 0.0609,
-   "abierta_ts": "2026-12-27T01:14:16+00:00",
-   "comision": 0.22,
-   "contratos": 14,
-   "entrada": 0.68,
-   "objetivo": 0.77,
-   "stop": 0.6,
-   "recorrido": [
-    [
-     "2026-12-27T01:19:16+00:00",
-     0.62
-    ],
-    [
-     "2026-12-27T01:24:15+00:00",
-     0.64
-    ]
-   ],
-   "bid_minimo": 0.62,
-   "bid_maximo": 0.64
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -5304,6 +5274,43 @@
    "cierre_ts": "2026-12-27T00:49:16+00:00",
    "motivo": "stop -12%",
    "ganancia": -2.75
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC26PHXDAL",
+   "ticker": "KXNBAGAME-26DEC26PHXDAL-DAL",
+   "nombre": "DAL",
+   "rival": "PHX",
+   "marcador_entrada": "6-0, cuarto 1, quedan 9:34",
+   "prob_modelo": 0.7409,
+   "ventaja": 0.0609,
+   "abierta_ts": "2026-12-27T01:14:16+00:00",
+   "comision": 0.22,
+   "contratos": 14,
+   "entrada": 0.68,
+   "objetivo": 0.77,
+   "stop": 0.6,
+   "recorrido": [
+    [
+     "2026-12-27T01:19:16+00:00",
+     0.62
+    ],
+    [
+     "2026-12-27T01:24:15+00:00",
+     0.64
+    ],
+    [
+     "2026-12-27T01:29:16+00:00",
+     0.6
+    ]
+   ],
+   "bid_minimo": 0.6,
+   "bid_maximo": 0.64,
+   "cierre_precio": 0.6,
+   "cierre_ts": "2026-12-27T01:29:16+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -1.58
   }
  ]
 }
