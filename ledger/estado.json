@@ -1,19 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC23INDPHX-IND": {
-   "p": 0.4478,
-   "kalshi": 0.445,
-   "apertura": 0.445,
-   "ts": "2026-12-24T02:10:05+00:00",
-   "casas": 0.4505
-  },
-  "KXNBAGAME-26DEC23INDPHX-PHX": {
-   "p": 0.5522,
-   "kalshi": 0.555,
-   "apertura": 0.555,
-   "ts": "2026-12-24T02:10:05+00:00",
-   "casas": 0.5495
-  },
   "KXNBAGAME-26DEC23DALSAC-DAL": {
    "p": 0.7161,
    "kalshi": 0.725,
@@ -228,14 +214,14 @@
    "p": 0.7726,
    "kalshi": 0.7789,
    "apertura": 0.765,
-   "ts": "2026-12-27T02:09:15+00:00",
+   "ts": "2026-12-27T02:14:15+00:00",
    "casas": 0.7662
   },
   "KXNBAGAME-26DEC26MEMLAC-LAC": {
    "p": 0.2274,
    "kalshi": 0.2211,
    "apertura": 0.235,
-   "ts": "2026-12-27T02:09:15+00:00",
+   "ts": "2026-12-27T02:14:15+00:00",
    "casas": 0.2338
   }
  },
