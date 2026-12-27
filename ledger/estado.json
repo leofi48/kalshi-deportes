@@ -1,47 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC23MINMIL-MIN": {
-   "p": 0.8099,
-   "kalshi": 0.815,
-   "apertura": 0.7871,
-   "ts": "2026-12-24T01:10:04+00:00",
-   "casas": 0.8047
-  },
-  "KXNBAGAME-26DEC23MINMIL-MIL": {
-   "p": 0.1901,
-   "kalshi": 0.185,
-   "apertura": 0.2129,
-   "ts": "2026-12-24T01:10:04+00:00",
-   "casas": 0.1953
-  },
-  "KXNBAGAME-26DEC23OKCNOP-OKC": {
-   "p": 0.5624,
-   "kalshi": 0.565,
-   "apertura": 0.495,
-   "ts": "2026-12-24T01:10:04+00:00",
-   "casas": 0.5598
-  },
-  "KXNBAGAME-26DEC23OKCNOP-NOP": {
-   "p": 0.4376,
-   "kalshi": 0.435,
-   "apertura": 0.505,
-   "ts": "2026-12-24T01:10:04+00:00",
-   "casas": 0.4402
-  },
-  "KXNBAGAME-26DEC23TORMEM-TOR": {
-   "p": 0.328,
-   "kalshi": 0.325,
-   "apertura": 0.302,
-   "ts": "2026-12-24T01:10:04+00:00",
-   "casas": 0.331
-  },
-  "KXNBAGAME-26DEC23TORMEM-MEM": {
-   "p": 0.672,
-   "kalshi": 0.675,
-   "apertura": 0.698,
-   "ts": "2026-12-24T01:10:04+00:00",
-   "casas": 0.669
-  },
   "KXNBAGAME-26DEC23INDPHX-IND": {
    "p": 0.4478,
    "kalshi": 0.445,
@@ -270,18 +228,36 @@
    "p": 0.7706,
    "kalshi": 0.775,
    "apertura": 0.765,
-   "ts": "2026-12-27T01:09:15+00:00",
+   "ts": "2026-12-27T01:14:15+00:00",
    "casas": 0.7662
   },
   "KXNBAGAME-26DEC26MEMLAC-LAC": {
    "p": 0.2294,
    "kalshi": 0.225,
    "apertura": 0.235,
-   "ts": "2026-12-27T01:09:15+00:00",
+   "ts": "2026-12-27T01:14:15+00:00",
    "casas": 0.2338
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC26PHXDAL",
+   "ticker": "KXNBAGAME-26DEC26PHXDAL-DAL",
+   "nombre": "DAL",
+   "rival": "PHX",
+   "marcador_entrada": "6-0, cuarto 1, quedan 9:34",
+   "prob_modelo": 0.7409,
+   "ventaja": 0.0609,
+   "abierta_ts": "2026-12-27T01:14:16+00:00",
+   "comision": 0.22,
+   "contratos": 14,
+   "entrada": 0.68,
+   "objetivo": 0.77,
+   "stop": 0.6
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
