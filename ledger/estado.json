@@ -270,121 +270,88 @@
    "p": 0.3672,
    "kalshi": 0.365,
    "apertura": 0.3383,
-   "ts": "2026-12-27T23:45:42+00:00",
+   "ts": "2026-12-27T23:50:42+00:00",
    "casas": 0.3695
   },
   "KXNBAGAME-26DEC27ATLSAS-SAS": {
    "p": 0.6328,
    "kalshi": 0.635,
    "apertura": 0.6617,
-   "ts": "2026-12-27T23:45:42+00:00",
+   "ts": "2026-12-27T23:50:42+00:00",
    "casas": 0.6305
   },
   "KXNBAGAME-26DEC27PORDET-POR": {
    "p": 0.4694,
    "kalshi": 0.4703,
    "apertura": 0.435,
-   "ts": "2026-12-27T23:45:42+00:00",
+   "ts": "2026-12-27T23:50:42+00:00",
    "casas": 0.4684
   },
   "KXNBAGAME-26DEC27PORDET-DET": {
    "p": 0.5306,
    "kalshi": 0.5297,
    "apertura": 0.565,
-   "ts": "2026-12-27T23:45:42+00:00",
+   "ts": "2026-12-27T23:50:42+00:00",
    "casas": 0.5316
   },
   "KXNBAGAME-26DEC27INDDEN-IND": {
-   "p": 0.1844,
+   "p": 0.1822,
    "kalshi": 0.175,
    "apertura": 0.215,
-   "ts": "2026-12-27T23:45:42+00:00",
-   "casas": 0.1938
+   "ts": "2026-12-27T23:50:42+00:00",
+   "casas": 0.1895
   },
   "KXNBAGAME-26DEC27INDDEN-DEN": {
-   "p": 0.8156,
+   "p": 0.8178,
    "kalshi": 0.825,
    "apertura": 0.785,
-   "ts": "2026-12-27T23:45:42+00:00",
-   "casas": 0.8062
+   "ts": "2026-12-27T23:50:42+00:00",
+   "casas": 0.8105
   },
   "KXNBAGAME-26DEC27MINGSW-MIN": {
    "p": 0.5031,
    "kalshi": 0.505,
    "apertura": 0.515,
-   "ts": "2026-12-27T23:45:42+00:00",
+   "ts": "2026-12-27T23:50:42+00:00",
    "casas": 0.5011
   },
   "KXNBAGAME-26DEC27MINGSW-GSW": {
    "p": 0.4969,
    "kalshi": 0.495,
    "apertura": 0.485,
-   "ts": "2026-12-27T23:45:42+00:00",
+   "ts": "2026-12-27T23:50:42+00:00",
    "casas": 0.4989
   },
   "KXNBAGAME-26DEC27MEMLAL-MEM": {
    "p": 0.4601,
    "kalshi": 0.465,
    "apertura": 0.455,
-   "ts": "2026-12-27T23:45:42+00:00",
+   "ts": "2026-12-27T23:50:42+00:00",
    "casas": 0.4553
   },
   "KXNBAGAME-26DEC27MEMLAL-LAL": {
    "p": 0.5399,
    "kalshi": 0.535,
    "apertura": 0.545,
-   "ts": "2026-12-27T23:45:42+00:00",
+   "ts": "2026-12-27T23:50:42+00:00",
    "casas": 0.5447
   },
   "KXNBAGAME-26DEC27PHILAC-PHI": {
    "p": 0.7686,
    "kalshi": 0.775,
    "apertura": 0.7739,
-   "ts": "2026-12-27T23:45:42+00:00",
+   "ts": "2026-12-27T23:50:42+00:00",
    "casas": 0.7622
   },
   "KXNBAGAME-26DEC27PHILAC-LAC": {
    "p": 0.2314,
    "kalshi": 0.225,
    "apertura": 0.2261,
-   "ts": "2026-12-27T23:45:42+00:00",
+   "ts": "2026-12-27T23:50:42+00:00",
    "casas": 0.2378
   }
  },
  "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC27UTASAC",
-   "ticker": "KXNBAGAME-26DEC27UTASAC-UTA",
-   "nombre": "UTAH",
-   "rival": "SAC",
-   "marcador_entrada": "37-21, cuarto 1, quedan 1:50",
-   "prob_modelo": 0.9364,
-   "ventaja": 0.0964,
-   "abierta_ts": "2026-12-27T23:30:41+00:00",
-   "comision": 0.11,
-   "contratos": 11,
-   "entrada": 0.84,
-   "objetivo": 0.94,
-   "stop": 0.74,
-   "recorrido": [
-    [
-     "2026-12-27T23:35:42+00:00",
-     0.8
-    ],
-    [
-     "2026-12-27T23:40:42+00:00",
-     0.83
-    ],
-    [
-     "2026-12-27T23:45:42+00:00",
-     0.87
-    ]
-   ],
-   "bid_minimo": 0.8,
-   "bid_maximo": 0.87
-  },
   {
    "modo": "practica",
    "deporte": "nba",
@@ -400,7 +367,32 @@
    "contratos": 13,
    "entrada": 0.76,
    "objetivo": 0.86,
-   "stop": 0.67
+   "stop": 0.67,
+   "recorrido": [
+    [
+     "2026-12-27T23:50:42+00:00",
+     0.78
+    ]
+   ],
+   "bid_minimo": 0.78,
+   "bid_maximo": 0.78
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC27WASCLE",
+   "ticker": "KXNBAGAME-26DEC27WASCLE-WAS",
+   "nombre": "WSH",
+   "rival": "CLE",
+   "marcador_entrada": "39-35, cuarto 2, quedan 7:33",
+   "prob_modelo": 0.4064,
+   "ventaja": 0.0564,
+   "abierta_ts": "2026-12-27T23:50:42+00:00",
+   "comision": 0.45,
+   "contratos": 28,
+   "entrada": 0.35,
+   "objetivo": 0.4,
+   "stop": 0.31
   }
  ],
  "cerradas": [
@@ -5573,6 +5565,47 @@
    "cierre_ts": "2026-12-27T23:45:42+00:00",
    "motivo": "stop -12%",
    "ganancia": -3.0
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC27UTASAC",
+   "ticker": "KXNBAGAME-26DEC27UTASAC-UTA",
+   "nombre": "UTAH",
+   "rival": "SAC",
+   "marcador_entrada": "37-21, cuarto 1, quedan 1:50",
+   "prob_modelo": 0.9364,
+   "ventaja": 0.0964,
+   "abierta_ts": "2026-12-27T23:30:41+00:00",
+   "comision": 0.11,
+   "contratos": 11,
+   "entrada": 0.84,
+   "objetivo": 0.94,
+   "stop": 0.74,
+   "recorrido": [
+    [
+     "2026-12-27T23:35:42+00:00",
+     0.8
+    ],
+    [
+     "2026-12-27T23:40:42+00:00",
+     0.83
+    ],
+    [
+     "2026-12-27T23:45:42+00:00",
+     0.87
+    ],
+    [
+     "2026-12-27T23:50:42+00:00",
+     0.74
+    ]
+   ],
+   "bid_minimo": 0.74,
+   "bid_maximo": 0.87,
+   "cierre_precio": 0.74,
+   "cierre_ts": "2026-12-27T23:50:42+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -1.36
   }
  ]
 }
