@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | ORL vs TOR | 74¢ | 83¢ | 65¢ | 13 |
 
 ## Últimas cerradas
 
