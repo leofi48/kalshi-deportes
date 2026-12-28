@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | DET vs POR | 64¢ | 72¢ | 56¢ | 15 |
+| nba | SA vs ATL | 80¢ | 90¢ | 70¢ | 12 |
 
 ## Últimas cerradas
 
