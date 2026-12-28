@@ -8,6 +8,7 @@
 |---|---|---|---|---|---|
 | nba | DET vs POR | 64¢ | 72¢ | 56¢ | 15 |
 | nba | SA vs ATL | 80¢ | 90¢ | 70¢ | 12 |
+| nba | MIA vs CHA | 78¢ | 88¢ | 69¢ | 12 |
 
 ## Últimas cerradas
 
