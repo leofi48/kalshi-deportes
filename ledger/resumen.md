@@ -1,19 +1,19 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$190.96** · 153 apuestas cerradas · 71 ganadas · 82 perdidas
+**Total: -$192.40** · 155 apuestas cerradas · 72 ganadas · 83 perdidas
 
 ## Abiertas
 
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
-| nba | DET vs POR | 64¢ | 72¢ | 56¢ | 15 |
 | nba | SA vs ATL | 80¢ | 90¢ | 70¢ | 12 |
-| nba | MIA vs CHA | 78¢ | 88¢ | 69¢ | 12 |
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-28 00:35 UTC | MIA vs CHA | 78¢ → 61¢ | stop -12% | -$2.39 |
+| 2026-12-28 00:35 UTC | DET vs POR | 64¢ → 72¢ | venta +12% | +$0.95 |
 | 2026-12-28 00:05 UTC | WSH vs CLE | 35¢ → 29¢ | stop -12% | -$2.54 |
 | 2026-12-28 00:05 UTC | ORL vs MIL | 76¢ → 86¢ | venta +12% | +$1.13 |
 | 2026-12-27 23:50 UTC | UTAH vs SAC | 84¢ → 74¢ | stop -12% | -$1.36 |
@@ -42,5 +42,3 @@
 | 2026-12-24 01:25 UTC | UTAH vs NY | 40¢ → 45¢ | venta +12% | +$0.79 |
 | 2026-12-24 01:00 UTC | BKN vs SA | 26¢ → 30¢ | venta +12% | +$1.00 |
 | 2026-12-24 01:00 UTC | CHI vs MIA | 28¢ → 20¢ | stop -12% | -$3.70 |
-| 2026-12-24 00:55 UTC | CLE vs WSH | 83¢ → 64¢ | stop -12% | -$2.60 |
-| 2026-12-24 00:50 UTC | PHI vs HOU | 32¢ → 24¢ | stop -12% | -$3.36 |
