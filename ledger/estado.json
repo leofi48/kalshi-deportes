@@ -351,7 +351,25 @@
    "casas": 0.1997
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC27PHILAC",
+   "ticker": "KXNBAGAME-26DEC27PHILAC-LAC",
+   "nombre": "LAC",
+   "rival": "PHI",
+   "marcador_entrada": "13-9, cuarto 1, quedan 7:45",
+   "prob_modelo": 0.2956,
+   "ventaja": 0.0656,
+   "abierta_ts": "2026-12-28T02:16:02+00:00",
+   "comision": 0.54,
+   "contratos": 43,
+   "entrada": 0.23,
+   "objetivo": 0.26,
+   "stop": 0.2
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
