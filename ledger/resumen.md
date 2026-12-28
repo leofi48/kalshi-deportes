@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | GS vs MIN | 56¢ | 63¢ | 49¢ | 17 |
 
 ## Últimas cerradas
 
