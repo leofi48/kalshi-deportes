@@ -351,49 +351,7 @@
    "casas": 0.1997
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC27MEMLAL",
-   "ticker": "KXNBAGAME-26DEC27MEMLAL-MEM",
-   "nombre": "MEM",
-   "rival": "LAL",
-   "marcador_entrada": "30-25, cuarto 1, quedan 0.0",
-   "prob_modelo": 0.645,
-   "ventaja": 0.055,
-   "abierta_ts": "2026-12-28T02:41:02+00:00",
-   "comision": 0.28,
-   "contratos": 16,
-   "entrada": 0.59,
-   "objetivo": 0.66,
-   "stop": 0.52,
-   "recorrido": [
-    [
-     "2026-12-28T02:46:02+00:00",
-     0.64
-    ],
-    [
-     "2026-12-28T02:51:02+00:00",
-     0.57
-    ],
-    [
-     "2026-12-28T02:56:02+00:00",
-     0.62
-    ],
-    [
-     "2026-12-28T03:01:02+00:00",
-     0.6
-    ],
-    [
-     "2026-12-28T03:06:02+00:00",
-     0.63
-    ]
-   ],
-   "bid_minimo": 0.57,
-   "bid_maximo": 0.64
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -5856,6 +5814,55 @@
    "cierre_ts": "2026-12-28T02:21:02+00:00",
    "motivo": "stop -12%",
    "ganancia": -3.55
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC27MEMLAL",
+   "ticker": "KXNBAGAME-26DEC27MEMLAL-MEM",
+   "nombre": "MEM",
+   "rival": "LAL",
+   "marcador_entrada": "30-25, cuarto 1, quedan 0.0",
+   "prob_modelo": 0.645,
+   "ventaja": 0.055,
+   "abierta_ts": "2026-12-28T02:41:02+00:00",
+   "comision": 0.28,
+   "contratos": 16,
+   "entrada": 0.59,
+   "objetivo": 0.66,
+   "stop": 0.52,
+   "recorrido": [
+    [
+     "2026-12-28T02:46:02+00:00",
+     0.64
+    ],
+    [
+     "2026-12-28T02:51:02+00:00",
+     0.57
+    ],
+    [
+     "2026-12-28T02:56:02+00:00",
+     0.62
+    ],
+    [
+     "2026-12-28T03:01:02+00:00",
+     0.6
+    ],
+    [
+     "2026-12-28T03:06:02+00:00",
+     0.63
+    ],
+    [
+     "2026-12-28T03:11:02+00:00",
+     0.69
+    ]
+   ],
+   "bid_minimo": 0.57,
+   "bid_maximo": 0.69,
+   "cierre_precio": 0.66,
+   "cierre_ts": "2026-12-28T03:11:02+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 0.84
   }
  ]
 }
