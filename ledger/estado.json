@@ -1,19 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC25MIABOS-MIA": {
-   "p": 0.3326,
-   "kalshi": 0.335,
-   "apertura": 0.325,
-   "ts": "2026-12-25T19:48:28+00:00",
-   "casas": 0.3302
-  },
-  "KXNBAGAME-26DEC25MIABOS-BOS": {
-   "p": 0.6674,
-   "kalshi": 0.665,
-   "apertura": 0.675,
-   "ts": "2026-12-25T19:48:28+00:00",
-   "casas": 0.6698
-  },
   "KXNBAGAME-26DEC25PHILAL-PHI": {
    "p": 0.4501,
    "kalshi": 0.445,
@@ -337,60 +323,60 @@
    "casas": 0.1997
   },
   "KXNBAGAME-26DEC28NOPTOR-NOP": {
-   "p": 0.3944,
-   "kalshi": 0.397,
+   "p": 0.3884,
+   "kalshi": 0.385,
    "apertura": 0.385,
-   "ts": "2026-12-28T17:31:45+00:00",
+   "ts": "2026-12-28T20:45:19+00:00",
    "casas": 0.3918
   },
   "KXNBAGAME-26DEC28NOPTOR-TOR": {
-   "p": 0.6056,
-   "kalshi": 0.603,
+   "p": 0.6116,
+   "kalshi": 0.615,
    "apertura": 0.615,
-   "ts": "2026-12-28T17:31:45+00:00",
+   "ts": "2026-12-28T20:45:19+00:00",
    "casas": 0.6082
   },
   "KXNBAGAME-26DEC28CLEBOS-CLE": {
    "p": 0.2272,
    "kalshi": 0.225,
    "apertura": 0.225,
-   "ts": "2026-12-28T17:31:45+00:00",
+   "ts": "2026-12-28T20:45:19+00:00",
    "casas": 0.2293
   },
   "KXNBAGAME-26DEC28CLEBOS-BOS": {
    "p": 0.7728,
    "kalshi": 0.775,
    "apertura": 0.775,
-   "ts": "2026-12-28T17:31:45+00:00",
+   "ts": "2026-12-28T20:45:19+00:00",
    "casas": 0.7707
   },
   "KXNBAGAME-26DEC28GSWPHX-GSW": {
-   "p": 0.2407,
-   "kalshi": 0.2388,
+   "p": 0.24,
+   "kalshi": 0.2374,
    "apertura": 0.245,
-   "ts": "2026-12-28T17:31:45+00:00",
+   "ts": "2026-12-28T20:45:19+00:00",
    "casas": 0.2427
   },
   "KXNBAGAME-26DEC28GSWPHX-PHX": {
-   "p": 0.7593,
-   "kalshi": 0.7612,
+   "p": 0.76,
+   "kalshi": 0.7626,
    "apertura": 0.755,
-   "ts": "2026-12-28T17:31:45+00:00",
+   "ts": "2026-12-28T20:45:19+00:00",
    "casas": 0.7573
   },
   "KXNBAGAME-26DEC28MINDEN-MIN": {
-   "p": 0.3424,
-   "kalshi": 0.3416,
+   "p": 0.337,
+   "kalshi": 0.3417,
    "apertura": 0.345,
-   "ts": "2026-12-28T17:31:45+00:00",
-   "casas": 0.3432
+   "ts": "2026-12-28T20:45:19+00:00",
+   "casas": 0.3323
   },
   "KXNBAGAME-26DEC28MINDEN-DEN": {
-   "p": 0.6576,
-   "kalshi": 0.6584,
+   "p": 0.663,
+   "kalshi": 0.6583,
    "apertura": 0.655,
-   "ts": "2026-12-28T17:31:45+00:00",
-   "casas": 0.6568
+   "ts": "2026-12-28T20:45:19+00:00",
+   "casas": 0.6677
   }
  },
  "abiertas": [],
