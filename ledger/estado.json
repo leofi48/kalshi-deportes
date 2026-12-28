@@ -298,60 +298,78 @@
    "p": 0.1895,
    "kalshi": 0.185,
    "apertura": 0.215,
-   "ts": "2026-12-28T00:15:42+00:00",
+   "ts": "2026-12-28T00:20:41+00:00",
    "casas": 0.1941
   },
   "KXNBAGAME-26DEC27INDDEN-DEN": {
    "p": 0.8105,
    "kalshi": 0.815,
    "apertura": 0.785,
-   "ts": "2026-12-28T00:15:42+00:00",
+   "ts": "2026-12-28T00:20:41+00:00",
    "casas": 0.8059
   },
   "KXNBAGAME-26DEC27MINGSW-MIN": {
-   "p": 0.4981,
-   "kalshi": 0.495,
+   "p": 0.4968,
+   "kalshi": 0.4925,
    "apertura": 0.515,
-   "ts": "2026-12-28T00:15:42+00:00",
+   "ts": "2026-12-28T00:20:41+00:00",
    "casas": 0.5011
   },
   "KXNBAGAME-26DEC27MINGSW-GSW": {
-   "p": 0.5019,
-   "kalshi": 0.505,
+   "p": 0.5032,
+   "kalshi": 0.5075,
    "apertura": 0.485,
-   "ts": "2026-12-28T00:15:42+00:00",
+   "ts": "2026-12-28T00:20:41+00:00",
    "casas": 0.4989
   },
   "KXNBAGAME-26DEC27MEMLAL-MEM": {
-   "p": 0.5274,
-   "kalshi": 0.535,
+   "p": 0.5224,
+   "kalshi": 0.525,
    "apertura": 0.455,
-   "ts": "2026-12-28T00:15:42+00:00",
+   "ts": "2026-12-28T00:20:41+00:00",
    "casas": 0.5198
   },
   "KXNBAGAME-26DEC27MEMLAL-LAL": {
-   "p": 0.4726,
-   "kalshi": 0.465,
+   "p": 0.4776,
+   "kalshi": 0.475,
    "apertura": 0.545,
-   "ts": "2026-12-28T00:15:42+00:00",
+   "ts": "2026-12-28T00:20:41+00:00",
    "casas": 0.4802
   },
   "KXNBAGAME-26DEC27PHILAC-PHI": {
    "p": 0.7686,
    "kalshi": 0.775,
    "apertura": 0.7739,
-   "ts": "2026-12-28T00:15:42+00:00",
+   "ts": "2026-12-28T00:20:41+00:00",
    "casas": 0.7622
   },
   "KXNBAGAME-26DEC27PHILAC-LAC": {
    "p": 0.2314,
    "kalshi": 0.225,
    "apertura": 0.2261,
-   "ts": "2026-12-28T00:15:42+00:00",
+   "ts": "2026-12-28T00:20:41+00:00",
    "casas": 0.2378
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC27PORDET",
+   "ticker": "KXNBAGAME-26DEC27PORDET-DET",
+   "nombre": "DET",
+   "rival": "POR",
+   "marcador_entrada": "12-6, cuarto 1, quedan 7:13",
+   "prob_modelo": 0.708,
+   "ventaja": 0.068,
+   "abierta_ts": "2026-12-28T00:20:42+00:00",
+   "comision": 0.25,
+   "contratos": 15,
+   "entrada": 0.64,
+   "objetivo": 0.72,
+   "stop": 0.56
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
