@@ -351,7 +351,25 @@
    "casas": 0.1997
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC27MEMLAL",
+   "ticker": "KXNBAGAME-26DEC27MEMLAL-MEM",
+   "nombre": "MEM",
+   "rival": "LAL",
+   "marcador_entrada": "30-25, cuarto 1, quedan 0.0",
+   "prob_modelo": 0.645,
+   "ventaja": 0.055,
+   "abierta_ts": "2026-12-28T02:41:02+00:00",
+   "comision": 0.28,
+   "contratos": 16,
+   "entrada": 0.59,
+   "objetivo": 0.66,
+   "stop": 0.52
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
