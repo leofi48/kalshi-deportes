@@ -341,31 +341,6 @@
   {
    "modo": "practica",
    "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC28MINDEN",
-   "ticker": "KXNBAGAME-26DEC28MINDEN-DEN",
-   "nombre": "DEN",
-   "rival": "MIN",
-   "marcador_entrada": "8-5, cuarto 1, quedan 8:23",
-   "prob_modelo": 0.7567,
-   "ventaja": 0.0767,
-   "abierta_ts": "2026-12-29T03:51:58+00:00",
-   "comision": 0.22,
-   "contratos": 14,
-   "entrada": 0.68,
-   "objetivo": 0.77,
-   "stop": 0.6,
-   "recorrido": [
-    [
-     "2026-12-29T03:56:58+00:00",
-     0.61
-    ]
-   ],
-   "bid_minimo": 0.61,
-   "bid_maximo": 0.61
-  },
-  {
-   "modo": "practica",
-   "deporte": "nba",
    "evento": "KXNBAGAME-26DEC28GSWPHX",
    "ticker": "KXNBAGAME-26DEC28GSWPHX-PHX",
    "nombre": "PHX",
@@ -378,7 +353,15 @@
    "contratos": 11,
    "entrada": 0.84,
    "objetivo": 0.94,
-   "stop": 0.74
+   "stop": 0.74,
+   "recorrido": [
+    [
+     "2026-12-29T04:01:58+00:00",
+     0.85
+    ]
+   ],
+   "bid_minimo": 0.85,
+   "bid_maximo": 0.85
   }
  ],
  "cerradas": [
@@ -6006,6 +5989,39 @@
    "cierre_ts": "2026-12-29T03:36:59+00:00",
    "motivo": "venta +12%",
    "ganancia": 0.99
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC28MINDEN",
+   "ticker": "KXNBAGAME-26DEC28MINDEN-DEN",
+   "nombre": "DEN",
+   "rival": "MIN",
+   "marcador_entrada": "8-5, cuarto 1, quedan 8:23",
+   "prob_modelo": 0.7567,
+   "ventaja": 0.0767,
+   "abierta_ts": "2026-12-29T03:51:58+00:00",
+   "comision": 0.22,
+   "contratos": 14,
+   "entrada": 0.68,
+   "objetivo": 0.77,
+   "stop": 0.6,
+   "recorrido": [
+    [
+     "2026-12-29T03:56:58+00:00",
+     0.61
+    ],
+    [
+     "2026-12-29T04:01:58+00:00",
+     0.56
+    ]
+   ],
+   "bid_minimo": 0.56,
+   "bid_maximo": 0.61,
+   "cierre_precio": 0.56,
+   "cierre_ts": "2026-12-29T04:01:58+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -2.15
   }
  ]
 }
