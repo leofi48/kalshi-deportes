@@ -1,19 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC25DENGSW-DEN": {
-   "p": 0.577,
-   "kalshi": 0.5693,
-   "apertura": 0.5879,
-   "ts": "2026-12-26T03:39:21+00:00",
-   "casas": 0.5847
-  },
-  "KXNBAGAME-26DEC25DENGSW-GSW": {
-   "p": 0.423,
-   "kalshi": 0.4307,
-   "apertura": 0.4121,
-   "ts": "2026-12-26T03:39:21+00:00",
-   "casas": 0.4153
-  },
   "KXNBAGAME-26DEC26PORWAS-POR": {
    "p": 0.7249,
    "kalshi": 0.725,
@@ -340,14 +326,14 @@
    "p": 0.3145,
    "kalshi": 0.315,
    "apertura": 0.345,
-   "ts": "2026-12-29T03:36:58+00:00",
+   "ts": "2026-12-29T03:41:58+00:00",
    "casas": 0.3139
   },
   "KXNBAGAME-26DEC28MINDEN-DEN": {
    "p": 0.6855,
    "kalshi": 0.685,
    "apertura": 0.655,
-   "ts": "2026-12-29T03:36:58+00:00",
+   "ts": "2026-12-29T03:41:58+00:00",
    "casas": 0.6861
   }
  },
