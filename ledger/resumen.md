@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | BOS vs CLE | 84¢ | 94¢ | 74¢ | 11 |
 
 ## Últimas cerradas
 

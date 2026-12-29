@@ -326,32 +326,50 @@
    "p": 0.255,
    "kalshi": 0.255,
    "apertura": 0.245,
-   "ts": "2026-12-29T01:25:21+00:00",
+   "ts": "2026-12-29T01:30:21+00:00",
    "casas": 0.2549
   },
   "KXNBAGAME-26DEC28GSWPHX-PHX": {
    "p": 0.745,
    "kalshi": 0.745,
    "apertura": 0.755,
-   "ts": "2026-12-29T01:25:21+00:00",
+   "ts": "2026-12-29T01:30:21+00:00",
    "casas": 0.7451
   },
   "KXNBAGAME-26DEC28MINDEN-MIN": {
-   "p": 0.3137,
-   "kalshi": 0.3134,
+   "p": 0.3129,
+   "kalshi": 0.3119,
    "apertura": 0.345,
-   "ts": "2026-12-29T01:25:21+00:00",
+   "ts": "2026-12-29T01:30:21+00:00",
    "casas": 0.3139
   },
   "KXNBAGAME-26DEC28MINDEN-DEN": {
-   "p": 0.6863,
-   "kalshi": 0.6866,
+   "p": 0.6871,
+   "kalshi": 0.6881,
    "apertura": 0.655,
-   "ts": "2026-12-29T01:25:21+00:00",
+   "ts": "2026-12-29T01:30:21+00:00",
    "casas": 0.6861
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC28CLEBOS",
+   "ticker": "KXNBAGAME-26DEC28CLEBOS-BOS",
+   "nombre": "BOS",
+   "rival": "CLE",
+   "marcador_entrada": "19-11, cuarto 1, quedan 4:10",
+   "prob_modelo": 0.9056,
+   "ventaja": 0.0656,
+   "abierta_ts": "2026-12-29T01:30:21+00:00",
+   "comision": 0.11,
+   "contratos": 11,
+   "entrada": 0.84,
+   "objetivo": 0.94,
+   "stop": 0.74
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
