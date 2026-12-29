@@ -337,7 +337,25 @@
    "casas": 0.6861
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC28MINDEN",
+   "ticker": "KXNBAGAME-26DEC28MINDEN-DEN",
+   "nombre": "DEN",
+   "rival": "MIN",
+   "marcador_entrada": "8-5, cuarto 1, quedan 8:23",
+   "prob_modelo": 0.7567,
+   "ventaja": 0.0767,
+   "abierta_ts": "2026-12-29T03:51:58+00:00",
+   "comision": 0.22,
+   "contratos": 14,
+   "entrada": 0.68,
+   "objetivo": 0.77,
+   "stop": 0.6
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
