@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | DEN vs MIN | 68¢ | 77¢ | 60¢ | 14 |
+| nba | PHX vs GS | 84¢ | 94¢ | 74¢ | 11 |
 
 ## Últimas cerradas
 
