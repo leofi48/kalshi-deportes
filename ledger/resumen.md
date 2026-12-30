@@ -8,6 +8,7 @@
 |---|---|---|---|---|---|
 | nba | CHA vs ORL | 64¢ | 72¢ | 56¢ | 15 |
 | nba | CHI vs ATL | 38¢ | 43¢ | 33¢ | 26 |
+| nba | IND vs LAC | 83¢ | 93¢ | 73¢ | 12 |
 
 ## Últimas cerradas
 
