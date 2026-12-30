@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | CHA vs ORL | 64¢ | 72¢ | 56¢ | 15 |
+| nba | CHI vs ATL | 38¢ | 43¢ | 33¢ | 26 |
 
 ## Últimas cerradas
 
