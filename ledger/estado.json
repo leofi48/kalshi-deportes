@@ -326,97 +326,46 @@
    "p": 0.2416,
    "kalshi": 0.235,
    "apertura": 0.2587,
-   "ts": "2026-12-30T01:22:48+00:00",
+   "ts": "2026-12-30T01:27:48+00:00",
    "casas": 0.2482
   },
   "KXNBAGAME-26DEC29BKNPOR-POR": {
    "p": 0.7584,
    "kalshi": 0.765,
    "apertura": 0.7413,
-   "ts": "2026-12-30T01:22:48+00:00",
+   "ts": "2026-12-30T01:27:48+00:00",
    "casas": 0.7518
   },
   "KXNBAGAME-26DEC29PHISAC-PHI": {
-   "p": 0.758,
-   "kalshi": 0.765,
+   "p": 0.7493,
+   "kalshi": 0.7475,
    "apertura": 0.775,
-   "ts": "2026-12-30T01:22:48+00:00",
+   "ts": "2026-12-30T01:27:48+00:00",
    "casas": 0.7511
   },
   "KXNBAGAME-26DEC29PHISAC-SAC": {
-   "p": 0.242,
-   "kalshi": 0.235,
+   "p": 0.2507,
+   "kalshi": 0.2525,
    "apertura": 0.225,
-   "ts": "2026-12-30T01:22:48+00:00",
+   "ts": "2026-12-30T01:27:48+00:00",
    "casas": 0.2489
   },
   "KXNBAGAME-26DEC29HOULAL-HOU": {
-   "p": 0.5726,
-   "kalshi": 0.5721,
+   "p": 0.5712,
+   "kalshi": 0.5693,
    "apertura": 0.5721,
-   "ts": "2026-12-30T01:22:48+00:00",
+   "ts": "2026-12-30T01:27:48+00:00",
    "casas": 0.5731
   },
   "KXNBAGAME-26DEC29HOULAL-LAL": {
-   "p": 0.4274,
-   "kalshi": 0.4279,
+   "p": 0.4288,
+   "kalshi": 0.4307,
    "apertura": 0.4279,
-   "ts": "2026-12-30T01:22:48+00:00",
+   "ts": "2026-12-30T01:27:48+00:00",
    "casas": 0.4269
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC29SASMEM",
-   "ticker": "KXNBAGAME-26DEC29SASMEM-SAS",
-   "nombre": "SA",
-   "rival": "MEM",
-   "marcador_entrada": "10-5, cuarto 1, quedan 7:18",
-   "prob_modelo": 0.7943,
-   "ventaja": 0.0643,
-   "abierta_ts": "2026-12-30T01:17:49+00:00",
-   "comision": 0.18,
-   "contratos": 13,
-   "entrada": 0.73,
-   "objetivo": 0.82,
-   "stop": 0.64,
-   "recorrido": [
-    [
-     "2026-12-30T01:22:49+00:00",
-     0.78
-    ]
-   ],
-   "bid_minimo": 0.78,
-   "bid_maximo": 0.78
-  },
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC29MIADAL",
-   "ticker": "KXNBAGAME-26DEC29MIADAL-DAL",
-   "nombre": "DAL",
-   "rival": "MIA",
-   "marcador_entrada": "7-5, cuarto 1, quedan 9:01",
-   "prob_modelo": 0.5184,
-   "ventaja": 0.0584,
-   "abierta_ts": "2026-12-30T01:17:49+00:00",
-   "comision": 0.37,
-   "contratos": 21,
-   "entrada": 0.46,
-   "objetivo": 0.52,
-   "stop": 0.4,
-   "recorrido": [
-    [
-     "2026-12-30T01:22:49+00:00",
-     0.48
-    ]
-   ],
-   "bid_minimo": 0.48,
-   "bid_maximo": 0.48
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -6260,6 +6209,72 @@
    "cierre_ts": "2026-12-30T01:17:49+00:00",
    "motivo": "stop -12%",
    "ganancia": -4.11
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC29SASMEM",
+   "ticker": "KXNBAGAME-26DEC29SASMEM-SAS",
+   "nombre": "SA",
+   "rival": "MEM",
+   "marcador_entrada": "10-5, cuarto 1, quedan 7:18",
+   "prob_modelo": 0.7943,
+   "ventaja": 0.0643,
+   "abierta_ts": "2026-12-30T01:17:49+00:00",
+   "comision": 0.18,
+   "contratos": 13,
+   "entrada": 0.73,
+   "objetivo": 0.82,
+   "stop": 0.64,
+   "recorrido": [
+    [
+     "2026-12-30T01:22:49+00:00",
+     0.78
+    ],
+    [
+     "2026-12-30T01:27:49+00:00",
+     0.84
+    ]
+   ],
+   "bid_minimo": 0.78,
+   "bid_maximo": 0.84,
+   "cierre_precio": 0.82,
+   "cierre_ts": "2026-12-30T01:27:49+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 0.99
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC29MIADAL",
+   "ticker": "KXNBAGAME-26DEC29MIADAL-DAL",
+   "nombre": "DAL",
+   "rival": "MIA",
+   "marcador_entrada": "7-5, cuarto 1, quedan 9:01",
+   "prob_modelo": 0.5184,
+   "ventaja": 0.0584,
+   "abierta_ts": "2026-12-30T01:17:49+00:00",
+   "comision": 0.37,
+   "contratos": 21,
+   "entrada": 0.46,
+   "objetivo": 0.52,
+   "stop": 0.4,
+   "recorrido": [
+    [
+     "2026-12-30T01:22:49+00:00",
+     0.48
+    ],
+    [
+     "2026-12-30T01:27:49+00:00",
+     0.52
+    ]
+   ],
+   "bid_minimo": 0.48,
+   "bid_maximo": 0.52,
+   "cierre_precio": 0.52,
+   "cierre_ts": "2026-12-30T01:27:49+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 0.89
   }
  ]
 }

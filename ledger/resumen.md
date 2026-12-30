@@ -1,18 +1,17 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$203.01** · 167 apuestas cerradas · 78 ganadas · 89 perdidas
+**Total: -$201.13** · 169 apuestas cerradas · 80 ganadas · 89 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| nba | SA vs MEM | 73¢ | 82¢ | 64¢ | 13 |
-| nba | DAL vs MIA | 46¢ | 52¢ | 40¢ | 21 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2026-12-30 01:27 UTC | DAL vs MIA | 46¢ → 52¢ | venta +12% | +$0.89 |
+| 2026-12-30 01:27 UTC | SA vs MEM | 73¢ → 82¢ | venta +12% | +$0.99 |
 | 2026-12-30 01:17 UTC | MIL vs OKC | 19¢ → 13¢ | stop -12% | -$4.11 |
 | 2026-12-30 00:47 UTC | IND vs LAC | 83¢ → 70¢ | stop -12% | -$1.86 |
 | 2026-12-30 00:47 UTC | CHA vs ORL | 64¢ → 54¢ | stop -12% | -$2.02 |
@@ -41,5 +40,3 @@
 | 2026-12-26 18:23 UTC | WSH vs POR | 34¢ → 38¢ | venta +12% | +$0.70 |
 | 2026-12-26 03:54 UTC | GS vs DEN | 51¢ → 44¢ | stop -12% | -$2.00 |
 | 2026-12-26 01:53 UTC | MIN vs OKC | 75¢ → 62¢ | stop -12% | -$2.09 |
-| 2026-12-25 22:23 UTC | LAL vs PHI | 64¢ → 72¢ | venta +12% | +$0.95 |
-| 2026-12-25 20:23 UTC | BOS vs MIA | 76¢ → 86¢ | venta +12% | +$1.13 |
