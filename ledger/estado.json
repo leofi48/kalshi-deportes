@@ -309,87 +309,87 @@
    "casas": 0.5066
   },
   "KXNBAGAME-26DEC29MIADAL-MIA": {
-   "p": 0.5489,
-   "kalshi": 0.555,
+   "p": 0.5503,
+   "kalshi": 0.5578,
    "apertura": 0.535,
-   "ts": "2026-12-30T00:27:48+00:00",
+   "ts": "2026-12-30T00:32:48+00:00",
    "casas": 0.5427
   },
   "KXNBAGAME-26DEC29MIADAL-DAL": {
-   "p": 0.4511,
-   "kalshi": 0.445,
+   "p": 0.4497,
+   "kalshi": 0.4422,
    "apertura": 0.465,
-   "ts": "2026-12-30T00:27:48+00:00",
+   "ts": "2026-12-30T00:32:48+00:00",
    "casas": 0.4573
   },
   "KXNBAGAME-26DEC29MILOKC-MIL": {
    "p": 0.1621,
    "kalshi": 0.155,
    "apertura": 0.155,
-   "ts": "2026-12-30T00:27:48+00:00",
+   "ts": "2026-12-30T00:32:48+00:00",
    "casas": 0.1691
   },
   "KXNBAGAME-26DEC29MILOKC-OKC": {
    "p": 0.8379,
    "kalshi": 0.845,
    "apertura": 0.845,
-   "ts": "2026-12-30T00:27:48+00:00",
+   "ts": "2026-12-30T00:32:48+00:00",
    "casas": 0.8309
   },
   "KXNBAGAME-26DEC29SASMEM-SAS": {
-   "p": 0.6849,
-   "kalshi": 0.685,
+   "p": 0.6799,
+   "kalshi": 0.675,
    "apertura": 0.599,
-   "ts": "2026-12-30T00:27:48+00:00",
+   "ts": "2026-12-30T00:32:48+00:00",
    "casas": 0.6849
   },
   "KXNBAGAME-26DEC29SASMEM-MEM": {
-   "p": 0.3151,
-   "kalshi": 0.315,
+   "p": 0.3201,
+   "kalshi": 0.325,
    "apertura": 0.401,
-   "ts": "2026-12-30T00:27:48+00:00",
+   "ts": "2026-12-30T00:32:48+00:00",
    "casas": 0.3151
   },
   "KXNBAGAME-26DEC29BKNPOR-BKN": {
    "p": 0.2416,
    "kalshi": 0.235,
    "apertura": 0.2587,
-   "ts": "2026-12-30T00:27:48+00:00",
+   "ts": "2026-12-30T00:32:48+00:00",
    "casas": 0.2482
   },
   "KXNBAGAME-26DEC29BKNPOR-POR": {
    "p": 0.7584,
    "kalshi": 0.765,
    "apertura": 0.7413,
-   "ts": "2026-12-30T00:27:48+00:00",
+   "ts": "2026-12-30T00:32:48+00:00",
    "casas": 0.7518
   },
   "KXNBAGAME-26DEC29PHISAC-PHI": {
    "p": 0.758,
    "kalshi": 0.765,
    "apertura": 0.775,
-   "ts": "2026-12-30T00:27:48+00:00",
+   "ts": "2026-12-30T00:32:48+00:00",
    "casas": 0.7511
   },
   "KXNBAGAME-26DEC29PHISAC-SAC": {
    "p": 0.242,
    "kalshi": 0.235,
    "apertura": 0.225,
-   "ts": "2026-12-30T00:27:48+00:00",
+   "ts": "2026-12-30T00:32:48+00:00",
    "casas": 0.2489
   },
   "KXNBAGAME-26DEC29HOULAL-HOU": {
-   "p": 0.5741,
-   "kalshi": 0.575,
+   "p": 0.5726,
+   "kalshi": 0.5721,
    "apertura": 0.5721,
-   "ts": "2026-12-30T00:27:48+00:00",
+   "ts": "2026-12-30T00:32:48+00:00",
    "casas": 0.5731
   },
   "KXNBAGAME-26DEC29HOULAL-LAL": {
-   "p": 0.4259,
-   "kalshi": 0.425,
+   "p": 0.4274,
+   "kalshi": 0.4279,
    "apertura": 0.4279,
-   "ts": "2026-12-30T00:27:48+00:00",
+   "ts": "2026-12-30T00:32:48+00:00",
    "casas": 0.4269
   }
  },
@@ -418,35 +418,14 @@
     [
      "2026-12-30T00:27:49+00:00",
      0.67
+    ],
+    [
+     "2026-12-30T00:32:49+00:00",
+     0.66
     ]
    ],
    "bid_minimo": 0.64,
    "bid_maximo": 0.67
-  },
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC29CHIATL",
-   "ticker": "KXNBAGAME-26DEC29CHIATL-CHI",
-   "nombre": "CHI",
-   "rival": "ATL",
-   "marcador_entrada": "14-11, cuarto 1, quedan 6:54",
-   "prob_modelo": 0.4375,
-   "ventaja": 0.0575,
-   "abierta_ts": "2026-12-30T00:22:49+00:00",
-   "comision": 0.43,
-   "contratos": 26,
-   "entrada": 0.38,
-   "objetivo": 0.43,
-   "stop": 0.33,
-   "recorrido": [
-    [
-     "2026-12-30T00:27:49+00:00",
-     0.37
-    ]
-   ],
-   "bid_minimo": 0.37,
-   "bid_maximo": 0.37
   },
   {
    "modo": "practica",
@@ -463,7 +442,15 @@
    "contratos": 12,
    "entrada": 0.83,
    "objetivo": 0.93,
-   "stop": 0.73
+   "stop": 0.73,
+   "recorrido": [
+    [
+     "2026-12-30T00:32:49+00:00",
+     0.79
+    ]
+   ],
+   "bid_minimo": 0.79,
+   "bid_maximo": 0.79
   }
  ],
  "cerradas": [
@@ -6157,6 +6144,39 @@
    "cierre_ts": "2026-12-29T04:06:58+00:00",
    "motivo": "venta +12%",
    "ganancia": 0.99
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC29CHIATL",
+   "ticker": "KXNBAGAME-26DEC29CHIATL-CHI",
+   "nombre": "CHI",
+   "rival": "ATL",
+   "marcador_entrada": "14-11, cuarto 1, quedan 6:54",
+   "prob_modelo": 0.4375,
+   "ventaja": 0.0575,
+   "abierta_ts": "2026-12-30T00:22:49+00:00",
+   "comision": 0.43,
+   "contratos": 26,
+   "entrada": 0.38,
+   "objetivo": 0.43,
+   "stop": 0.33,
+   "recorrido": [
+    [
+     "2026-12-30T00:27:49+00:00",
+     0.37
+    ],
+    [
+     "2026-12-30T00:32:49+00:00",
+     0.48
+    ]
+   ],
+   "bid_minimo": 0.37,
+   "bid_maximo": 0.48,
+   "cierre_precio": 0.43,
+   "cierre_ts": "2026-12-30T00:32:49+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 0.87
   }
  ]
 }
