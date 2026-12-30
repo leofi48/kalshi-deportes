@@ -326,42 +326,42 @@
    "p": 0.2416,
    "kalshi": 0.235,
    "apertura": 0.2587,
-   "ts": "2026-12-30T01:12:48+00:00",
+   "ts": "2026-12-30T01:17:49+00:00",
    "casas": 0.2482
   },
   "KXNBAGAME-26DEC29BKNPOR-POR": {
    "p": 0.7584,
    "kalshi": 0.765,
    "apertura": 0.7413,
-   "ts": "2026-12-30T01:12:48+00:00",
+   "ts": "2026-12-30T01:17:49+00:00",
    "casas": 0.7518
   },
   "KXNBAGAME-26DEC29PHISAC-PHI": {
    "p": 0.758,
    "kalshi": 0.765,
    "apertura": 0.775,
-   "ts": "2026-12-30T01:12:48+00:00",
+   "ts": "2026-12-30T01:17:49+00:00",
    "casas": 0.7511
   },
   "KXNBAGAME-26DEC29PHISAC-SAC": {
    "p": 0.242,
    "kalshi": 0.235,
    "apertura": 0.225,
-   "ts": "2026-12-30T01:12:48+00:00",
+   "ts": "2026-12-30T01:17:49+00:00",
    "casas": 0.2489
   },
   "KXNBAGAME-26DEC29HOULAL-HOU": {
-   "p": 0.5741,
-   "kalshi": 0.575,
+   "p": 0.5751,
+   "kalshi": 0.5771,
    "apertura": 0.5721,
-   "ts": "2026-12-30T01:12:48+00:00",
+   "ts": "2026-12-30T01:17:49+00:00",
    "casas": 0.5731
   },
   "KXNBAGAME-26DEC29HOULAL-LAL": {
-   "p": 0.4259,
-   "kalshi": 0.425,
+   "p": 0.4249,
+   "kalshi": 0.4229,
    "apertura": 0.4279,
-   "ts": "2026-12-30T01:12:48+00:00",
+   "ts": "2026-12-30T01:17:49+00:00",
    "casas": 0.4269
   }
  },
@@ -369,19 +369,36 @@
   {
    "modo": "practica",
    "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC29MILOKC",
-   "ticker": "KXNBAGAME-26DEC29MILOKC-MIL",
-   "nombre": "MIL",
-   "rival": "OKC",
-   "marcador_entrada": "9-5, cuarto 1, quedan 10:24",
-   "prob_modelo": 0.2638,
-   "ventaja": 0.0738,
-   "abierta_ts": "2026-12-30T01:12:49+00:00",
-   "comision": 0.57,
-   "contratos": 52,
-   "entrada": 0.19,
-   "objetivo": 0.22,
-   "stop": 0.17
+   "evento": "KXNBAGAME-26DEC29SASMEM",
+   "ticker": "KXNBAGAME-26DEC29SASMEM-SAS",
+   "nombre": "SA",
+   "rival": "MEM",
+   "marcador_entrada": "10-5, cuarto 1, quedan 7:18",
+   "prob_modelo": 0.7943,
+   "ventaja": 0.0643,
+   "abierta_ts": "2026-12-30T01:17:49+00:00",
+   "comision": 0.18,
+   "contratos": 13,
+   "entrada": 0.73,
+   "objetivo": 0.82,
+   "stop": 0.64
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC29MIADAL",
+   "ticker": "KXNBAGAME-26DEC29MIADAL-DAL",
+   "nombre": "DAL",
+   "rival": "MIA",
+   "marcador_entrada": "7-5, cuarto 1, quedan 9:01",
+   "prob_modelo": 0.5184,
+   "ventaja": 0.0584,
+   "abierta_ts": "2026-12-30T01:17:49+00:00",
+   "comision": 0.37,
+   "contratos": 21,
+   "entrada": 0.46,
+   "objetivo": 0.52,
+   "stop": 0.4
   }
  ],
  "cerradas": [
@@ -6198,6 +6215,35 @@
    "cierre_ts": "2026-12-30T00:47:49+00:00",
    "motivo": "stop -12%",
    "ganancia": -1.86
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC29MILOKC",
+   "ticker": "KXNBAGAME-26DEC29MILOKC-MIL",
+   "nombre": "MIL",
+   "rival": "OKC",
+   "marcador_entrada": "9-5, cuarto 1, quedan 10:24",
+   "prob_modelo": 0.2638,
+   "ventaja": 0.0738,
+   "abierta_ts": "2026-12-30T01:12:49+00:00",
+   "comision": 0.57,
+   "contratos": 52,
+   "entrada": 0.19,
+   "objetivo": 0.22,
+   "stop": 0.17,
+   "recorrido": [
+    [
+     "2026-12-30T01:17:49+00:00",
+     0.13
+    ]
+   ],
+   "bid_minimo": 0.13,
+   "bid_maximo": 0.13,
+   "cierre_precio": 0.13,
+   "cierre_ts": "2026-12-30T01:17:49+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -4.11
   }
  ]
 }
