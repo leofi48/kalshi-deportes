@@ -351,37 +351,7 @@
    "casas": 0.4705
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC29HOULAL",
-   "ticker": "KXNBAGAME-26DEC29HOULAL-LAL",
-   "nombre": "LAL",
-   "rival": "HOU",
-   "marcador_entrada": "25-18, cuarto 1, quedan 1:49",
-   "prob_modelo": 0.6979,
-   "ventaja": 0.0679,
-   "abierta_ts": "2026-12-30T04:08:15+00:00",
-   "comision": 0.25,
-   "contratos": 15,
-   "entrada": 0.63,
-   "objetivo": 0.71,
-   "stop": 0.55,
-   "recorrido": [
-    [
-     "2026-12-30T04:13:15+00:00",
-     0.68
-    ],
-    [
-     "2026-12-30T04:18:15+00:00",
-     0.65
-    ]
-   ],
-   "bid_minimo": 0.65,
-   "bid_maximo": 0.68
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -6291,6 +6261,43 @@
    "cierre_ts": "2026-12-30T01:27:49+00:00",
    "motivo": "venta +12%",
    "ganancia": 0.89
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC29HOULAL",
+   "ticker": "KXNBAGAME-26DEC29HOULAL-LAL",
+   "nombre": "LAL",
+   "rival": "HOU",
+   "marcador_entrada": "25-18, cuarto 1, quedan 1:49",
+   "prob_modelo": 0.6979,
+   "ventaja": 0.0679,
+   "abierta_ts": "2026-12-30T04:08:15+00:00",
+   "comision": 0.25,
+   "contratos": 15,
+   "entrada": 0.63,
+   "objetivo": 0.71,
+   "stop": 0.55,
+   "recorrido": [
+    [
+     "2026-12-30T04:13:15+00:00",
+     0.68
+    ],
+    [
+     "2026-12-30T04:18:15+00:00",
+     0.65
+    ],
+    [
+     "2026-12-30T04:23:15+00:00",
+     0.47
+    ]
+   ],
+   "bid_minimo": 0.47,
+   "bid_maximo": 0.68,
+   "cierre_precio": 0.47,
+   "cierre_ts": "2026-12-30T04:23:15+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -2.92
   }
  ]
 }
