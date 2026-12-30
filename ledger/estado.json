@@ -351,7 +351,25 @@
    "casas": 0.4705
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC29HOULAL",
+   "ticker": "KXNBAGAME-26DEC29HOULAL-LAL",
+   "nombre": "LAL",
+   "rival": "HOU",
+   "marcador_entrada": "25-18, cuarto 1, quedan 1:49",
+   "prob_modelo": 0.6979,
+   "ventaja": 0.0679,
+   "abierta_ts": "2026-12-30T04:08:15+00:00",
+   "comision": 0.25,
+   "contratos": 15,
+   "entrada": 0.63,
+   "objetivo": 0.71,
+   "stop": 0.55
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",

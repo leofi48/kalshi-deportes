@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | LAL vs HOU | 63¢ | 71¢ | 55¢ | 15 |
 
 ## Últimas cerradas
 
