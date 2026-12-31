@@ -270,60 +270,78 @@
    "p": 0.8293,
    "kalshi": 0.835,
    "apertura": 0.835,
-   "ts": "2026-12-31T01:05:24+00:00",
+   "ts": "2026-12-31T01:10:24+00:00",
    "casas": 0.8237
   },
   "KXNBAGAME-26DEC30BOSCHI-CHI": {
    "p": 0.1707,
    "kalshi": 0.165,
    "apertura": 0.165,
-   "ts": "2026-12-31T01:05:24+00:00",
+   "ts": "2026-12-31T01:10:24+00:00",
    "casas": 0.1763
   },
   "KXNBAGAME-26DEC30NYKUTA-NYK": {
    "p": 0.6642,
    "kalshi": 0.675,
    "apertura": 0.655,
-   "ts": "2026-12-31T01:05:24+00:00",
+   "ts": "2026-12-31T01:10:24+00:00",
    "casas": 0.6534
   },
   "KXNBAGAME-26DEC30NYKUTA-UTA": {
    "p": 0.3358,
    "kalshi": 0.325,
    "apertura": 0.345,
-   "ts": "2026-12-31T01:05:24+00:00",
+   "ts": "2026-12-31T01:10:24+00:00",
    "casas": 0.3466
   },
   "KXNBAGAME-26DEC30PHIPHX-PHI": {
    "p": 0.4054,
    "kalshi": 0.4109,
    "apertura": 0.425,
-   "ts": "2026-12-31T01:05:24+00:00",
+   "ts": "2026-12-31T01:10:24+00:00",
    "casas": 0.3998
   },
   "KXNBAGAME-26DEC30PHIPHX-PHX": {
    "p": 0.5946,
    "kalshi": 0.5891,
    "apertura": 0.575,
-   "ts": "2026-12-31T01:05:24+00:00",
+   "ts": "2026-12-31T01:10:24+00:00",
    "casas": 0.6002
   },
   "KXNBAGAME-26DEC30HOUGSW-HOU": {
-   "p": 0.6276,
-   "kalshi": 0.6318,
+   "p": 0.6292,
+   "kalshi": 0.635,
    "apertura": 0.7264,
-   "ts": "2026-12-31T01:05:24+00:00",
+   "ts": "2026-12-31T01:10:24+00:00",
    "casas": 0.6234
   },
   "KXNBAGAME-26DEC30HOUGSW-GSW": {
-   "p": 0.3724,
-   "kalshi": 0.3682,
+   "p": 0.3708,
+   "kalshi": 0.365,
    "apertura": 0.2736,
-   "ts": "2026-12-31T01:05:24+00:00",
+   "ts": "2026-12-31T01:10:24+00:00",
    "casas": 0.3766
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC30WASTOR",
+   "ticker": "KXNBAGAME-26DEC30WASTOR-TOR",
+   "nombre": "TOR",
+   "rival": "WSH",
+   "marcador_entrada": "36-26, cuarto 1, quedan 0.1",
+   "prob_modelo": 0.9067,
+   "ventaja": 0.0667,
+   "abierta_ts": "2026-12-31T01:10:24+00:00",
+   "comision": 0.11,
+   "contratos": 11,
+   "entrada": 0.84,
+   "objetivo": 0.94,
+   "stop": 0.74
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
