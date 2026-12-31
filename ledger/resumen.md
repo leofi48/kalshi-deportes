@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | SAC vs BKN | 50¢ | 56¢ | 44¢ | 20 |
 
 ## Últimas cerradas
 
