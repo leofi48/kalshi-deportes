@@ -7,6 +7,8 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | TOR vs WSH | 84¢ | 94¢ | 74¢ | 11 |
+| nba | NO vs DET | 32¢ | 36¢ | 28¢ | 31 |
+| nba | CHI vs BOS | 20¢ | 23¢ | 18¢ | 49 |
 
 ## Últimas cerradas
 
