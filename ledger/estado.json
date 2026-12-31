@@ -256,47 +256,18 @@
    "p": 0.6292,
    "kalshi": 0.635,
    "apertura": 0.7264,
-   "ts": "2026-12-31T02:25:23+00:00",
+   "ts": "2026-12-31T02:30:23+00:00",
    "casas": 0.6234
   },
   "KXNBAGAME-26DEC30HOUGSW-GSW": {
    "p": 0.3708,
    "kalshi": 0.365,
    "apertura": 0.2736,
-   "ts": "2026-12-31T02:25:23+00:00",
+   "ts": "2026-12-31T02:30:23+00:00",
    "casas": 0.3766
   }
  },
  "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC30PHIPHX",
-   "ticker": "KXNBAGAME-26DEC30PHIPHX-PHX",
-   "nombre": "PHX",
-   "rival": "PHI",
-   "marcador_entrada": "7-2, cuarto 1, quedan 9:21",
-   "prob_modelo": 0.7286,
-   "ventaja": 0.0886,
-   "abierta_ts": "2026-12-31T02:15:25+00:00",
-   "comision": 0.25,
-   "contratos": 15,
-   "entrada": 0.64,
-   "objetivo": 0.72,
-   "stop": 0.56,
-   "recorrido": [
-    [
-     "2026-12-31T02:20:25+00:00",
-     0.66
-    ],
-    [
-     "2026-12-31T02:25:23+00:00",
-     0.61
-    ]
-   ],
-   "bid_minimo": 0.61,
-   "bid_maximo": 0.66
-  },
   {
    "modo": "practica",
    "deporte": "nba",
@@ -321,6 +292,10 @@
     [
      "2026-12-31T02:25:23+00:00",
      0.85
+    ],
+    [
+     "2026-12-31T02:30:23+00:00",
+     0.8
     ]
    ],
    "bid_minimo": 0.79,
@@ -6380,6 +6355,43 @@
    "cierre_ts": "2026-12-31T01:35:24+00:00",
    "motivo": "stop -12%",
    "ganancia": -3.36
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC30PHIPHX",
+   "ticker": "KXNBAGAME-26DEC30PHIPHX-PHX",
+   "nombre": "PHX",
+   "rival": "PHI",
+   "marcador_entrada": "7-2, cuarto 1, quedan 9:21",
+   "prob_modelo": 0.7286,
+   "ventaja": 0.0886,
+   "abierta_ts": "2026-12-31T02:15:25+00:00",
+   "comision": 0.25,
+   "contratos": 15,
+   "entrada": 0.64,
+   "objetivo": 0.72,
+   "stop": 0.56,
+   "recorrido": [
+    [
+     "2026-12-31T02:20:25+00:00",
+     0.66
+    ],
+    [
+     "2026-12-31T02:25:23+00:00",
+     0.61
+    ],
+    [
+     "2026-12-31T02:30:23+00:00",
+     0.51
+    ]
+   ],
+   "bid_minimo": 0.51,
+   "bid_maximo": 0.66,
+   "cierre_precio": 0.51,
+   "cierre_ts": "2026-12-31T02:30:23+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -2.47
   }
  ]
 }
