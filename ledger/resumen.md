@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | GS vs HOU | 39¢ | 44¢ | 34¢ | 25 |
 
 ## Últimas cerradas
 
