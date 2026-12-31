@@ -4,7 +4,10 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | PHX vs PHI | 64¢ | 72¢ | 56¢ | 15 |
+| nba | NY vs UTAH | 76¢ | 86¢ | 67¢ | 13 |
 
 ## Últimas cerradas
 

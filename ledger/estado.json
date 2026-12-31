@@ -256,18 +256,53 @@
    "p": 0.6292,
    "kalshi": 0.635,
    "apertura": 0.7264,
-   "ts": "2026-12-31T02:10:24+00:00",
+   "ts": "2026-12-31T02:15:24+00:00",
    "casas": 0.6234
   },
   "KXNBAGAME-26DEC30HOUGSW-GSW": {
    "p": 0.3708,
    "kalshi": 0.365,
    "apertura": 0.2736,
-   "ts": "2026-12-31T02:10:24+00:00",
+   "ts": "2026-12-31T02:15:24+00:00",
    "casas": 0.3766
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC30PHIPHX",
+   "ticker": "KXNBAGAME-26DEC30PHIPHX-PHX",
+   "nombre": "PHX",
+   "rival": "PHI",
+   "marcador_entrada": "7-2, cuarto 1, quedan 9:21",
+   "prob_modelo": 0.7286,
+   "ventaja": 0.0886,
+   "abierta_ts": "2026-12-31T02:15:25+00:00",
+   "comision": 0.25,
+   "contratos": 15,
+   "entrada": 0.64,
+   "objetivo": 0.72,
+   "stop": 0.56
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC30NYKUTA",
+   "ticker": "KXNBAGAME-26DEC30NYKUTA-NYK",
+   "nombre": "NY",
+   "rival": "UTAH",
+   "marcador_entrada": "8-2, cuarto 1, quedan 10:17",
+   "prob_modelo": 0.822,
+   "ventaja": 0.062,
+   "abierta_ts": "2026-12-31T02:15:25+00:00",
+   "comision": 0.17,
+   "contratos": 13,
+   "entrada": 0.76,
+   "objetivo": 0.86,
+   "stop": 0.67
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
