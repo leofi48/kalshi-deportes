@@ -1,19 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC27INDDEN-IND": {
-   "p": 0.1895,
-   "kalshi": 0.185,
-   "apertura": 0.215,
-   "ts": "2026-12-28T01:11:02+00:00",
-   "casas": 0.1941
-  },
-  "KXNBAGAME-26DEC27INDDEN-DEN": {
-   "p": 0.8105,
-   "kalshi": 0.815,
-   "apertura": 0.785,
-   "ts": "2026-12-28T01:11:02+00:00",
-   "casas": 0.8059
-  },
   "KXNBAGAME-26DEC27MINGSW-MIN": {
    "p": 0.4875,
    "kalshi": 0.485,
@@ -284,42 +270,42 @@
    "p": 0.6642,
    "kalshi": 0.675,
    "apertura": 0.655,
-   "ts": "2026-12-31T01:10:24+00:00",
+   "ts": "2026-12-31T01:15:23+00:00",
    "casas": 0.6534
   },
   "KXNBAGAME-26DEC30NYKUTA-UTA": {
    "p": 0.3358,
    "kalshi": 0.325,
    "apertura": 0.345,
-   "ts": "2026-12-31T01:10:24+00:00",
+   "ts": "2026-12-31T01:15:23+00:00",
    "casas": 0.3466
   },
   "KXNBAGAME-26DEC30PHIPHX-PHI": {
-   "p": 0.4054,
-   "kalshi": 0.4109,
+   "p": 0.4039,
+   "kalshi": 0.408,
    "apertura": 0.425,
-   "ts": "2026-12-31T01:10:24+00:00",
+   "ts": "2026-12-31T01:15:23+00:00",
    "casas": 0.3998
   },
   "KXNBAGAME-26DEC30PHIPHX-PHX": {
-   "p": 0.5946,
-   "kalshi": 0.5891,
+   "p": 0.5961,
+   "kalshi": 0.592,
    "apertura": 0.575,
-   "ts": "2026-12-31T01:10:24+00:00",
+   "ts": "2026-12-31T01:15:23+00:00",
    "casas": 0.6002
   },
   "KXNBAGAME-26DEC30HOUGSW-HOU": {
    "p": 0.6292,
    "kalshi": 0.635,
    "apertura": 0.7264,
-   "ts": "2026-12-31T01:10:24+00:00",
+   "ts": "2026-12-31T01:15:23+00:00",
    "casas": 0.6234
   },
   "KXNBAGAME-26DEC30HOUGSW-GSW": {
    "p": 0.3708,
    "kalshi": 0.365,
    "apertura": 0.2736,
-   "ts": "2026-12-31T01:10:24+00:00",
+   "ts": "2026-12-31T01:15:23+00:00",
    "casas": 0.3766
   }
  },
@@ -339,7 +325,15 @@
    "contratos": 11,
    "entrada": 0.84,
    "objetivo": 0.94,
-   "stop": 0.74
+   "stop": 0.74,
+   "recorrido": [
+    [
+     "2026-12-31T01:15:24+00:00",
+     0.86
+    ]
+   ],
+   "bid_minimo": 0.86,
+   "bid_maximo": 0.86
   }
  ],
  "cerradas": [
