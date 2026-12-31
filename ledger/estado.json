@@ -270,109 +270,46 @@
    "p": 0.6642,
    "kalshi": 0.675,
    "apertura": 0.655,
-   "ts": "2026-12-31T01:30:23+00:00",
+   "ts": "2026-12-31T01:35:24+00:00",
    "casas": 0.6534
   },
   "KXNBAGAME-26DEC30NYKUTA-UTA": {
    "p": 0.3358,
    "kalshi": 0.325,
    "apertura": 0.345,
-   "ts": "2026-12-31T01:30:23+00:00",
+   "ts": "2026-12-31T01:35:24+00:00",
    "casas": 0.3466
   },
   "KXNBAGAME-26DEC30PHIPHX-PHI": {
    "p": 0.4024,
    "kalshi": 0.405,
    "apertura": 0.425,
-   "ts": "2026-12-31T01:30:23+00:00",
+   "ts": "2026-12-31T01:35:24+00:00",
    "casas": 0.3998
   },
   "KXNBAGAME-26DEC30PHIPHX-PHX": {
    "p": 0.5976,
    "kalshi": 0.595,
    "apertura": 0.575,
-   "ts": "2026-12-31T01:30:23+00:00",
+   "ts": "2026-12-31T01:35:24+00:00",
    "casas": 0.6002
   },
   "KXNBAGAME-26DEC30HOUGSW-HOU": {
-   "p": 0.6301,
-   "kalshi": 0.6368,
+   "p": 0.6276,
+   "kalshi": 0.6318,
    "apertura": 0.7264,
-   "ts": "2026-12-31T01:30:23+00:00",
+   "ts": "2026-12-31T01:35:24+00:00",
    "casas": 0.6234
   },
   "KXNBAGAME-26DEC30HOUGSW-GSW": {
-   "p": 0.3699,
-   "kalshi": 0.3632,
+   "p": 0.3724,
+   "kalshi": 0.3682,
    "apertura": 0.2736,
-   "ts": "2026-12-31T01:30:23+00:00",
+   "ts": "2026-12-31T01:35:24+00:00",
    "casas": 0.3766
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC30WASTOR",
-   "ticker": "KXNBAGAME-26DEC30WASTOR-TOR",
-   "nombre": "TOR",
-   "rival": "WSH",
-   "marcador_entrada": "36-26, cuarto 1, quedan 0.1",
-   "prob_modelo": 0.9067,
-   "ventaja": 0.0667,
-   "abierta_ts": "2026-12-31T01:10:24+00:00",
-   "comision": 0.11,
-   "contratos": 11,
-   "entrada": 0.84,
-   "objetivo": 0.94,
-   "stop": 0.74,
-   "recorrido": [
-    [
-     "2026-12-31T01:15:24+00:00",
-     0.86
-    ],
-    [
-     "2026-12-31T01:25:24+00:00",
-     0.83
-    ],
-    [
-     "2026-12-31T01:30:24+00:00",
-     0.88
-    ]
-   ],
-   "bid_minimo": 0.83,
-   "bid_maximo": 0.88
-  },
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC30NOPDET",
-   "ticker": "KXNBAGAME-26DEC30NOPDET-NOP",
-   "nombre": "NO",
-   "rival": "DET",
-   "marcador_entrada": "57-54, cuarto 2, quedan 0.0",
-   "prob_modelo": 0.3978,
-   "ventaja": 0.0778,
-   "abierta_ts": "2026-12-31T01:20:24+00:00",
-   "comision": 0.48,
-   "contratos": 31,
-   "entrada": 0.32,
-   "objetivo": 0.36,
-   "stop": 0.28,
-   "recorrido": [
-    [
-     "2026-12-31T01:25:24+00:00",
-     0.32
-    ],
-    [
-     "2026-12-31T01:30:24+00:00",
-     0.31
-    ]
-   ],
-   "bid_minimo": 0.31,
-   "bid_maximo": 0.32
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -6348,6 +6285,84 @@
    "cierre_ts": "2026-12-31T01:25:24+00:00",
    "motivo": "stop -12%",
    "ganancia": -2.51
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC30WASTOR",
+   "ticker": "KXNBAGAME-26DEC30WASTOR-TOR",
+   "nombre": "TOR",
+   "rival": "WSH",
+   "marcador_entrada": "36-26, cuarto 1, quedan 0.1",
+   "prob_modelo": 0.9067,
+   "ventaja": 0.0667,
+   "abierta_ts": "2026-12-31T01:10:24+00:00",
+   "comision": 0.11,
+   "contratos": 11,
+   "entrada": 0.84,
+   "objetivo": 0.94,
+   "stop": 0.74,
+   "recorrido": [
+    [
+     "2026-12-31T01:15:24+00:00",
+     0.86
+    ],
+    [
+     "2026-12-31T01:25:24+00:00",
+     0.83
+    ],
+    [
+     "2026-12-31T01:30:24+00:00",
+     0.88
+    ],
+    [
+     "2026-12-31T01:35:24+00:00",
+     0.94
+    ]
+   ],
+   "bid_minimo": 0.83,
+   "bid_maximo": 0.94,
+   "cierre_precio": 0.94,
+   "cierre_ts": "2026-12-31T01:35:24+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 0.99
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC30NOPDET",
+   "ticker": "KXNBAGAME-26DEC30NOPDET-NOP",
+   "nombre": "NO",
+   "rival": "DET",
+   "marcador_entrada": "57-54, cuarto 2, quedan 0.0",
+   "prob_modelo": 0.3978,
+   "ventaja": 0.0778,
+   "abierta_ts": "2026-12-31T01:20:24+00:00",
+   "comision": 0.48,
+   "contratos": 31,
+   "entrada": 0.32,
+   "objetivo": 0.36,
+   "stop": 0.28,
+   "recorrido": [
+    [
+     "2026-12-31T01:25:24+00:00",
+     0.32
+    ],
+    [
+     "2026-12-31T01:30:24+00:00",
+     0.31
+    ],
+    [
+     "2026-12-31T01:35:24+00:00",
+     0.24
+    ]
+   ],
+   "bid_minimo": 0.24,
+   "bid_maximo": 0.32,
+   "cierre_precio": 0.24,
+   "cierre_ts": "2026-12-31T01:35:24+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -3.36
   }
  ]
 }
