@@ -351,75 +351,49 @@
    "casas": 0.3556
   },
   "KXNBAGAME-26DEC31LALNOP-LAL": {
-   "p": 0.814,
-   "kalshi": 0.8209,
+   "p": 0.8131,
+   "kalshi": 0.8191,
    "apertura": 0.825,
-   "ts": "2026-12-31T23:19:21+00:00",
+   "ts": "2026-12-31T23:24:21+00:00",
    "casas": 0.807
   },
   "KXNBAGAME-26DEC31LALNOP-NOP": {
-   "p": 0.186,
-   "kalshi": 0.1791,
+   "p": 0.1869,
+   "kalshi": 0.1809,
    "apertura": 0.175,
-   "ts": "2026-12-31T23:19:21+00:00",
+   "ts": "2026-12-31T23:24:21+00:00",
    "casas": 0.193
   },
   "KXNBAGAME-26DEC31MIAOKC-MIA": {
    "p": 0.4539,
    "kalshi": 0.4505,
    "apertura": 0.4577,
-   "ts": "2026-12-31T23:19:21+00:00",
+   "ts": "2026-12-31T23:24:21+00:00",
    "casas": 0.4573
   },
   "KXNBAGAME-26DEC31MIAOKC-OKC": {
    "p": 0.5461,
    "kalshi": 0.5495,
    "apertura": 0.5423,
-   "ts": "2026-12-31T23:19:21+00:00",
+   "ts": "2026-12-31T23:24:21+00:00",
    "casas": 0.5427
   },
   "KXNBAGAME-26DEC31NYKPHX-NYK": {
    "p": 0.4539,
    "kalshi": 0.4505,
    "apertura": 0.555,
-   "ts": "2026-12-31T23:19:21+00:00",
+   "ts": "2026-12-31T23:24:21+00:00",
    "casas": 0.4573
   },
   "KXNBAGAME-26DEC31NYKPHX-PHX": {
    "p": 0.5461,
    "kalshi": 0.5495,
    "apertura": 0.445,
-   "ts": "2026-12-31T23:19:21+00:00",
+   "ts": "2026-12-31T23:24:21+00:00",
    "casas": 0.5427
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC31BKNSAC",
-   "ticker": "KXNBAGAME-26DEC31BKNSAC-SAC",
-   "nombre": "SAC",
-   "rival": "BKN",
-   "marcador_entrada": "8-0, cuarto 1, quedan 9:27",
-   "prob_modelo": 0.5979,
-   "ventaja": 0.0979,
-   "abierta_ts": "2026-12-31T23:14:22+00:00",
-   "comision": 0.35,
-   "contratos": 20,
-   "entrada": 0.5,
-   "objetivo": 0.56,
-   "stop": 0.44,
-   "recorrido": [
-    [
-     "2026-12-31T23:19:22+00:00",
-     0.45
-    ]
-   ],
-   "bid_minimo": 0.45,
-   "bid_maximo": 0.45
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -6683,6 +6657,39 @@
    "cierre_ts": "2026-12-31T21:34:20+00:00",
    "motivo": "stop -12%",
    "ganancia": -4.83
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC31BKNSAC",
+   "ticker": "KXNBAGAME-26DEC31BKNSAC-SAC",
+   "nombre": "SAC",
+   "rival": "BKN",
+   "marcador_entrada": "8-0, cuarto 1, quedan 9:27",
+   "prob_modelo": 0.5979,
+   "ventaja": 0.0979,
+   "abierta_ts": "2026-12-31T23:14:22+00:00",
+   "comision": 0.35,
+   "contratos": 20,
+   "entrada": 0.5,
+   "objetivo": 0.56,
+   "stop": 0.44,
+   "recorrido": [
+    [
+     "2026-12-31T23:19:22+00:00",
+     0.45
+    ],
+    [
+     "2026-12-31T23:24:21+00:00",
+     0.35
+    ]
+   ],
+   "bid_minimo": 0.35,
+   "bid_maximo": 0.45,
+   "cierre_precio": 0.35,
+   "cierre_ts": "2026-12-31T23:24:21+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -3.67
   }
  ]
 }
