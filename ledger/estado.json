@@ -253,63 +253,21 @@
    "casas": 0.6002
   },
   "KXNBAGAME-26DEC30HOUGSW-HOU": {
-   "p": 0.6425,
+   "p": 0.6618,
    "kalshi": 0.6616,
    "apertura": 0.7264,
-   "ts": "2026-12-31T02:40:23+00:00",
-   "casas": 0.6234
+   "ts": "2026-12-31T02:45:23+00:00",
+   "casas": 0.6619
   },
   "KXNBAGAME-26DEC30HOUGSW-GSW": {
-   "p": 0.3575,
+   "p": 0.3382,
    "kalshi": 0.3384,
    "apertura": 0.2736,
-   "ts": "2026-12-31T02:40:23+00:00",
-   "casas": 0.3766
+   "ts": "2026-12-31T02:45:23+00:00",
+   "casas": 0.3381
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC30NYKUTA",
-   "ticker": "KXNBAGAME-26DEC30NYKUTA-NYK",
-   "nombre": "NY",
-   "rival": "UTAH",
-   "marcador_entrada": "8-2, cuarto 1, quedan 10:17",
-   "prob_modelo": 0.822,
-   "ventaja": 0.062,
-   "abierta_ts": "2026-12-31T02:15:25+00:00",
-   "comision": 0.17,
-   "contratos": 13,
-   "entrada": 0.76,
-   "objetivo": 0.86,
-   "stop": 0.67,
-   "recorrido": [
-    [
-     "2026-12-31T02:20:25+00:00",
-     0.79
-    ],
-    [
-     "2026-12-31T02:25:23+00:00",
-     0.85
-    ],
-    [
-     "2026-12-31T02:30:23+00:00",
-     0.8
-    ],
-    [
-     "2026-12-31T02:35:23+00:00",
-     0.82
-    ],
-    [
-     "2026-12-31T02:40:24+00:00",
-     0.85
-    ]
-   ],
-   "bid_minimo": 0.79,
-   "bid_maximo": 0.85
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -6400,6 +6358,55 @@
    "cierre_ts": "2026-12-31T02:30:23+00:00",
    "motivo": "stop -12%",
    "ganancia": -2.47
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC30NYKUTA",
+   "ticker": "KXNBAGAME-26DEC30NYKUTA-NYK",
+   "nombre": "NY",
+   "rival": "UTAH",
+   "marcador_entrada": "8-2, cuarto 1, quedan 10:17",
+   "prob_modelo": 0.822,
+   "ventaja": 0.062,
+   "abierta_ts": "2026-12-31T02:15:25+00:00",
+   "comision": 0.17,
+   "contratos": 13,
+   "entrada": 0.76,
+   "objetivo": 0.86,
+   "stop": 0.67,
+   "recorrido": [
+    [
+     "2026-12-31T02:20:25+00:00",
+     0.79
+    ],
+    [
+     "2026-12-31T02:25:23+00:00",
+     0.85
+    ],
+    [
+     "2026-12-31T02:30:23+00:00",
+     0.8
+    ],
+    [
+     "2026-12-31T02:35:23+00:00",
+     0.82
+    ],
+    [
+     "2026-12-31T02:40:24+00:00",
+     0.85
+    ],
+    [
+     "2026-12-31T02:45:24+00:00",
+     0.86
+    ]
+   ],
+   "bid_minimo": 0.79,
+   "bid_maximo": 0.86,
+   "cierre_precio": 0.86,
+   "cierre_ts": "2026-12-31T02:45:24+00:00",
+   "motivo": "venta +12%",
+   "ganancia": 1.13
   }
  ]
 }
