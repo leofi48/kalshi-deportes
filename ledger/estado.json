@@ -256,14 +256,14 @@
    "p": 0.6292,
    "kalshi": 0.635,
    "apertura": 0.7264,
-   "ts": "2026-12-31T02:15:24+00:00",
+   "ts": "2026-12-31T02:20:24+00:00",
    "casas": 0.6234
   },
   "KXNBAGAME-26DEC30HOUGSW-GSW": {
    "p": 0.3708,
    "kalshi": 0.365,
    "apertura": 0.2736,
-   "ts": "2026-12-31T02:15:24+00:00",
+   "ts": "2026-12-31T02:20:24+00:00",
    "casas": 0.3766
   }
  },
@@ -283,7 +283,15 @@
    "contratos": 15,
    "entrada": 0.64,
    "objetivo": 0.72,
-   "stop": 0.56
+   "stop": 0.56,
+   "recorrido": [
+    [
+     "2026-12-31T02:20:25+00:00",
+     0.66
+    ]
+   ],
+   "bid_minimo": 0.66,
+   "bid_maximo": 0.66
   },
   {
    "modo": "practica",
@@ -300,7 +308,15 @@
    "contratos": 13,
    "entrada": 0.76,
    "objetivo": 0.86,
-   "stop": 0.67
+   "stop": 0.67,
+   "recorrido": [
+    [
+     "2026-12-31T02:20:25+00:00",
+     0.79
+    ]
+   ],
+   "bid_minimo": 0.79,
+   "bid_maximo": 0.79
   }
  ],
  "cerradas": [
