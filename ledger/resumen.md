@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | MIN vs DEN | 48¢ | 54¢ | 42¢ | 20 |
 
 ## Últimas cerradas
 
