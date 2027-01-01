@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | OKC vs MIA | 65¢ | 73¢ | 57¢ | 15 |
 
 ## Últimas cerradas
 
