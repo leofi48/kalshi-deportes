@@ -337,16 +337,184 @@
    "casas": 0.478
   },
   "KXWTAMATCH-27JAN01SASCAB-SAS": {
-   "p": 0.839,
-   "kalshi": 0.839,
+   "p": 0.8333,
+   "kalshi": 0.8333,
    "apertura": 0.85,
-   "ts": "2027-01-01T05:26:47+00:00"
+   "ts": "2027-01-01T06:36:39+00:00"
   },
   "KXWTAMATCH-27JAN01SASCAB-CAB": {
-   "p": 0.161,
-   "kalshi": 0.161,
+   "p": 0.1667,
+   "kalshi": 0.1667,
    "apertura": 0.15,
-   "ts": "2027-01-01T05:26:47+00:00"
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01FRISIS-FRI": {
+   "p": 0.4798,
+   "kalshi": 0.4798,
+   "apertura": 0.4798,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01FRISIS-SIS": {
+   "p": 0.5202,
+   "kalshi": 0.5202,
+   "apertura": 0.5202,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01MARTSE-MAR": {
+   "p": 0.8528,
+   "kalshi": 0.8528,
+   "apertura": 0.8528,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01MARTSE-TSE": {
+   "p": 0.1472,
+   "kalshi": 0.1472,
+   "apertura": 0.1472,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01STOGOR-STO": {
+   "p": 0.644,
+   "kalshi": 0.644,
+   "apertura": 0.644,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01STOGOR-GOR": {
+   "p": 0.356,
+   "kalshi": 0.356,
+   "apertura": 0.356,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01BURHON-BUR": {
+   "p": 0.3077,
+   "kalshi": 0.3077,
+   "apertura": 0.3077,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01BURHON-HON": {
+   "p": 0.6923,
+   "kalshi": 0.6923,
+   "apertura": 0.6923,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01GRAYEO-GRA": {
+   "p": 0.5612,
+   "kalshi": 0.5612,
+   "apertura": 0.5612,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01GRAYEO-YEO": {
+   "p": 0.4388,
+   "kalshi": 0.4388,
+   "apertura": 0.4388,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01MANERJ-MAN": {
+   "p": 0.4323,
+   "kalshi": 0.4323,
+   "apertura": 0.4323,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01MANERJ-ERJ": {
+   "p": 0.5677,
+   "kalshi": 0.5677,
+   "apertura": 0.5677,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01GADNOH-GAD": {
+   "p": 0.5468,
+   "kalshi": 0.5468,
+   "apertura": 0.5468,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01GADNOH-NOH": {
+   "p": 0.4532,
+   "kalshi": 0.4532,
+   "apertura": 0.4532,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01SRABRO-SRA": {
+   "p": 0.5693,
+   "kalshi": 0.5693,
+   "apertura": 0.5693,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01SRABRO-BRO": {
+   "p": 0.4307,
+   "kalshi": 0.4307,
+   "apertura": 0.4307,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01MONPOD-MON": {
+   "p": 0.6,
+   "kalshi": 0.6,
+   "apertura": 0.6,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01MONPOD-POD": {
+   "p": 0.4,
+   "kalshi": 0.4,
+   "apertura": 0.4,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01SELBAR-SEL": {
+   "p": 0.8794,
+   "kalshi": 0.8794,
+   "apertura": 0.8794,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01SELBAR-BAR": {
+   "p": 0.1206,
+   "kalshi": 0.1206,
+   "apertura": 0.1206,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01ZHAYAN-ZHA": {
+   "p": 0.635,
+   "kalshi": 0.635,
+   "apertura": 0.635,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01ZHAYAN-YAN": {
+   "p": 0.365,
+   "kalshi": 0.365,
+   "apertura": 0.365,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01DASKNU-DAS": {
+   "p": 0.19,
+   "kalshi": 0.19,
+   "apertura": 0.19,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01DASKNU-KNU": {
+   "p": 0.81,
+   "kalshi": 0.81,
+   "apertura": 0.81,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01MIKARA-MIK": {
+   "p": 0.3186,
+   "kalshi": 0.3186,
+   "apertura": 0.3186,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01MIKARA-ARA": {
+   "p": 0.6814,
+   "kalshi": 0.6814,
+   "apertura": 0.6814,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01PIGSOR-PIG": {
+   "p": 0.4673,
+   "kalshi": 0.4673,
+   "apertura": 0.4673,
+   "ts": "2027-01-01T06:36:39+00:00"
+  },
+  "KXWTAMATCH-27JAN01PIGSOR-SOR": {
+   "p": 0.5327,
+   "kalshi": 0.5327,
+   "apertura": 0.5327,
+   "ts": "2027-01-01T06:36:39+00:00"
   }
  },
  "abiertas": [],
