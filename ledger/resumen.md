@@ -1,18 +1,18 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$228.53** · 182 apuestas cerradas · 83 ganadas · 99 perdidas
+**Total: -$234.39** · 183 apuestas cerradas · 83 ganadas · 100 perdidas
 
 ## Abiertas
 
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | WSH vs SA | 18¢ | 21¢ | 16¢ | 55 |
-| tenis | Anna-Lena Friedsam vs Anna Siskova | 33¢ | 37¢ | 29¢ | 30 |
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2027-01-01 22:18 UTC | Anna-Lena Friedsam vs Anna Siskova | 33¢ → 16¢ | stop -12% | -$5.86 |
 | 2027-01-01 02:21 UTC | PHX vs NY | 50¢ → 41¢ | stop -12% | -$2.49 |
 | 2027-01-01 01:36 UTC | OKC vs MIA | 65¢ → 52¢ | stop -12% | -$2.46 |
 | 2026-12-31 23:24 UTC | SAC vs BKN | 50¢ → 35¢ | stop -12% | -$3.67 |
@@ -42,4 +42,3 @@
 | 2026-12-28 00:51 UTC | SA vs ATL | 80¢ → 90¢ | venta +12% | +$1.06 |
 | 2026-12-28 00:35 UTC | MIA vs CHA | 78¢ → 61¢ | stop -12% | -$2.39 |
 | 2026-12-28 00:35 UTC | DET vs POR | 64¢ → 72¢ | venta +12% | +$0.95 |
-| 2026-12-28 00:05 UTC | WSH vs CLE | 35¢ → 29¢ | stop -12% | -$2.54 |
