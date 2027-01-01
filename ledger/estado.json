@@ -351,25 +351,7 @@
    "casas": 0.478
   }
  },
- "abiertas": [
-  {
-   "modo": "practica",
-   "deporte": "nba",
-   "evento": "KXNBAGAME-26DEC31NYKPHX",
-   "ticker": "KXNBAGAME-26DEC31NYKPHX-PHX",
-   "nombre": "PHX",
-   "rival": "NY",
-   "marcador_entrada": "8-5, cuarto 1, quedan 8:39",
-   "prob_modelo": 0.5641,
-   "ventaja": 0.0641,
-   "abierta_ts": "2027-01-01T02:16:47+00:00",
-   "comision": 0.35,
-   "contratos": 20,
-   "entrada": 0.5,
-   "objetivo": 0.56,
-   "stop": 0.44
-  }
- ],
+ "abiertas": [],
  "cerradas": [
   {
    "modo": "practica",
@@ -6695,6 +6677,35 @@
    "cierre_ts": "2027-01-01T01:36:47+00:00",
    "motivo": "stop -12%",
    "ganancia": -2.46
+  },
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC31NYKPHX",
+   "ticker": "KXNBAGAME-26DEC31NYKPHX-PHX",
+   "nombre": "PHX",
+   "rival": "NY",
+   "marcador_entrada": "8-5, cuarto 1, quedan 8:39",
+   "prob_modelo": 0.5641,
+   "ventaja": 0.0641,
+   "abierta_ts": "2027-01-01T02:16:47+00:00",
+   "comision": 0.35,
+   "contratos": 20,
+   "entrada": 0.5,
+   "objetivo": 0.56,
+   "stop": 0.44,
+   "recorrido": [
+    [
+     "2027-01-01T02:21:48+00:00",
+     0.41
+    ]
+   ],
+   "bid_minimo": 0.41,
+   "bid_maximo": 0.41,
+   "cierre_precio": 0.41,
+   "cierre_ts": "2027-01-01T02:21:48+00:00",
+   "motivo": "stop -12%",
+   "ganancia": -2.49
   }
  ]
 }
