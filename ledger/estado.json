@@ -335,6 +335,18 @@
    "apertura": 0.445,
    "ts": "2027-01-01T02:06:47+00:00",
    "casas": 0.478
+  },
+  "KXWTAMATCH-27JAN01SASCAB-SAS": {
+   "p": 0.85,
+   "kalshi": 0.85,
+   "apertura": 0.85,
+   "ts": "2027-01-01T05:11:47+00:00"
+  },
+  "KXWTAMATCH-27JAN01SASCAB-CAB": {
+   "p": 0.15,
+   "kalshi": 0.15,
+   "apertura": 0.15,
+   "ts": "2027-01-01T05:11:47+00:00"
   }
  },
  "abiertas": [],
