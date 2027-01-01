@@ -351,7 +351,25 @@
    "casas": 0.478
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "nba",
+   "evento": "KXNBAGAME-26DEC31NYKPHX",
+   "ticker": "KXNBAGAME-26DEC31NYKPHX-PHX",
+   "nombre": "PHX",
+   "rival": "NY",
+   "marcador_entrada": "8-5, cuarto 1, quedan 8:39",
+   "prob_modelo": 0.5641,
+   "ventaja": 0.0641,
+   "abierta_ts": "2027-01-01T02:16:47+00:00",
+   "comision": 0.35,
+   "contratos": 20,
+   "entrada": 0.5,
+   "objetivo": 0.56,
+   "stop": 0.44
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",
