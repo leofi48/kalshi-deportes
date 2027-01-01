@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$237.63** · 184 apuestas cerradas · 83 ganadas · 101 perdidas
+**Total: -$239.92** · 185 apuestas cerradas · 83 ganadas · 102 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| tenis | Mary Stoiana vs Ekaterine Gorgodze | 68¢ | 77¢ | 60¢ | 14 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2027-01-01 22:28 UTC | Mary Stoiana vs Ekaterine Gorgodze | 68¢ → 55¢ | stop -12% | -$2.29 |
 | 2027-01-01 22:23 UTC | WSH vs SA | 18¢ → 14¢ | stop -12% | -$3.24 |
 | 2027-01-01 22:18 UTC | Anna-Lena Friedsam vs Anna Siskova | 33¢ → 16¢ | stop -12% | -$5.86 |
 | 2027-01-01 02:21 UTC | PHX vs NY | 50¢ → 41¢ | stop -12% | -$2.49 |
@@ -41,4 +40,3 @@
 | 2026-12-28 02:21 UTC | LAC vs PHI | 23¢ → 17¢ | stop -12% | -$3.55 |
 | 2026-12-28 02:06 UTC | GS vs MIN | 56¢ → 63¢ | venta +12% | +$0.89 |
 | 2026-12-28 00:51 UTC | SA vs ATL | 80¢ → 90¢ | venta +12% | +$1.06 |
-| 2026-12-28 00:35 UTC | MIA vs CHA | 78¢ → 61¢ | stop -12% | -$2.39 |
