@@ -4,7 +4,10 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | WSH vs SA | 18¢ | 21¢ | 16¢ | 55 |
+| tenis | Anna-Lena Friedsam vs Anna Siskova | 33¢ | 37¢ | 29¢ | 30 |
 
 ## Últimas cerradas
 
