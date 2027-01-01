@@ -1,19 +1,5 @@
 {
  "previas": {
-  "KXNBAGAME-26DEC28GSWPHX-GSW": {
-   "p": 0.2635,
-   "kalshi": 0.2624,
-   "apertura": 0.245,
-   "ts": "2026-12-29T02:10:22+00:00",
-   "casas": 0.2647
-  },
-  "KXNBAGAME-26DEC28GSWPHX-PHX": {
-   "p": 0.7365,
-   "kalshi": 0.7376,
-   "apertura": 0.755,
-   "ts": "2026-12-29T02:10:22+00:00",
-   "casas": 0.7353
-  },
   "KXNBAGAME-26DEC28MINDEN-MIN": {
    "p": 0.3145,
    "kalshi": 0.315,
