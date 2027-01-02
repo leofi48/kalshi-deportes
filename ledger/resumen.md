@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| tenis | Maria Timofeeva vs Jil Teichmann | 55¢ | 62¢ | 48¢ | 18 |
 
 ## Últimas cerradas
 
