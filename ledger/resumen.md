@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| tenis | Lisa Pigato vs Sara Sorribes Tormo | 42¢ | 47¢ | 37¢ | 23 |
 
 ## Últimas cerradas
 
