@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$241.64** · 187 apuestas cerradas · 84 ganadas · 103 perdidas
+**Total: -$240.78** · 188 apuestas cerradas · 85 ganadas · 103 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| tenis | Noma Noha Akugue vs Olivia Gadecki | 29¢ | 33¢ | 26¢ | 34 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2027-01-02 00:53 UTC | Noma Noha Akugue vs Olivia Gadecki | 29¢ → 33¢ | venta +12% | +$0.86 |
 | 2027-01-02 00:03 UTC | Veronika Erjavec vs Elizabeth Mandlik | 28¢ → 32¢ | venta +12% | +$0.90 |
 | 2027-01-01 23:58 UTC | Irene Burillo vs Mai Hontama | 19¢ → 16¢ | stop -12% | -$2.62 |
 | 2027-01-01 22:28 UTC | Mary Stoiana vs Ekaterine Gorgodze | 68¢ → 55¢ | stop -12% | -$2.29 |
@@ -41,4 +40,3 @@
 | 2026-12-29 03:36 UTC | BOS vs CLE | 84¢ → 94¢ | venta +12% | +$0.99 |
 | 2026-12-29 01:15 UTC | TOR vs NO | 70¢ → 55¢ | stop -12% | -$2.56 |
 | 2026-12-28 03:11 UTC | MEM vs LAL | 59¢ → 66¢ | venta +12% | +$0.84 |
-| 2026-12-28 02:21 UTC | LAC vs PHI | 23¢ → 17¢ | stop -12% | -$3.55 |
