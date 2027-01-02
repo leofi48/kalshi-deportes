@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | TOR vs LAC | 82¢ | 92¢ | 72¢ | 12 |
+| tenis | Robin Montgomery vs Nadia Podoroska | 60¢ | 68¢ | 53¢ | 16 |
 
 ## Últimas cerradas
 
