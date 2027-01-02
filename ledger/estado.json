@@ -406,13 +406,13 @@
    "p": 0.775,
    "kalshi": 0.775,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN01DROSEK-SEK": {
    "p": 0.225,
    "kalshi": 0.225,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN01FEAMUL-FEA": {
    "p": 0.99,
@@ -430,13 +430,13 @@
    "p": 0.415,
    "kalshi": 0.415,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN01GOJVIR-VIR": {
    "p": 0.585,
    "kalshi": 0.585,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN01HEWYUN-HEW": {
    "p": 0.045,
@@ -466,25 +466,25 @@
    "p": 0.325,
    "kalshi": 0.325,
    "apertura": 0.4286,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN01MAYBON-BON": {
    "p": 0.675,
    "kalshi": 0.675,
    "apertura": 0.5714,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN01QUIHOO-QUI": {
    "p": 0.7424,
    "kalshi": 0.7424,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN01QUIHOO-HOO": {
    "p": 0.2576,
    "kalshi": 0.2576,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN01SAMTRA-SAM": {
    "p": 0.2587,
@@ -502,37 +502,37 @@
    "p": 0.255,
    "kalshi": 0.255,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN01SHIBAS-BAS": {
    "p": 0.745,
    "kalshi": 0.745,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN01SVADIM-SVA": {
-   "p": 0.2129,
-   "kalshi": 0.2129,
+   "p": 0.3781,
+   "kalshi": 0.3781,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN01SVADIM-DIM": {
-   "p": 0.7871,
-   "kalshi": 0.7871,
+   "p": 0.6219,
+   "kalshi": 0.6219,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN01SWEHAR-SWE": {
    "p": 0.355,
    "kalshi": 0.355,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN01SWEHAR-HAR": {
    "p": 0.645,
    "kalshi": 0.645,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN01TRUPUR-TRU": {
    "p": 0.01,
@@ -634,148 +634,166 @@
    "p": 0.7688,
    "kalshi": 0.7688,
    "apertura": 0.7363,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02BARFRE-FRE": {
    "p": 0.2312,
    "kalshi": 0.2312,
    "apertura": 0.2637,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02JONBUC-JON": {
    "p": 0.54,
    "kalshi": 0.54,
    "apertura": 0.565,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02JONBUC-BUC": {
    "p": 0.46,
    "kalshi": 0.46,
    "apertura": 0.435,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02KRUBIR-KRU": {
    "p": 0.625,
    "kalshi": 0.625,
    "apertura": 0.645,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02KRUBIR-BIR": {
    "p": 0.375,
    "kalshi": 0.375,
    "apertura": 0.355,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02PARRUS-PAR": {
-   "p": 0.397,
-   "kalshi": 0.397,
+   "p": 0.395,
+   "kalshi": 0.395,
    "apertura": 0.425,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02PARRUS-RUS": {
-   "p": 0.603,
-   "kalshi": 0.603,
+   "p": 0.605,
+   "kalshi": 0.605,
    "apertura": 0.575,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02RAKKAS-RAK": {
    "p": 0.5025,
    "kalshi": 0.5025,
    "apertura": 0.505,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02RAKKAS-KAS": {
    "p": 0.4975,
    "kalshi": 0.4975,
    "apertura": 0.495,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02STOSIS-STO": {
-   "p": 0.6162,
-   "kalshi": 0.6162,
+   "p": 0.6181,
+   "kalshi": 0.6181,
    "apertura": 0.3777,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02STOSIS-SIS": {
-   "p": 0.3838,
-   "kalshi": 0.3838,
+   "p": 0.3819,
+   "kalshi": 0.3819,
    "apertura": 0.6223,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02MARHON-MAR": {
    "p": 0.57,
    "kalshi": 0.57,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02MARHON-HON": {
    "p": 0.43,
    "kalshi": 0.43,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02YEOMAN-YEO": {
-   "p": 0.5222,
-   "kalshi": 0.5222,
+   "p": 0.5076,
+   "kalshi": 0.5076,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02YEOMAN-MAN": {
-   "p": 0.4778,
-   "kalshi": 0.4778,
+   "p": 0.4924,
+   "kalshi": 0.4924,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN02DEDFAR-DED": {
-   "p": 0.2624,
-   "kalshi": 0.2624,
+   "p": 0.255,
+   "kalshi": 0.255,
    "apertura": 0.2513,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN02DEDFAR-FAR": {
-   "p": 0.7376,
-   "kalshi": 0.7376,
+   "p": 0.745,
+   "kalshi": 0.745,
    "apertura": 0.7487,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02SELDOL-SEL": {
-   "p": 0.2732,
-   "kalshi": 0.2732,
+   "p": 0.2746,
+   "kalshi": 0.2746,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXWTAMATCH-27JAN02SELDOL-DOL": {
-   "p": 0.7268,
-   "kalshi": 0.7268,
+   "p": 0.7254,
+   "kalshi": 0.7254,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN02PURROC-PUR": {
    "p": 0.5231,
    "kalshi": 0.5231,
    "apertura": 0.5066,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN02PURROC-ROC": {
    "p": 0.4769,
    "kalshi": 0.4769,
    "apertura": 0.4934,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN02TRAYUN-TRA": {
-   "p": 0.4928,
-   "kalshi": 0.4928,
+   "p": 0.3819,
+   "kalshi": 0.3819,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   },
   "KXATPMATCH-27JAN02TRAYUN-YUN": {
-   "p": 0.5072,
-   "kalshi": 0.5072,
+   "p": 0.6181,
+   "kalshi": 0.6181,
    "apertura": 0.5,
-   "ts": "2027-01-02T04:33:30+00:00"
+   "ts": "2027-01-02T04:38:30+00:00"
   }
  },
- "abiertas": [],
+ "abiertas": [
+  {
+   "modo": "practica",
+   "deporte": "tenis",
+   "evento": "KXWTAMATCH-27JAN01MIKARA",
+   "ticker": "KXWTAMATCH-27JAN01MIKARA-ARA",
+   "nombre": "Emiliana Arango",
+   "rival": "Justina Mikulskyte",
+   "marcador_entrada": "3-2",
+   "prob_modelo": 0.8402,
+   "ventaja": 0.0502,
+   "abierta_ts": "2027-01-02T04:38:31+00:00",
+   "comision": 0.14,
+   "contratos": 12,
+   "entrada": 0.79,
+   "objetivo": 0.89,
+   "stop": 0.7
+  }
+ ],
  "cerradas": [
   {
    "modo": "practica",

@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| tenis | Emiliana Arango vs Justina Mikulskyte | 79¢ | 89¢ | 70¢ | 12 |
 
 ## Últimas cerradas
 
