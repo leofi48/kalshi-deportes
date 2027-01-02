@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| nba | DET vs ORL | 83¢ | 93¢ | 73¢ | 12 |
 
 ## Últimas cerradas
 
