@@ -1,17 +1,18 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$242.80** · 191 apuestas cerradas · 87 ganadas · 104 perdidas
+**Total: -$241.73** · 192 apuestas cerradas · 88 ganadas · 104 perdidas
 
 ## Abiertas
 
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
-| nba | TOR vs LAC | 82¢ | 92¢ | 72¢ | 12 |
+| nba | DAL vs HOU | 27¢ | 31¢ | 24¢ | 37 |
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2027-01-02 01:58 UTC | TOR vs LAC | 82¢ → 92¢ | venta +12% | +$1.07 |
 | 2027-01-02 01:48 UTC | Robin Montgomery vs Nadia Podoroska | 60¢ → 68¢ | venta +12% | +$1.01 |
 | 2027-01-02 01:33 UTC | MIL vs PHI | 19¢ → 13¢ | stop -12% | -$4.11 |
 | 2027-01-02 01:18 UTC | DET vs ORL | 83¢ → 93¢ | venta +12% | +$1.08 |
@@ -41,4 +42,3 @@
 | 2026-12-30 00:47 UTC | CHA vs ORL | 64¢ → 54¢ | stop -12% | -$2.02 |
 | 2026-12-30 00:32 UTC | CHI vs ATL | 38¢ → 43¢ | venta +12% | +$0.87 |
 | 2026-12-29 04:06 UTC | PHX vs GS | 84¢ → 94¢ | venta +12% | +$0.99 |
-| 2026-12-29 04:01 UTC | DEN vs MIN | 68¢ → 56¢ | stop -12% | -$2.15 |
