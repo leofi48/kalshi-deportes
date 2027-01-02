@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$248.21** · 197 apuestas cerradas · 90 ganadas · 107 perdidas
+**Total: -$247.15** · 198 apuestas cerradas · 91 ganadas · 107 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| tenis | Emiliana Arango vs Justina Mikulskyte | 79¢ | 89¢ | 70¢ | 12 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2027-01-02 04:43 UTC | Emiliana Arango vs Justina Mikulskyte | 79¢ → 89¢ | venta +12% | +$1.06 |
 | 2027-01-02 04:18 UTC | Elizara Yaneva vs Zhang Shuai | 20¢ → 17¢ | stop -12% | -$2.51 |
 | 2027-01-02 04:13 UTC | Maria Timofeeva vs Jil Teichmann | 55¢ → 47¢ | stop -12% | -$2.08 |
 | 2027-01-02 03:13 UTC | Lisa Pigato vs Sara Sorribes Tormo | 42¢ → 47¢ | venta +12% | +$0.75 |
@@ -41,4 +40,3 @@
 | 2026-12-31 01:25 UTC | CHI vs BOS | 20¢ → 17¢ | stop -12% | -$2.51 |
 | 2026-12-30 04:23 UTC | LAL vs HOU | 63¢ → 47¢ | stop -12% | -$2.92 |
 | 2026-12-30 01:27 UTC | DAL vs MIA | 46¢ → 52¢ | venta +12% | +$0.89 |
-| 2026-12-30 01:27 UTC | SA vs MEM | 73¢ → 82¢ | venta +12% | +$0.99 |
