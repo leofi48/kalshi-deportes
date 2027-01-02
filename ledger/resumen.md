@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| tenis | Rebecca Sramkova vs Lucia Bronzetti | 46¢ | 52¢ | 40¢ | 21 |
 
 ## Últimas cerradas
 
