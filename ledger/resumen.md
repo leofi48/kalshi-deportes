@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$242.54** · 186 apuestas cerradas · 83 ganadas · 103 perdidas
+**Total: -$241.64** · 187 apuestas cerradas · 84 ganadas · 103 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| tenis | Veronika Erjavec vs Elizabeth Mandlik | 28¢ | 32¢ | 25¢ | 35 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2027-01-02 00:03 UTC | Veronika Erjavec vs Elizabeth Mandlik | 28¢ → 32¢ | venta +12% | +$0.90 |
 | 2027-01-01 23:58 UTC | Irene Burillo vs Mai Hontama | 19¢ → 16¢ | stop -12% | -$2.62 |
 | 2027-01-01 22:28 UTC | Mary Stoiana vs Ekaterine Gorgodze | 68¢ → 55¢ | stop -12% | -$2.29 |
 | 2027-01-01 22:23 UTC | WSH vs SA | 18¢ → 14¢ | stop -12% | -$3.24 |
@@ -41,4 +40,3 @@
 | 2026-12-29 01:15 UTC | TOR vs NO | 70¢ → 55¢ | stop -12% | -$2.56 |
 | 2026-12-28 03:11 UTC | MEM vs LAL | 59¢ → 66¢ | venta +12% | +$0.84 |
 | 2026-12-28 02:21 UTC | LAC vs PHI | 23¢ → 17¢ | stop -12% | -$3.55 |
-| 2026-12-28 02:06 UTC | GS vs MIN | 56¢ → 63¢ | venta +12% | +$0.89 |
