@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$245.26** · 193 apuestas cerradas · 88 ganadas · 105 perdidas
+**Total: -$244.37** · 194 apuestas cerradas · 89 ganadas · 105 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| tenis | Rebecca Sramkova vs Lucia Bronzetti | 46¢ | 52¢ | 40¢ | 21 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2027-01-02 02:48 UTC | Rebecca Sramkova vs Lucia Bronzetti | 46¢ → 52¢ | venta +12% | +$0.89 |
 | 2027-01-02 02:03 UTC | DAL vs HOU | 27¢ → 20¢ | stop -12% | -$3.53 |
 | 2027-01-02 01:58 UTC | TOR vs LAC | 82¢ → 92¢ | venta +12% | +$1.07 |
 | 2027-01-02 01:48 UTC | Robin Montgomery vs Nadia Podoroska | 60¢ → 68¢ | venta +12% | +$1.01 |
@@ -41,4 +40,3 @@
 | 2026-12-30 01:17 UTC | MIL vs OKC | 19¢ → 13¢ | stop -12% | -$4.11 |
 | 2026-12-30 00:47 UTC | IND vs LAC | 83¢ → 70¢ | stop -12% | -$1.86 |
 | 2026-12-30 00:47 UTC | CHA vs ORL | 64¢ → 54¢ | stop -12% | -$2.02 |
-| 2026-12-30 00:32 UTC | CHI vs ATL | 38¢ → 43¢ | venta +12% | +$0.87 |
