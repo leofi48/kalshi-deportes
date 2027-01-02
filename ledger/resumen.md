@@ -1,18 +1,18 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$243.81** · 190 apuestas cerradas · 86 ganadas · 104 perdidas
+**Total: -$242.80** · 191 apuestas cerradas · 87 ganadas · 104 perdidas
 
 ## Abiertas
 
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | TOR vs LAC | 82¢ | 92¢ | 72¢ | 12 |
-| tenis | Robin Montgomery vs Nadia Podoroska | 60¢ | 68¢ | 53¢ | 16 |
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2027-01-02 01:48 UTC | Robin Montgomery vs Nadia Podoroska | 60¢ → 68¢ | venta +12% | +$1.01 |
 | 2027-01-02 01:33 UTC | MIL vs PHI | 19¢ → 13¢ | stop -12% | -$4.11 |
 | 2027-01-02 01:18 UTC | DET vs ORL | 83¢ → 93¢ | venta +12% | +$1.08 |
 | 2027-01-02 00:53 UTC | Noma Noha Akugue vs Olivia Gadecki | 29¢ → 33¢ | venta +12% | +$0.86 |
@@ -42,4 +42,3 @@
 | 2026-12-30 00:32 UTC | CHI vs ATL | 38¢ → 43¢ | venta +12% | +$0.87 |
 | 2026-12-29 04:06 UTC | PHX vs GS | 84¢ → 94¢ | venta +12% | +$0.99 |
 | 2026-12-29 04:01 UTC | DEN vs MIN | 68¢ → 56¢ | stop -12% | -$2.15 |
-| 2026-12-29 03:36 UTC | BOS vs CLE | 84¢ → 94¢ | venta +12% | +$0.99 |
