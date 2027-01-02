@@ -7,6 +7,7 @@
 | Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
 |---|---|---|---|---|---|
 | nba | DET vs ORL | 83¢ | 93¢ | 73¢ | 12 |
+| nba | TOR vs LAC | 82¢ | 92¢ | 72¢ | 12 |
 
 ## Últimas cerradas
 
