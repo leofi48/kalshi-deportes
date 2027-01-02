@@ -4,7 +4,9 @@
 
 ## Abiertas
 
-Ninguna.
+| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
+|---|---|---|---|---|---|
+| tenis | Noma Noha Akugue vs Olivia Gadecki | 29¢ | 33¢ | 26¢ | 34 |
 
 ## Últimas cerradas
 
