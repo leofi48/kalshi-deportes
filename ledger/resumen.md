@@ -1,17 +1,16 @@
 # Bot de deportes en Kalshi — modo practica
 
-**Total: -$244.37** · 194 apuestas cerradas · 89 ganadas · 105 perdidas
+**Total: -$243.62** · 195 apuestas cerradas · 90 ganadas · 105 perdidas
 
 ## Abiertas
 
-| Deporte | Apuesta | Entrada | Venta +12% | Stop | Contratos |
-|---|---|---|---|---|---|
-| tenis | Lisa Pigato vs Sara Sorribes Tormo | 42¢ | 47¢ | 37¢ | 23 |
+Ninguna.
 
 ## Últimas cerradas
 
 | Fecha | Apuesta | Entrada → salida | Motivo | Resultado |
 |---|---|---|---|---|
+| 2027-01-02 03:13 UTC | Lisa Pigato vs Sara Sorribes Tormo | 42¢ → 47¢ | venta +12% | +$0.75 |
 | 2027-01-02 02:48 UTC | Rebecca Sramkova vs Lucia Bronzetti | 46¢ → 52¢ | venta +12% | +$0.89 |
 | 2027-01-02 02:03 UTC | DAL vs HOU | 27¢ → 20¢ | stop -12% | -$3.53 |
 | 2027-01-02 01:58 UTC | TOR vs LAC | 82¢ → 92¢ | venta +12% | +$1.07 |
@@ -41,4 +40,3 @@
 | 2026-12-30 01:27 UTC | SA vs MEM | 73¢ → 82¢ | venta +12% | +$0.99 |
 | 2026-12-30 01:17 UTC | MIL vs OKC | 19¢ → 13¢ | stop -12% | -$4.11 |
 | 2026-12-30 00:47 UTC | IND vs LAC | 83¢ → 70¢ | stop -12% | -$1.86 |
-| 2026-12-30 00:47 UTC | CHA vs ORL | 64¢ → 54¢ | stop -12% | -$2.02 |
